@@ -28,6 +28,7 @@ core/
   api.py                Open Food Facts · 식약처(바코드 DB·C005→C002) · USDA FoodData Central
   judge.py              판정 엔진 (결합 원칙, 우선순위, 사진↔DB 비교)
   rules.py              국가별 규칙 (알레르기 표시 대상, 나트륨 기준치, 교차오염 문구, OCR 언어)
+  i18n.py               화면 언어 (EN/KR). 새 문구는 t("한국어", "English")로 쓰고, 성분 사전 설명의 영어는 data/explanations_en.json에 넣는다
 data/
   allergens.json        알레르기 성분 정의 (한국 26종 기준 + 미국 9종)
   hidden_ingredients.json  숨은 성분 사전 (화학적 근거·출처)

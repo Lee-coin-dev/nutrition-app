@@ -9,25 +9,27 @@
 from __future__ import annotations
 
 import re
+from contextvars import ContextVar
 
 from .extract import ingredient_tokens, script_of
+from .i18n import lang, loc, loc_basis, loc_reference, t
 from .matcher import allergen_ids, find_allergens, find_custom_terms
 from .models import (SOURCE_MFDS, SOURCE_OCR, SOURCE_USDA, LabelInfo, Level, Match, Nutrients, Profile,
-                     Reason, Verdict)
+                     Reason, Verdict, source_label)
 from .ocr import LOW_CONFIDENCE
 
-SOURCE_LABELS_OCR = "사진 인식"
 from .rules import allergen_defs, allergen_name, expand_allergens, get_rule
 
 
-_SELECTED: list[str] = []
+# 여러 사람이 동시에 판정하므로 전역 목록이 아니라 실행 흐름마다 따로 둔다
+_SELECTED: ContextVar[tuple[str, ...]] = ContextVar("selected", default=())
 
 
 def _as_selected(aid: str) -> str:
     """사용자가 고른 이름으로 보고한다 (예: 미국에서 Fish를 고르고 연어가 나오면 'other_fish'가 아니라 'fish')."""
-    if aid in _SELECTED:
+    if aid in _SELECTED.get():
         return aid
-    for a in _SELECTED:
+    for a in _SELECTED.get():
         if aid in expand_allergens([a]):
             return a
     return aid
@@ -49,7 +51,9 @@ def _target_hit(m: Match, targets: set[str]) -> tuple[bool, str]:
 
 
 def _name(aid: str) -> str:
-    return aid.split(":", 1)[1] if aid.startswith("custom:") else allergen_name(aid)
+    if aid.startswith("custom:"):
+        return aid.split(":", 1)[1]
+    return allergen_name(aid).lower() if lang() == "en" else allergen_name(aid)  # 영어는 문장 중간에 들어간다
 
 
 def _core_text(info: LabelInfo) -> str:
@@ -125,7 +129,7 @@ def compare(ocr: LabelInfo, officials: list[LabelInfo], country: str) -> dict:
             continue
         if _basis_kind(o.nutrients.basis) != _basis_kind(ocr.nutrients.basis):
             continue
-        for key, label in (("sodium_mg", "나트륨"), ("sugar_g", "당류")):
+        for key, label in (("sodium_mg", t("나트륨", "Sodium")), ("sugar_g", t("당류", "Sugars"))):
             x, y = getattr(ocr.nutrients, key), getattr(o.nutrients, key)
             if x is None or y is None:
                 continue
@@ -142,7 +146,7 @@ def compare(ocr: LabelInfo, officials: list[LabelInfo], country: str) -> dict:
 def judge(profile: Profile, ocr: LabelInfo | None, officials: list[LabelInfo]) -> Verdict:
     rule = get_rule(profile.country)
     targets = expand_allergens(profile.allergens)
-    _SELECTED[:] = list(profile.allergens)
+    _SELECTED.set(tuple(profile.allergens))
     sources = [s for s in ([ocr] if ocr and ocr.found else []) + [o for o in officials if o.found]]
     reasons: list[Reason] = []
     cross: list[Reason] = []
@@ -167,14 +171,14 @@ def judge(profile: Profile, ocr: LabelInfo | None, officials: list[LabelInfo]) -
             continue
         for aid, word in near_miss_names(s.allergen_text, targets):
             if aid not in hits:
-                hits.setdefault(aid, []).append(Match(allergen=aid, word=f"{word}(으)로 읽힘", via="fragment",
+                hits.setdefault(aid, []).append(Match(allergen=aid, word=t(f"{word}(으)로 읽힘", f"read as {word}"), via="fragment",
                                                       certainty="possible", source=s.source))
         for frag in truncated_fragments(s.allergen_text):
             for aid in targets:
                 name = allergen_defs().get(aid, {}).get("ko", "")
                 base = name.split("(")[0]
                 if aid not in hits and len(base) > len(frag) and base.endswith(frag):
-                    hits.setdefault(aid, []).append(Match(allergen=aid, word=f"…{frag} 함유", via="fragment",
+                    hits.setdefault(aid, []).append(Match(allergen=aid, word=t(f"…{frag} 함유", f"…{frag} 함유 (contains)"), via="fragment",
                                                           certainty="possible", source=s.source))
     for aid, ms in hits.items():
         words = list(dict.fromkeys(m.word for m in ms))
@@ -184,9 +188,11 @@ def judge(profile: Profile, ocr: LabelInfo | None, officials: list[LabelInfo]) -
         detail = ""
         if hidden:
             h = hidden[0]
-            detail = f"숨은 성분 '{h.word}' → {_name(aid)}: {h.basis}" + (f" (출처: {h.reference})" if h.reference else "")
-        msg = (f"{_name(aid)} 성분이 들어 있을 수 있습니다 (원료가 분명하지 않아 안전 쪽으로 판정)"
-               if possible_only else f"{_name(aid)} 성분이 들어 있습니다")
+            detail = (t(f"숨은 성분 '{h.word}' → {_name(aid)}: ", f"Hidden ingredient '{h.word}' → {_name(aid)}: ") + loc_basis(h.basis)
+                      + (t(" (출처: ", " (Source: ") + loc_reference(h.reference) + ")" if h.reference else ""))
+        msg = (t(f"{_name(aid)} 성분이 들어 있을 수 있습니다 (원료가 분명하지 않아 안전 쪽으로 판정)",
+                 f"May contain {_name(aid)} (the source is unclear, so this is judged on the safe side)")
+               if possible_only else t(f"{_name(aid)} 성분이 들어 있습니다", f"Contains {_name(aid)}"))
         reasons.append(Reason(Level.BLOCK, msg, ", ".join(srcs), words, detail))
 
     # 2) 판단 불가: 원재료를 읽지 못했고 API에도 원재료가 없음
@@ -200,65 +206,78 @@ def judge(profile: Profile, ocr: LabelInfo | None, officials: list[LabelInfo]) -
     if not ingredients_known:
         why = []
         if ocr is None or not ocr.found:
-            why.append("사진에서 글자를 읽지 못했습니다")
+            why.append(t("사진에서 글자를 읽지 못했습니다", "No text could be read from the photo"))
         elif not ocr_ing:
-            why.append("사진에서 원재료명을 찾지 못했습니다")
+            why.append(t("사진에서 원재료명을 찾지 못했습니다", "No ingredient list was found in the photo"))
         elif not ocr_ok:
-            why.append(f"글자 인식 신뢰도가 낮습니다 ({ocr.confidence:.0%})")
+            why.append(t(f"글자 인식 신뢰도가 낮습니다 ({ocr.confidence:.0%})",
+                         f"Text recognition confidence is low ({ocr.confidence:.0%})"))
         if not any(o.found for o in officials):
-            why.append("식품 DB에서도 이 제품을 찾지 못했습니다")
+            why.append(t("식품 DB에서도 이 제품을 찾지 못했습니다", "This product was not found in the food databases"))
         elif any(o.found and o.has_ingredients() for o in officials):
-            why.append("식약처 원재료 정보에는 씨즈닝 같은 복합원재료의 세부 성분과 알레르기 표시가 없어 안전하다고 판단할 수 없습니다")
+            why.append(t("식약처 원재료 정보에는 씨즈닝 같은 복합원재료의 세부 성분과 알레르기 표시가 없어 안전하다고 판단할 수 없습니다",
+                         "Korea MFDS ingredient data leaves out allergen statements and what is inside compound ingredients such as seasonings, so it cannot show that a product is safe"))
         else:
-            why.append("식품 DB에 원재료 정보가 없습니다")
-        reasons.append(Reason(Level.UNKNOWN, " / ".join(why) + ". 포장의 원재료명을 직접 확인하세요."))
+            why.append(t("식품 DB에 원재료 정보가 없습니다", "The food databases have no ingredient list for it"))
+        reasons.append(Reason(Level.UNKNOWN, t(" / ", ". ").join(why)
+                              + t(". 포장의 원재료명을 직접 확인하세요.", ". Check the ingredient list on the package yourself.")))
 
     # 3) 주의: 기준치 초과, 교차오염, 정보 불일치, 원재료 외 부분에서 발견
     na, na_src, su, su_src = _nutrient_pick(ocr, officials)
     if profile.sodium_limit_mg is not None:
         if na.sodium_mg is None:
-            reasons.append(Reason(Level.CAUTION, "나트륨 수치를 찾지 못해 기준치와 비교하지 못했습니다"))
+            reasons.append(Reason(Level.CAUTION, t("나트륨 수치를 찾지 못해 기준치와 비교하지 못했습니다",
+                                                    "No sodium value was found, so it could not be compared with your limit")))
         elif na.sodium_mg > profile.sodium_limit_mg:
             pct = na.sodium_mg / rule.sodium_daily_mg
             reasons.append(Reason(Level.CAUTION,
-                                  f"나트륨 {na.sodium_mg:g}mg ({na.basis or '기준 미상'}) — 내 기준 {profile.sodium_limit_mg:g}mg 초과 "
-                                  f"(1일 기준치 {rule.sodium_daily_mg:,}mg의 {pct:.0%})", na_src, [f"{na.sodium_mg:g}mg"]))
+                                  t(f"나트륨 {na.sodium_mg:g}mg ({na.basis or '기준 미상'}) — 내 기준 {profile.sodium_limit_mg:g}mg 초과 "
+                                    f"(1일 기준치 {rule.sodium_daily_mg:,}mg의 {pct:.0%})",
+                                    f"Sodium {na.sodium_mg:g}mg ({loc(na.basis) or 'basis unknown'}) is over your limit of "
+                                    f"{profile.sodium_limit_mg:g}mg ({pct:.0%} of the {rule.sodium_daily_mg:,}mg daily value)"), na_src, [f"{na.sodium_mg:g}mg"]))
     if profile.sugar_limit_g is not None:
         if su.sugar_g is None:
-            reasons.append(Reason(Level.CAUTION, "당류 수치를 찾지 못해 기준치와 비교하지 못했습니다"))
+            reasons.append(Reason(Level.CAUTION, t("당류 수치를 찾지 못해 기준치와 비교하지 못했습니다",
+                                                    "No sugars value was found, so it could not be compared with your limit")))
         elif su.sugar_g > profile.sugar_limit_g:
             reasons.append(Reason(Level.CAUTION,
-                                  f"당류 {su.sugar_g:g}g ({su.basis or '기준 미상'}) — 내 기준 {profile.sugar_limit_g:g}g 초과",
+                                  t(f"당류 {su.sugar_g:g}g ({su.basis or '기준 미상'}) — 내 기준 {profile.sugar_limit_g:g}g 초과",
+                                    f"Sugars {su.sugar_g:g}g ({loc(su.basis) or 'basis unknown'}) is over your limit of {profile.sugar_limit_g:g}g"),
                                   su_src, [f"{su.sugar_g:g}g"]))
 
     for s in sources:
-        for t in s.cross_texts:
-            ms = find_allergens(t) + find_custom_terms(t, profile.custom_terms)
+        for text in s.cross_texts:
+            ms = find_allergens(text) + find_custom_terms(text, profile.custom_terms)
             mine = sorted({_name(k) for m in ms for ok, k in [_target_hit(m, targets)] if ok})
-            msg = (f"교차오염 경고: 내 알레르기 성분({', '.join(mine)})과 같은 시설·설비에서 만들어집니다"
-                   if mine else "교차오염 경고: 다른 알레르기 성분과 같은 시설·설비에서 만들어집니다")
-            cross.append(Reason(Level.CAUTION, msg, s.source_label, [t]))
+            msg = (t(f"교차오염 경고: 내 알레르기 성분({', '.join(mine)})과 같은 시설·설비에서 만들어집니다",
+                     f"Cross-contact warning: made in the same facility or on the same equipment as your allergens ({', '.join(mine)})")
+                   if mine else t("교차오염 경고: 다른 알레르기 성분과 같은 시설·설비에서 만들어집니다",
+                                  "Cross-contact warning: made in the same facility or on the same equipment as other allergens"))
+            cross.append(Reason(Level.CAUTION, msg, s.source_label, [text]))
 
     comparison = compare(ocr, officials, profile.country) if ocr else {"compared": False, "differs": False}
     if comparison.get("differs"):
         parts = []
         if comparison["allergen_only_official"]:
-            parts.append("공식 DB에만 있는 알레르기 성분: " + ", ".join(_name(a) for a in comparison["allergen_only_official"]))
+            parts.append(t("공식 DB에만 있는 알레르기 성분: ", "Allergens only in the database: ") + ", ".join(_name(a) for a in comparison["allergen_only_official"]))
         if comparison["allergen_only_ocr"]:
-            parts.append("사진에만 있는 알레르기 성분: " + ", ".join(_name(a) for a in comparison["allergen_only_ocr"]))
+            parts.append(t("사진에만 있는 알레르기 성분: ", "Allergens only in the photo: ") + ", ".join(_name(a) for a in comparison["allergen_only_ocr"]))
         for label, x, y, src in comparison["nutrient_diffs"]:
-            parts.append(f"{label}: 사진 {x:g} / {src} {y:g}")
+            parts.append(t(f"{label}: 사진 {x:g} / {src} {y:g}", f"{label}: Photo {x:g} / {src} {y:g}"))
         if comparison.get("low_overlap"):
-            parts.append(f"원재료 목록 일치율 {comparison['ingredient_overlap']:.0%}")
+            parts.append(t(f"원재료 목록 일치율 {comparison['ingredient_overlap']:.0%}",
+                           f"Ingredient list match {comparison['ingredient_overlap']:.0%}"))
         reasons.append(Reason(Level.CAUTION,
-                              "사진 정보와 공식 DB 정보가 다릅니다 (제품 리뉴얼이나 인식 오류일 수 있음). " + " · ".join(parts)))
+                              t("사진 정보와 공식 DB 정보가 다릅니다 (제품 리뉴얼이나 인식 오류일 수 있음). ",
+                                "The photo and the database disagree (the recipe may have changed, or the text was misread). ") + " · ".join(parts)))
 
     for aid, ms in other_hits.items():
         if aid in hits:
             continue
         words = list(dict.fromkeys(m.word for m in ms))
         reasons.append(Reason(Level.CAUTION,
-                              f"원재료 목록 밖(제품명·기타 문구)에서 '{', '.join(words)}'를 발견했습니다 — {_name(aid)} 포함 여부를 직접 확인하세요",
+                              t(f"원재료 목록 밖(제품명·기타 문구)에서 '{', '.join(words)}'를 발견했습니다 — {_name(aid)} 포함 여부를 직접 확인하세요",
+                                f"Found '{', '.join(words)}' outside the ingredient list (product name or other text). Check the package for {_name(aid)}"),
                               ", ".join(dict.fromkeys(_src_label(m.source) for m in ms)), words))
 
     # 사진만으로 판정할 때 알레르기 표시 문구를 못 찾았다면 '먹어도 됨'을 내지 않는다
@@ -267,16 +286,20 @@ def judge(profile: Profile, ocr: LabelInfo | None, officials: list[LabelInfo]) -
     if (only_ocr and ingredients_known and ocr and not statement_read
             and not ocr.user_verified and targets):
         reasons.append(Reason(Level.CAUTION,
-                              "사진에서 알레르기 표시 문구(예: '○○ 함유', 'Contains:')를 찾지 못했거나 제대로 읽지 못했습니다. "
-                              "원재료를 일부만 읽었을 수 있으니 포장을 직접 확인하세요"))
+                              t("사진에서 알레르기 표시 문구(예: '○○ 함유', 'Contains:')를 찾지 못했거나 제대로 읽지 못했습니다. "
+                                "원재료를 일부만 읽었을 수 있으니 포장을 직접 확인하세요",
+                                "The allergen statement ('○○ 함유' or 'Contains:') was not found in the photo or could not be read properly. "
+                                "Only part of the ingredients may have been read, so check the package yourself")))
 
     # 알레르기 표시 문장 일부를 읽지 못했으면(남은 조각이 있으면) 내 알레르기가 빠졌을 수 있다
     if ocr and statement_read and not ocr.user_verified and targets and not hits:
         residue = [p for p in statement_residue(ocr.allergen_text) if len(p) <= 4]
         if residue:
             reasons.append(Reason(Level.CAUTION,
-                                  "알레르기 표시 문구 일부를 읽지 못했습니다 (" + ", ".join(f"'{p}'" for p in residue[:3])
-                                  + "). 포장의 알레르기 표시를 직접 확인하세요", SOURCE_LABELS_OCR, residue[:3]))
+                                  t("알레르기 표시 문구 일부를 읽지 못했습니다 (", "Part of the allergen statement could not be read (")
+                                  + ", ".join(f"'{p}'" for p in residue[:3])
+                                  + t("). 포장의 알레르기 표시를 직접 확인하세요", "). Check the allergen statement on the package yourself"),
+                                  source_label(SOURCE_OCR), residue[:3]))
 
     levels = [r.level for r in reasons] + [c.level for c in cross]
     level = max(levels) if levels else Level.SAFE
@@ -346,6 +369,4 @@ def truncated_fragments(statement: str) -> list[str]:
 
 
 def _src_label(source: str) -> str:
-    from .models import SOURCE_LABELS
-
-    return SOURCE_LABELS.get(source, source or SOURCE_LABELS[SOURCE_OCR])
+    return source_label(source or SOURCE_OCR)

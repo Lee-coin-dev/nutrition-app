@@ -4,6 +4,8 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from enum import IntEnum
 
+from .i18n import t
+
 
 class Level(IntEnum):
     """판정 단계. 숫자가 클수록 우선한다 (먹으면 안 됨 > 판단 불가 > 주의 > 먹어도 됨)."""
@@ -20,10 +22,10 @@ class Level(IntEnum):
     @property
     def label(self) -> str:
         return {
-            Level.SAFE: "먹어도 됨",
-            Level.CAUTION: "주의",
-            Level.UNKNOWN: "판단 불가",
-            Level.BLOCK: "먹으면 안 됨",
+            Level.SAFE: t("먹어도 됨", "OK to eat"),
+            Level.CAUTION: t("주의", "Caution"),
+            Level.UNKNOWN: t("판단 불가", "Can't tell"),
+            Level.BLOCK: t("먹으면 안 됨", "Do not eat"),
         }[self]
 
 
@@ -33,12 +35,14 @@ SOURCE_OFF = "off"
 SOURCE_MFDS = "mfds"
 SOURCE_USDA = "usda"
 
-SOURCE_LABELS = {
-    SOURCE_OCR: "사진 인식",
-    SOURCE_OFF: "공식 DB · Open Food Facts",
-    SOURCE_MFDS: "공식 DB · 식약처",
-    SOURCE_USDA: "공식 DB · USDA FoodData Central",
-}
+
+def source_label(source: str) -> str:
+    return {
+        SOURCE_OCR: t("사진 인식", "Photo"),
+        SOURCE_OFF: t("공식 DB · Open Food Facts", "Database · Open Food Facts"),
+        SOURCE_MFDS: t("공식 DB · 식약처", "Database · Korea MFDS"),
+        SOURCE_USDA: t("공식 DB · USDA FoodData Central", "Database · USDA FoodData Central"),
+    }.get(source, source)
 
 
 @dataclass
@@ -85,7 +89,7 @@ class LabelInfo:
 
     @property
     def source_label(self) -> str:
-        return SOURCE_LABELS.get(self.source, self.source)
+        return source_label(self.source)
 
     @property
     def is_official(self) -> bool:

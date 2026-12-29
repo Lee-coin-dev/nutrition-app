@@ -6,6 +6,8 @@ from dataclasses import dataclass
 from functools import lru_cache
 from pathlib import Path
 
+from .i18n import lang, t
+
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 
 # 교차오염 문구 (공백을 뺀 한국어 / 소문자 영어로 비교)
@@ -20,6 +22,15 @@ CROSS_PHRASES_EN = [
     "shared equipment", "same equipment", "shared facility", "same facility", "also processes",
     "also handles", "traces of", "may be present", "cross-contact", "cross contact",
 ]
+
+
+KR_NOTE_EN = (
+    "The 22 allergens in Annex 2 of the Enforcement Rule of Korea's Act on Labeling and Advertising of Foods "
+    "(oyster, abalone and mussel are grouped under shellfish here). The amendment of 2026-11-26 added sesame, perilla, "
+    "almond and cashew for a total of 26, in force from 2028-01-01 with early adoption allowed. "
+    "Products made before then may not declare the 4 new ones, so always check the ingredient list."
+)
+US_NOTE_EN = "The 9 major food allergens under FALCPA and the FASTER Act (sesame since 2023-01-01)."
 
 
 @dataclass(frozen=True)
@@ -64,11 +75,11 @@ def allergen_defs() -> dict:
     return load_allergen_data()["allergens"]
 
 
-def allergen_name(aid: str, lang: str = "ko") -> str:
+def allergen_name(aid: str) -> str:
     d = allergen_defs().get(aid)
     if not d:
         return aid
-    return d["ko"] if lang == "ko" else d["en"]
+    return t(d["ko"], d["en"])
 
 
 def expand_allergens(selected: list[str]) -> set[str]:
@@ -90,35 +101,41 @@ def parents_of(aid: str) -> set[str]:
     return {k for k, v in allergen_defs().items() if aid in v.get("includes", [])}
 
 
-@lru_cache(maxsize=4)
 def get_rule(country: str) -> CountryRule:
+    return _rule(country, lang())
+
+
+@lru_cache(maxsize=4)
+def _rule(country: str, _lang: str) -> CountryRule:  # 문구가 언어마다 달라 언어별로 캐시한다
     data = load_allergen_data()["countries"][country]
     if country == "KR":
         return CountryRule(
             code="KR",
-            label=data["label"],
+            label=t(data["label"], "Korea"),
             allergens=tuple(data["allergens"]),
             new_2028=tuple(data["new_2028"]),
-            list_note=data["list_note"],
+            list_note=t(data["list_note"], KR_NOTE_EN),
             sodium_daily_mg=2000,
             sugar_daily_g=100,
-            sugar_daily_note="한국 영양성분 기준치: 당류 1일 100g",
+            sugar_daily_note=t("한국 영양성분 기준치: 당류 1일 100g", "Korean daily value for sugars: 100g"),
             ocr_langs=("ko", "en"),
-            label_format="영양정보 · 원재료명 · 알레르기 유발물질 표시",
+            label_format=t("영양정보 · 원재료명 · 알레르기 유발물질 표시",
+                           "영양정보 (nutrition facts) · 원재료명 (ingredients) · 알레르기 유발물질 (allergens)"),
             cross_example="이 제품은 ○○를 사용한 제품과 같은 제조시설에서 제조하고 있습니다",
             apis=("off", "mfds"),
         )
     return CountryRule(
         code="US",
-        label=data["label"],
+        label=t(data["label"], "US"),
         allergens=tuple(data["allergens"]),
         new_2028=tuple(data["new_2028"]),
-        list_note=data["list_note"],
+        list_note=t(data["list_note"], US_NOTE_EN),
         sodium_daily_mg=2300,
         sugar_daily_g=50,
-        sugar_daily_note="미국 첨가당 1일 기준(%DV) 50g",
+        sugar_daily_note=t("미국 첨가당 1일 기준(%DV) 50g", "US daily value for added sugars: 50g"),
         ocr_langs=("en",),
-        label_format="Nutrition Facts · Ingredients · 'Contains:' 문구",
+        label_format=t("Nutrition Facts · Ingredients · 'Contains:' 문구",
+                       "Nutrition Facts · Ingredients · 'Contains:' statement"),
         cross_example="May contain ○○ / Processed in a facility that also processes ○○",
         apis=("off", "usda"),
     )

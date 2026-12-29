@@ -7,6 +7,7 @@
   --caution: #825000; --caution-bg: #fdebc8;
   --safe: #1e6b34; --safe-bg: #dff1e3;
   --ease: cubic-bezier(.22, 1, .36, 1);
+  --t-retake: "다시 찍기"; --t-shoot: "사진 찍기"; --t-pick: "사진 고르기"; --t-limit: "25MB까지";
 }
 
 /* 바탕 */
@@ -20,6 +21,14 @@
 [data-testid="stHeader"] { background: transparent; pointer-events: none; }
 [data-testid="stHeader"] button { pointer-events: auto; }
 [data-testid="stHeaderActionElements"] { display: none; }
+/* 호스팅 화면의 Fork·GitHub 버튼: 저장소가 비공개라 쓸 수 없고 언어 버튼 자리를 가린다 */
+[data-testid="stToolbarActions"] { display: none; }
+
+/* 언어 버튼: 본문 오른쪽 위. 본문과 함께 스크롤된다 */
+[data-testid="stMainBlockContainer"] { position: relative; }
+.st-key-langbar { position: absolute; z-index: 10; top: 20px; right: 24px; width: auto !important; }
+.st-key-langbar button { min-height: 40px; min-width: 44px; padding: 0 12px; }
+.st-key-langbar button p { font-size: 14px; font-weight: 500; }
 [data-testid="stElementContainer"]:has(style) { display: none; }
 
 /* 떠 있는 메뉴: 유일한 유리 표면 */
@@ -51,8 +60,9 @@
 .st-key-nav a:active { transform: scale(.97); }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--ink) !important; outline-offset: 2px; }
 
-@media (max-width: 640px) {
-  [data-testid="stMainBlockContainer"] { padding: 40px 16px calc(120px + env(safe-area-inset-bottom)); }
+@media (max-width: 760px) {
+  [data-testid="stMainBlockContainer"] { padding: 72px 16px calc(120px + env(safe-area-inset-bottom)); }
+  .st-key-langbar { top: 12px; right: 16px; }
   .st-key-nav {
     top: auto; bottom: calc(12px + env(safe-area-inset-bottom));
     width: calc(100vw - 24px) !important; max-width: 440px;
@@ -75,14 +85,14 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ink) !important
 [data-testid="stMain"] button[data-variant="pills"][aria-pressed="true"] * { color: #fff; }
 .st-key-actions button { min-height: 48px; padding: 0 20px; }
 
-/* Streamlit 기본 영어 문구를 한국어로 */
+/* Streamlit 기본 문구를 화면 언어에 맞게 (영어 값은 app.py에서 바꾼다) */
 [data-testid="stCameraInputButton"] { font-size: 0 !important; min-height: 48px; }
-[data-testid="stCameraInputButton"]::after { content: "다시 찍기"; font-size: 15px; font-weight: 500; }
-[data-testid="stCameraInputWebcamComponent"] [data-testid="stCameraInputButton"]::after { content: "사진 찍기"; }
+[data-testid="stCameraInputButton"]::after { content: var(--t-retake); font-size: 15px; font-weight: 500; }
+[data-testid="stCameraInputWebcamComponent"] [data-testid="stCameraInputButton"]::after { content: var(--t-shoot); }
 [data-testid="stFileUploaderDropzone"] button p { font-size: 0; }
-[data-testid="stFileUploaderDropzone"] button p::after { content: "사진 고르기"; font-size: 15px; }
+[data-testid="stFileUploaderDropzone"] button p::after { content: var(--t-pick); font-size: 15px; }
 [data-testid="stFileUploaderDropzoneInstructions"] span { font-size: 0; }
-[data-testid="stFileUploaderDropzoneInstructions"] span::after { content: "25MB까지"; font-size: 13px; }
+[data-testid="stFileUploaderDropzoneInstructions"] span::after { content: var(--t-limit); font-size: 13px; }
 
 /* 아이콘과 형광펜 */
 .ic {
