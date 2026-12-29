@@ -73,8 +73,10 @@ python ml/make_seed_data.py && python ml/train.py --save   # 줄 분류 모델 �
 
 ## 배포
 
-- **Streamlit Community Cloud**: 저장소 연결 → main file `app.py`, Python 3.12 → Secrets에 키 입력. 시스템 패키지는 `packages.txt`.
-- 메모리가 부족하면 Secrets에 `OCR_ENGINE = "tesseract"`를 넣거나 **Hugging Face Spaces**(Streamlit SDK)로 옮깁니다.
+- **Streamlit Community Cloud**: 저장소 연결 → branch `main`, main file `app.py`, Python 3.12 → Secrets에 `.streamlit/secrets.toml` 내용 붙여넣기. 시스템 패키지는 `packages.txt`.
+- 비공개 저장소로 만든 앱은 처음에 비공개입니다. 앱의 Share 설정에서 누구나 볼 수 있게 바꿉니다.
+- 메모리 한도는 2.7GB입니다. 사진은 긴 변 1920px로 줄여 읽고(최대 약 2GB), 동시에 올린 사진은 한 장씩 처리합니다.
+- 설치 버전이나 OCR 코드를 바꾸면 `deploy` 브랜치에 푸시합니다. GitHub Actions의 `deploy-check`가 리눅스 2.7GB 환경에서 PaddleOCR이 실제로 동작하는지 확인합니다.
 
 ## 데이터 출처
 

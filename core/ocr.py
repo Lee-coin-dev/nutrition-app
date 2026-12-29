@@ -27,7 +27,7 @@ except Exception:  # pragma: no cover
 
 log = logging.getLogger(__name__)
 
-MAX_SIDE = 2560  # 긴 변을 이 크기로 줄여 메모리와 시간을 아낀다. 배포 환경에서는 OCR_MAX_SIDE로 더 줄인다
+MAX_SIDE = 1920  # 긴 변을 이 크기로 줄인다. 2560은 메모리를 2.9GB까지 써서 무료 서버 한도(2.7GB)를 넘는다. OCR_MAX_SIDE로 바꿀 수 있다
 LOW_CONFIDENCE = 0.45  # 평균 신뢰도가 이보다 낮으면 '읽지 못함'으로 본다
 
 
@@ -64,7 +64,7 @@ def load_image(data: bytes) -> Image.Image:
 
 def max_side_setting() -> int:
     try:
-        return max(960, min(MAX_SIDE, int(os.environ.get("OCR_MAX_SIDE", MAX_SIDE))))
+        return max(960, min(2560, int(os.environ.get("OCR_MAX_SIDE", MAX_SIDE))))
     except ValueError:
         return MAX_SIDE
 

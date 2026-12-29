@@ -1,7 +1,8 @@
 # 앱 실행·배포용 (Streamlit Community Cloud / Hugging Face Spaces, Python 3.12)
-streamlit>=1.69,<2
-paddlepaddle>=3.0
-paddleocr>=3.0
+streamlit==1.69.0
+paddlepaddle==3.3.1  # 버전을 바꾸면 리눅스에서 deploy-check를 다시 돌린다
+paddleocr==3.8.0
+paddlex==3.8.0
 pillow>=10
 pillow-heif>=0.18
 numpy
