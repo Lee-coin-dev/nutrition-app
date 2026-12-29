@@ -19,6 +19,8 @@
 [data-testid="stMain"] :is([data-testid="stMarkdownContainer"], [data-testid="stCaptionContainer"]) * { word-break: keep-all !important; overflow-wrap: anywhere; }
 [data-testid="stMain"] p, [data-testid="stMain"] li { line-height: 1.6; }
 [data-testid="stHeader"] { background: transparent; pointer-events: none; }
+/* 배포 환경에서는 투명한 도구 막대가 언어 버튼을 덮어 클릭을 가로챈다 */
+[data-testid="stHeader"] :not(button) { pointer-events: none; }
 [data-testid="stHeader"] button { pointer-events: auto; }
 [data-testid="stHeaderActionElements"] { display: none; }
 /* 호스팅 화면의 Fork·GitHub 버튼: 저장소가 비공개라 쓸 수 없고 언어 버튼 자리를 가린다 */
