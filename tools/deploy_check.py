@@ -4,7 +4,8 @@ import sys
 import time
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
 
 from PIL import Image, ImageDraw, ImageFont  # noqa: E402
 from streamlit.testing.v1 import AppTest  # noqa: E402
@@ -17,7 +18,7 @@ d = ImageDraw.Draw(img)
 for i in range(36):
     d.text((120, 80 + i * 108), "원재료명: 밀가루, 설탕, 우유, 대두 함유 Contains: Milk, Soy, Wheat", font=font, fill="black")
 
-at = AppTest.from_file("app.py", default_timeout=60).run()
+at = AppTest.from_file(str(ROOT / "app.py"), default_timeout=60).run()
 assert not at.exception, at.exception
 for langs, word in ((("ko", "en"), "우유"), (("en",), "Milk"), (("ko", "en"), "대두")):
     t = time.time()
