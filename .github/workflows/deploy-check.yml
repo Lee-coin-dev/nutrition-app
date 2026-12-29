@@ -1,0 +1,19 @@
+# 배포 서버(리눅스, 메모리 2.7GB)와 같은 조건에서 설치와 사진 인식이 되는지 확인한다
+name: deploy-check
+on:
+  push:
+    branches: [deploy]
+  workflow_dispatch:
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install and run in 2.7GB
+        run: |
+          docker run --rm --memory=2700m --memory-swap=2700m --cpus=2 -v "$PWD:/app" -w /app python:3.12-slim-bookworm bash -ec '
+          apt-get update -qq && apt-get install -y -qq $(cat packages.txt) fonts-nanum >/dev/null
+          pip install -q uv && uv pip install -q --system -r requirements.txt pytest
+          OCR_MAX_SIDE=1920 python tools/deploy_check.py
+          python -m pytest -q'

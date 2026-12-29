@@ -39,7 +39,7 @@ def secret(name: str) -> str:
         return os.environ.get(name, "")
 
 
-for _k in ("OCR_ENGINE", "LINE_CLASSIFIER"):
+for _k in ("OCR_ENGINE", "OCR_MAX_SIDE", "LINE_CLASSIFIER"):
     if secret(_k):
         os.environ[_k] = secret(_k)
 

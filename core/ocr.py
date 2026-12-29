@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import io
 import os
+import threading
 from dataclasses import dataclass, field
 
 import numpy as np
@@ -23,7 +24,7 @@ try:  # 아이폰 HEIC 사진 지원
 except Exception:  # pragma: no cover
     pass
 
-MAX_SIDE = 2560  # 긴 변을 이 크기로 줄여 메모리와 시간을 아낀다
+MAX_SIDE = 2560  # 긴 변을 이 크기로 줄여 메모리와 시간을 아낀다. 배포 환경에서는 OCR_MAX_SIDE로 더 줄인다
 LOW_CONFIDENCE = 0.45  # 평균 신뢰도가 이보다 낮으면 '읽지 못함'으로 본다
 
 
@@ -58,7 +59,15 @@ def load_image(data: bytes) -> Image.Image:
     return img.convert("RGB")
 
 
-def shrink(img: Image.Image, max_side: int = MAX_SIDE) -> Image.Image:
+def max_side_setting() -> int:
+    try:
+        return max(960, min(MAX_SIDE, int(os.environ.get("OCR_MAX_SIDE", MAX_SIDE))))
+    except ValueError:
+        return MAX_SIDE
+
+
+def shrink(img: Image.Image, max_side: int | None = None) -> Image.Image:
+    max_side = max_side or max_side_setting()
     w, h = img.size
     s = max_side / max(w, h)
     if s < 1:
@@ -128,6 +137,7 @@ def _reading_order(lines: list[OCRLine]) -> list[OCRLine]:
 
 
 _readers: dict = {}
+_ocr_lock = threading.Lock()  # 여러 사람이 동시에 올려도 한 장씩 읽어 메모리가 넘치지 않게 한다
 
 
 def _easyocr_reader(langs: tuple[str, ...]):
@@ -208,7 +218,8 @@ def run_ocr(img: Image.Image, langs: tuple[str, ...] = ("ko", "en"), engine: str
         if name not in runners:
             continue
         try:
-            return runners[name](img, langs)
+            with _ocr_lock:
+                return runners[name](img, langs)
         except Exception as e:  # 한 엔진이 없거나 실패하면 다른 엔진으로
             errors.append(f"{name}: {e}")
     return OCRResult(engine="없음", error=" / ".join(errors))
