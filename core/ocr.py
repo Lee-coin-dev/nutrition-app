@@ -10,6 +10,7 @@
 from __future__ import annotations
 
 import io
+import logging
 import os
 import threading
 from dataclasses import dataclass, field
@@ -23,6 +24,8 @@ try:  # 아이폰 HEIC 사진 지원
     register_heif_opener()
 except Exception:  # pragma: no cover
     pass
+
+log = logging.getLogger(__name__)
 
 MAX_SIDE = 2560  # 긴 변을 이 크기로 줄여 메모리와 시간을 아낀다. 배포 환경에서는 OCR_MAX_SIDE로 더 줄인다
 LOW_CONFIDENCE = 0.45  # 평균 신뢰도가 이보다 낮으면 '읽지 못함'으로 본다
@@ -173,6 +176,7 @@ def _paddle(langs: tuple[str, ...]):
             use_doc_orientation_classify=False,
             use_doc_unwarping=False,
             use_textline_orientation=False,
+            enable_mkldnn=os.environ.get("OCR_MKLDNN", "0") == "1",  # 리눅스 CPU에서 오류가 나는 가속 기능은 끈다
         )
     return _readers[key]
 
@@ -221,5 +225,6 @@ def run_ocr(img: Image.Image, langs: tuple[str, ...] = ("ko", "en"), engine: str
             with _ocr_lock:
                 return runners[name](img, langs)
         except Exception as e:  # 한 엔진이 없거나 실패하면 다른 엔진으로
+            log.warning("OCR engine %s failed: %s: %s", name, type(e).__name__, str(e)[:600])
             errors.append(f"{name}: {e}")
     return OCRResult(engine="없음", error=" / ".join(errors))
