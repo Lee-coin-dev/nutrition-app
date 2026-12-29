@@ -1,0 +1,3298 @@
+{
+ "_comment": "tools/import_allergen_db.py가 data/source/Allergen_DB.py에서 만든 파일. 직접 고치지 말고 원본을 고친 뒤 다시 실행하세요.",
+ "entries": [
+  {
+   "name": "카제인나트륨",
+   "food": "우유",
+   "ko": [
+    "카제인나트륨",
+    "카제인산나트륨"
+   ],
+   "en": [
+    "Sodium caseinate"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "certainty": "definite",
+   "basis": "카제인의 나트륨염으로 물에 분산되기 쉽다. (알레르겐 단백질: Bos d 8)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/milk; https://www.allergen.org/search.php#:~:text=Bos%20d%208",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "대두레시틴",
+   "food": "대두",
+   "ko": [
+    "대두레시틴",
+    "콩레시틴"
+   ],
+   "en": [
+    "Soy lecithin",
+    "Soybean lecithin"
+   ],
+   "allergens": [
+    "soy"
+   ],
+   "certainty": "possible",
+   "basis": "대두유에서 분리한 인지질 혼합물이다. 대두 단백질이 잔류할 수 있다. 정제 과정에서 단백질이 남는지는 제품마다 다르다.",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/11419717/; https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2017.4742",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "분리유청단백",
+   "food": "우유",
+   "ko": [
+    "분리유청단백",
+    "분리유청단백질"
+   ],
+   "en": [
+    "Whey protein isolate"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "certainty": "definite",
+   "basis": "유청에서 지방과 유당 등을 제거해 단백질 비율을 높인 분획이다. (알레르겐 단백질: Bos d 4, Bos d 5)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/milk; https://www.allergen.org/search.php#:~:text=Bos%20d%204; https://www.allergen.org/search.php#:~:text=Bos%20d%205",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "탈지분유",
+   "food": "우유",
+   "ko": [
+    "탈지분유"
+   ],
+   "en": [
+    "Skimmed milk powder",
+    "Skim milk powder",
+    "Nonfat dry milk"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "certainty": "definite",
+   "basis": "유지방을 대부분 제거한 우유를 건조한 분말이다. (알레르겐 단백질: Bos d 4, Bos d 5, Bos d 8)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/milk; https://www.allergen.org/search.php#:~:text=Bos%20d%204; https://www.allergen.org/search.php#:~:text=Bos%20d%205; https://www.allergen.org/search.php#:~:text=Bos%20d%208",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "전지분유",
+   "food": "우유",
+   "ko": [
+    "전지분유"
+   ],
+   "en": [
+    "Whole milk powder",
+    "Full cream milk powder"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "certainty": "definite",
+   "basis": "유지방과 유단백질을 함께 함유하는 건조 우유다. (알레르겐 단백질: Bos d 4, Bos d 5, Bos d 8)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/milk; https://www.allergen.org/search.php#:~:text=Bos%20d%204; https://www.allergen.org/search.php#:~:text=Bos%20d%205; https://www.allergen.org/search.php#:~:text=Bos%20d%208",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "락토페린",
+   "food": "우유",
+   "ko": [
+    "락토페린",
+    "소유래락토페린"
+   ],
+   "en": [
+    "Bovine lactoferrin"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "certainty": "definite",
+   "basis": "우유에서 분리한 철 결합 당단백질을 가리킨다. 다른 유래의 제품은 별도 확인한다. (알레르겐 단백질: Bovine lactoferrin)",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/33938008/",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "알파락트알부민",
+   "food": "우유",
+   "ko": [
+    "알파락트알부민",
+    "알파락토알부민"
+   ],
+   "en": [
+    "Alpha-lactalbumin",
+    "α-lactalbumin"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "certainty": "definite",
+   "basis": "유당 합성에 관여하는 칼슘 결합 유청 단백질이다. (알레르겐 단백질: Bos d 4)",
+   "source": "https://www.allergen.org/search.php#:~:text=Bos%20d%204",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "베타락토글로불린",
+   "food": "우유",
+   "ko": [
+    "베타락토글로불린",
+    "베타락트글로불린"
+   ],
+   "en": [
+    "Beta-lactoglobulin",
+    "β-lactoglobulin"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "certainty": "definite",
+   "basis": "소수성 분자를 결합할 수 있는 유청 단백질이다. (알레르겐 단백질: Bos d 5)",
+   "source": "https://www.allergen.org/search.php#:~:text=Bos%20d%205",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "락토알부민",
+   "food": "우유",
+   "ko": [
+    "락토알부민",
+    "락트알부민"
+   ],
+   "en": [
+    "Lactalbumin"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "certainty": "definite",
+   "basis": "유청 단백질에 쓰이는 명칭으로 정확한 단백질 조성은 제품 규격을 확인한다.",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/milk",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "분리대두단백질",
+   "food": "대두",
+   "ko": [
+    "분리대두단백질",
+    "분리대두단백"
+   ],
+   "en": [
+    "Soy protein isolate",
+    "Isolated soy protein"
+   ],
+   "allergens": [
+    "soy"
+   ],
+   "certainty": "definite",
+   "basis": "대두에서 비단백 성분을 대부분 제거한 고단백 분획이다. (알레르겐 단백질: Gly m 5, Gly m 6)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/soy; https://www.allergen.org/search.php#:~:text=Gly%20m%205; https://www.allergen.org/search.php#:~:text=Gly%20m%206",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "농축대두단백질",
+   "food": "대두",
+   "ko": [
+    "농축대두단백질",
+    "농축대두단백"
+   ],
+   "en": [
+    "Soy protein concentrate"
+   ],
+   "allergens": [
+    "soy"
+   ],
+   "certainty": "definite",
+   "basis": "탈지대두에서 수용성 탄수화물 등을 줄인 단백질 농축물이다. (알레르겐 단백질: Gly m 5, Gly m 6)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/soy; https://www.allergen.org/search.php#:~:text=Gly%20m%205; https://www.allergen.org/search.php#:~:text=Gly%20m%206",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "가수분해대두단백질",
+   "food": "대두",
+   "ko": [
+    "가수분해대두단백질",
+    "가수분해대두단백",
+    "대두단백가수분해물"
+   ],
+   "en": [
+    "Hydrolyzed soy protein",
+    "Hydrolysed soy protein"
+   ],
+   "allergens": [
+    "soy"
+   ],
+   "certainty": "definite",
+   "basis": "대두 단백질의 펩타이드 결합을 가수분해한 혼합물로 잔류 단백질과 펩타이드 조성은 제품마다 다르다.",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/soy; https://www.allergen.org/search.php?Species=Glycine+max",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "탈지대두분말",
+   "food": "대두",
+   "ko": [
+    "탈지대두분말",
+    "탈지대두분",
+    "탈지콩가루"
+   ],
+   "en": [
+    "Defatted soy flour"
+   ],
+   "allergens": [
+    "soy"
+   ],
+   "certainty": "definite",
+   "basis": "기름을 추출한 대두를 분쇄해 단백질과 식이섬유가 남은 분말이다. (알레르겐 단백질: Gly m 5, Gly m 6)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/soy; https://www.allergen.org/search.php#:~:text=Gly%20m%205; https://www.allergen.org/search.php#:~:text=Gly%20m%206",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "두유분말",
+   "food": "대두",
+   "ko": [
+    "두유분말",
+    "분말두유"
+   ],
+   "en": [
+    "Soy milk powder",
+    "Soymilk powder"
+   ],
+   "allergens": [
+    "soy"
+   ],
+   "certainty": "definite",
+   "basis": "대두 추출액을 건조한 분말로 단백질과 지방 등을 함유한다. (알레르겐 단백질: Gly m 4, Gly m 5, Gly m 6)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/soy; https://www.allergen.org/search.php#:~:text=Gly%20m%204; https://www.allergen.org/search.php#:~:text=Gly%20m%205; https://www.allergen.org/search.php#:~:text=Gly%20m%206",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "조직대두단백",
+   "food": "대두",
+   "ko": [
+    "조직대두단백",
+    "조직상대두단백",
+    "조직대두단백질"
+   ],
+   "en": [
+    "Textured soy protein",
+    "Texturised soy protein"
+   ],
+   "allergens": [
+    "soy"
+   ],
+   "certainty": "definite",
+   "basis": "대두 단백질을 열과 압력 등으로 조직화한 원료다. (알레르겐 단백질: Gly m 5, Gly m 6)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/soy; https://www.allergen.org/search.php#:~:text=Gly%20m%205; https://www.allergen.org/search.php#:~:text=Gly%20m%206",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "난백분말",
+   "food": "계란",
+   "ko": [
+    "난백분말",
+    "난백분",
+    "건조난백"
+   ],
+   "en": [
+    "Egg white powder",
+    "Dried egg white"
+   ],
+   "allergens": [
+    "egg"
+   ],
+   "certainty": "definite",
+   "basis": "달걀 흰자를 건조해 수분을 줄인 분말이다. (알레르겐 단백질: Gal d 1, Gal d 2, Gal d 3, Gal d 4)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/egg; https://www.allergen.org/search.php#:~:text=Gal%20d%201; https://www.allergen.org/search.php#:~:text=Gal%20d%202; https://www.allergen.org/search.php#:~:text=Gal%20d%203; https://www.allergen.org/search.php#:~:text=Gal%20d%204",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "난백액",
+   "food": "계란",
+   "ko": [
+    "난백액",
+    "액란백",
+    "액상난백"
+   ],
+   "en": [
+    "Egg white liquid",
+    "Dried egg white"
+   ],
+   "allergens": [
+    "egg"
+   ],
+   "certainty": "definite",
+   "basis": "달걀 흰자의 수분과 단백질을 포함하는 액상 원료다. (알레르겐 단백질: Gal d 1, Gal d 2, Gal d 3, Gal d 4)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/egg; https://www.allergen.org/search.php#:~:text=Gal%20d%201; https://www.allergen.org/search.php#:~:text=Gal%20d%202; https://www.allergen.org/search.php#:~:text=Gal%20d%203; https://www.allergen.org/search.php#:~:text=Gal%20d%204",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "난백단백질",
+   "food": "계란",
+   "ko": [
+    "난백단백질",
+    "난백단백"
+   ],
+   "en": [
+    "Egg white protein"
+   ],
+   "allergens": [
+    "egg"
+   ],
+   "certainty": "definite",
+   "basis": "흰자에서 얻는 단백질의 총칭으로 분리 방법에 따라 조성이 달라진다. (알레르겐 단백질: Gal d 1, Gal d 2, Gal d 3, Gal d 4)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/egg; https://www.allergen.org/search.php#:~:text=Gal%20d%201; https://www.allergen.org/search.php#:~:text=Gal%20d%202; https://www.allergen.org/search.php#:~:text=Gal%20d%203; https://www.allergen.org/search.php#:~:text=Gal%20d%204",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "난백글로불린",
+   "food": "계란",
+   "ko": [
+    "난백글로불린",
+    "오보글로불린"
+   ],
+   "en": [
+    "Ovoglobulin",
+    "Egg white globulin"
+   ],
+   "allergens": [
+    "egg"
+   ],
+   "certainty": "definite",
+   "basis": "흰자에 존재하는 글로불린 분획으로 명칭만으로 개별 알레르겐을 지정할 수 없다.",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/29340654/",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "난황분말",
+   "food": "계란",
+   "ko": [
+    "난황분말",
+    "난황분",
+    "건조난황"
+   ],
+   "en": [
+    "Egg yolk powder",
+    "Dried egg yolk"
+   ],
+   "allergens": [
+    "egg"
+   ],
+   "certainty": "definite",
+   "basis": "노른자를 건조한 분말로 단백질과 인지질을 함유한다. (알레르겐 단백질: Gal d 5, Gal d 6)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/egg; https://www.allergen.org/search.php#:~:text=Gal%20d%205; https://www.allergen.org/search.php#:~:text=Gal%20d%206",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "난황액",
+   "food": "계란",
+   "ko": [
+    "난황액",
+    "액상난황",
+    "액란황"
+   ],
+   "en": [
+    "Liquid egg yolk"
+   ],
+   "allergens": [
+    "egg"
+   ],
+   "certainty": "definite",
+   "basis": "지질과 단백질이 분산된 액상 노른자다. (알레르겐 단백질: Gal d 5, Gal d 6)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/egg; https://www.allergen.org/search.php#:~:text=Gal%20d%205; https://www.allergen.org/search.php#:~:text=Gal%20d%206",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "난황단백질",
+   "food": "계란",
+   "ko": [
+    "난황단백질",
+    "난황단백"
+   ],
+   "en": [
+    "Egg yolk protein"
+   ],
+   "allergens": [
+    "egg"
+   ],
+   "certainty": "definite",
+   "basis": "노른자에서 얻은 단백질 분획으로 리베틴 등을 포함할 수 있다. (알레르겐 단백질: Gal d 5, Gal d 6)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/egg; https://www.allergen.org/search.php#:~:text=Gal%20d%205; https://www.allergen.org/search.php#:~:text=Gal%20d%206",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "난황알부민",
+   "food": "계란",
+   "ko": [
+    "난황알부민",
+    "알파리베틴"
+   ],
+   "en": [
+    "Alpha-livetin",
+    "α-livetin",
+    "Egg yolk albumin"
+   ],
+   "allergens": [
+    "egg"
+   ],
+   "certainty": "definite",
+   "basis": "노른자에 존재하는 닭 혈청 알부민인 알파리베틴을 가리킨다. (알레르겐 단백질: Gal d 5)",
+   "source": "https://www.allergen.org/search.php#:~:text=Gal%20d%205",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "난황글로불린",
+   "food": "계란",
+   "ko": [
+    "난황글로불린"
+   ],
+   "en": [
+    "Egg yolk globulin",
+    "Yolk globulin"
+   ],
+   "allergens": [
+    "egg"
+   ],
+   "certainty": "definite",
+   "basis": "노른자의 글로불린 분획으로 명칭만으로 개별 알레르겐을 지정할 수 없다.",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7680802/",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "전란분말",
+   "food": "계란",
+   "ko": [
+    "전란분말",
+    "전란분",
+    "건조전란"
+   ],
+   "en": [
+    "Whole egg powder",
+    "Dried whole egg"
+   ],
+   "allergens": [
+    "egg"
+   ],
+   "certainty": "definite",
+   "basis": "흰자와 노른자를 혼합해 건조한 분말이다. (알레르겐 단백질: Gal d 1, Gal d 2, Gal d 3, Gal d 4, Gal d 5, Gal d 6)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/egg; https://www.allergen.org/search.php#:~:text=Gal%20d%201; https://www.allergen.org/search.php#:~:text=Gal%20d%202; https://www.allergen.org/search.php#:~:text=Gal%20d%203; https://www.allergen.org/search.php#:~:text=Gal%20d%204; https://www.allergen.org/search.php#:~:text=Gal%20d%205; https://www.allergen.org/search.php#:~:text=Gal%20d%206",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "전란액",
+   "food": "계란",
+   "ko": [
+    "전란액",
+    "액상전란"
+   ],
+   "en": [
+    "Liquid whole egg"
+   ],
+   "allergens": [
+    "egg"
+   ],
+   "certainty": "definite",
+   "basis": "흰자와 노른자를 섞은 액체로 두 부분의 단백질과 지질을 포함한다. (알레르겐 단백질: Gal d 1, Gal d 2, Gal d 3, Gal d 4, Gal d 5, Gal d 6)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/egg; https://www.allergen.org/search.php#:~:text=Gal%20d%201; https://www.allergen.org/search.php#:~:text=Gal%20d%202; https://www.allergen.org/search.php#:~:text=Gal%20d%203; https://www.allergen.org/search.php#:~:text=Gal%20d%204; https://www.allergen.org/search.php#:~:text=Gal%20d%205; https://www.allergen.org/search.php#:~:text=Gal%20d%206",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "전란단백질",
+   "food": "계란",
+   "ko": [
+    "전란단백질",
+    "전란단백"
+   ],
+   "en": [
+    "Whole egg protein"
+   ],
+   "allergens": [
+    "egg"
+   ],
+   "certainty": "definite",
+   "basis": "흰자와 노른자에서 유래한 단백질의 혼합물이다. (알레르겐 단백질: Gal d 1, Gal d 2, Gal d 3, Gal d 4, Gal d 5, Gal d 6)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/egg; https://www.allergen.org/search.php#:~:text=Gal%20d%201; https://www.allergen.org/search.php#:~:text=Gal%20d%202; https://www.allergen.org/search.php#:~:text=Gal%20d%203; https://www.allergen.org/search.php#:~:text=Gal%20d%204; https://www.allergen.org/search.php#:~:text=Gal%20d%205; https://www.allergen.org/search.php#:~:text=Gal%20d%206",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "오발부민",
+   "food": "계란",
+   "ko": [
+    "오발부민",
+    "난백알부민"
+   ],
+   "en": [
+    "Ovalbumin",
+    "Egg ovalbumin"
+   ],
+   "allergens": [
+    "egg"
+   ],
+   "certainty": "definite",
+   "basis": "달걀 흰자에서 가장 풍부한 단백질이다. (알레르겐 단백질: Gal d 2)",
+   "source": "https://www.allergen.org/search.php#:~:text=Gal%20d%202",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "오보뮤코이드",
+   "food": "계란",
+   "ko": [
+    "오보뮤코이드",
+    "난백오보뮤코이드",
+    "오보무코이드"
+   ],
+   "en": [
+    "Ovomucoid"
+   ],
+   "allergens": [
+    "egg"
+   ],
+   "certainty": "definite",
+   "basis": "트립신을 억제하며 열에 비교적 안정한 난백 당단백질이다. (알레르겐 단백질: Gal d 1)",
+   "source": "https://www.allergen.org/search.php#:~:text=Gal%20d%201",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "오보트란스페린",
+   "food": "계란",
+   "ko": [
+    "오보트란스페린",
+    "난백오보트란스페린",
+    "오보트랜스페린",
+    "콘알부민"
+   ],
+   "en": [
+    "Ovotransferrin",
+    "Conalbumin"
+   ],
+   "allergens": [
+    "egg"
+   ],
+   "certainty": "definite",
+   "basis": "철 이온을 결합하는 난백 당단백질이다. (알레르겐 단백질: Gal d 3)",
+   "source": "https://www.allergen.org/search.php#:~:text=Gal%20d%203",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "난황레시틴",
+   "food": "계란",
+   "ko": [
+    "난황레시틴",
+    "계란레시틴"
+   ],
+   "en": [
+    "Egg lecithin",
+    "Egg yolk lecithin"
+   ],
+   "allergens": [
+    "egg"
+   ],
+   "certainty": "possible",
+   "basis": "노른자에서 얻은 인지질 혼합물로 난황 단백질이 잔류할 수 있다. 정제 과정에서 단백질이 남는지는 제품마다 다르다.",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7654424/; https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2017.4742",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "밀글루텐",
+   "food": "밀",
+   "ko": [
+    "밀글루텐",
+    "소맥글루텐",
+    "밀글루텐단백"
+   ],
+   "en": [
+    "Wheat gluten",
+    "Vital wheat gluten"
+   ],
+   "allergens": [
+    "wheat"
+   ],
+   "certainty": "definite",
+   "basis": "글리아딘과 글루테닌을 주성분으로 하는 밀 단백질 혼합물이다. (알레르겐 단백질: Tri a 19, Tri a 26, Tri a 36)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/wheat; https://www.allergen.org/search.php#:~:text=Tri%20a%2019; https://www.allergen.org/search.php#:~:text=Tri%20a%2026; https://www.allergen.org/search.php#:~:text=Tri%20a%2036",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "밀전분",
+   "food": "밀",
+   "ko": [
+    "밀전분",
+    "소맥전분"
+   ],
+   "en": [
+    "Wheat starch"
+   ],
+   "allergens": [
+    "wheat"
+   ],
+   "certainty": "possible",
+   "basis": "아밀로스와 아밀로펙틴이 주성분인 다당류 원료로 밀 단백질이 잔류할 수 있다. 정제 과정에서 단백질이 남는지는 제품마다 다르다.",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/wheat; https://pmc.ncbi.nlm.nih.gov/articles/PMC12052925/; https://pubmed.ncbi.nlm.nih.gov/18837505/",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "가수분해밀단백질",
+   "food": "밀",
+   "ko": [
+    "가수분해밀단백질",
+    "가수분해밀단백",
+    "밀단백가수분해물"
+   ],
+   "en": [
+    "Hydrolyzed wheat protein",
+    "Hydrolysed wheat protein"
+   ],
+   "allergens": [
+    "wheat"
+   ],
+   "certainty": "definite",
+   "basis": "밀 단백질을 가수분해한 펩타이드 혼합물로 분해 정도에 따라 조성이 달라진다.",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12052925/",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "분리밀단백질",
+   "food": "밀",
+   "ko": [
+    "분리밀단백질",
+    "분리밀단백"
+   ],
+   "en": [
+    "Wheat protein isolate",
+    "Isolated wheat protein"
+   ],
+   "allergens": [
+    "wheat"
+   ],
+   "certainty": "definite",
+   "basis": "밀에서 전분 등을 분리해 얻은 단백질 분획이다. (알레르겐 단백질: Tri a 19, Tri a 26, Tri a 36)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/wheat; https://www.allergen.org/search.php#:~:text=Tri%20a%2019; https://www.allergen.org/search.php#:~:text=Tri%20a%2026; https://www.allergen.org/search.php#:~:text=Tri%20a%2036",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "세몰리나",
+   "food": "밀",
+   "ko": [
+    "세몰리나",
+    "듀럼밀세몰리나"
+   ],
+   "en": [
+    "Durum wheat semolina",
+    "Wheat semolina"
+   ],
+   "allergens": [
+    "wheat"
+   ],
+   "certainty": "definite",
+   "basis": "주로 듀럼밀의 배유를 굵게 분쇄한 원료로 전분과 글루텐 단백질을 함유한다. 곡물 종류를 확인한다. (알레르겐 단백질: Gliadins, Glutenins)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/wheat; https://pmc.ncbi.nlm.nih.gov/articles/PMC12052925/",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "밀기울",
+   "food": "밀",
+   "ko": [
+    "밀기울",
+    "소맥피",
+    "밀겨"
+   ],
+   "en": [
+    "Wheat bran"
+   ],
+   "allergens": [
+    "wheat"
+   ],
+   "certainty": "definite",
+   "basis": "밀알의 바깥층을 중심으로 한 제분 부산물로 식이섬유와 밀 단백질을 함유한다. (알레르겐 단백질: Wheat alpha-amylase/trypsin inhibitors)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/wheat; https://pmc.ncbi.nlm.nih.gov/articles/PMC12052925/",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "땅콩분말",
+   "food": "땅콩",
+   "ko": [
+    "땅콩분말",
+    "땅콩가루"
+   ],
+   "en": [
+    "Peanut powder",
+    "Ground peanuts"
+   ],
+   "allergens": [
+    "peanut"
+   ],
+   "certainty": "definite",
+   "basis": "땅콩을 분쇄한 분말로 저장 단백질과 지방을 함유한다. (알레르겐 단백질: Ara h 1, Ara h 2, Ara h 3, Ara h 6)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/peanut; https://www.allergen.org/search.php#:~:text=Ara%20h%201; https://www.allergen.org/search.php#:~:text=Ara%20h%202; https://www.allergen.org/search.php#:~:text=Ara%20h%203; https://www.allergen.org/search.php#:~:text=Ara%20h%206",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "땅콩단백질",
+   "food": "땅콩",
+   "ko": [
+    "땅콩단백질",
+    "땅콩단백"
+   ],
+   "en": [
+    "Peanut protein",
+    "Groundnut protein"
+   ],
+   "allergens": [
+    "peanut"
+   ],
+   "certainty": "definite",
+   "basis": "땅콩에서 얻은 단백질 분획으로 여러 종자 저장 단백질을 포함할 수 있다. (알레르겐 단백질: Ara h 1, Ara h 2, Ara h 3, Ara h 6)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/peanut; https://www.allergen.org/search.php#:~:text=Ara%20h%201; https://www.allergen.org/search.php#:~:text=Ara%20h%202; https://www.allergen.org/search.php#:~:text=Ara%20h%203; https://www.allergen.org/search.php#:~:text=Ara%20h%206",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "탈지땅콩분말",
+   "food": "땅콩",
+   "ko": [
+    "탈지땅콩분말",
+    "탈지땅콩가루"
+   ],
+   "en": [
+    "Defatted peanut flour",
+    "Defatted peanut powder"
+   ],
+   "allergens": [
+    "peanut"
+   ],
+   "certainty": "definite",
+   "basis": "땅콩에서 지방을 줄이고 분쇄한 단백질 함유 분말이다. (알레르겐 단백질: Ara h 1, Ara h 2, Ara h 3, Ara h 6)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/peanut; https://www.allergen.org/search.php#:~:text=Ara%20h%201; https://www.allergen.org/search.php#:~:text=Ara%20h%202; https://www.allergen.org/search.php#:~:text=Ara%20h%203; https://www.allergen.org/search.php#:~:text=Ara%20h%206",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "땅콩버터",
+   "food": "땅콩",
+   "ko": [
+    "땅콩버터",
+    "피넛버터"
+   ],
+   "en": [
+    "Peanut butter",
+    "Groundnut butter"
+   ],
+   "allergens": [
+    "peanut"
+   ],
+   "certainty": "definite",
+   "basis": "땅콩을 갈아 지방에 고형 입자가 분산된 페이스트로 만든 식품이다. (알레르겐 단백질: Ara h 1, Ara h 2, Ara h 3, Ara h 6)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/peanut; https://www.allergen.org/search.php#:~:text=Ara%20h%201; https://www.allergen.org/search.php#:~:text=Ara%20h%202; https://www.allergen.org/search.php#:~:text=Ara%20h%203; https://www.allergen.org/search.php#:~:text=Ara%20h%206",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "카제인칼슘",
+   "food": "우유",
+   "ko": [
+    "카제인칼슘",
+    "카제인산칼슘"
+   ],
+   "en": [
+    "Calcium caseinate"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "certainty": "definite",
+   "basis": "카제인의 칼슘염으로 단백질 공급 원료로 쓰인다. (알레르겐 단백질: Bos d 8)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/milk; https://www.allergen.org/search.php#:~:text=Bos%20d%208",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "유청단백질",
+   "food": "우유",
+   "ko": [
+    "유청단백질",
+    "유청단백"
+   ],
+   "en": [
+    "Whey protein"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "certainty": "definite",
+   "basis": "우유에서 카제인을 응고시켜 분리한 뒤 유청에 남는 단백질의 총칭이다. (알레르겐 단백질: Bos d 4, Bos d 5)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/milk; https://www.allergen.org/search.php#:~:text=Bos%20d%204; https://www.allergen.org/search.php#:~:text=Bos%20d%205",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "우유",
+   "food": "우유",
+   "ko": [
+    "우유"
+   ],
+   "en": [
+    "Cow milk",
+    "Cow's milk"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "certainty": "definite",
+   "basis": "카제인 미셀과 유청 단백질을 포함하는 소의 젖이다. (알레르겐 단백질: Bos d 4, Bos d 5, Bos d 8)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/milk; https://www.allergen.org/search.php#:~:text=Bos%20d%204; https://www.allergen.org/search.php#:~:text=Bos%20d%205; https://www.allergen.org/search.php#:~:text=Bos%20d%208",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "대두",
+   "food": "대두",
+   "ko": [
+    "대두"
+   ],
+   "en": [
+    "Soybean",
+    "Soya bean",
+    "Soy",
+    "Soya",
+    "Glycine max"
+   ],
+   "allergens": [
+    "soy"
+   ],
+   "certainty": "definite",
+   "basis": "글리시닌과 베타콩글리시닌 등을 저장하는 콩과 식물의 종자다. (알레르겐 단백질: Gly m 4, Gly m 5, Gly m 6)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/soy; https://www.allergen.org/search.php#:~:text=Gly%20m%204; https://www.allergen.org/search.php#:~:text=Gly%20m%205; https://www.allergen.org/search.php#:~:text=Gly%20m%206",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "두부",
+   "food": "대두",
+   "ko": [
+    "두부"
+   ],
+   "en": [
+    "Tofu",
+    "Soybean curd"
+   ],
+   "allergens": [
+    "soy"
+   ],
+   "certainty": "definite",
+   "basis": "두유의 단백질을 응고시켜 만든 식품이다. (알레르겐 단백질: Gly m 5, Gly m 6)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/soy; https://www.allergen.org/search.php#:~:text=Gly%20m%205; https://www.allergen.org/search.php#:~:text=Gly%20m%206",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "두유",
+   "food": "대두",
+   "ko": [
+    "두유"
+   ],
+   "en": [
+    "Soy milk",
+    "Soymilk"
+   ],
+   "allergens": [
+    "soy"
+   ],
+   "certainty": "definite",
+   "basis": "대두를 물과 함께 갈아 단백질과 지방을 추출한 음료다. (알레르겐 단백질: Gly m 4, Gly m 5, Gly m 6)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/soy; https://www.allergen.org/search.php#:~:text=Gly%20m%204; https://www.allergen.org/search.php#:~:text=Gly%20m%205; https://www.allergen.org/search.php#:~:text=Gly%20m%206",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "밀가루",
+   "food": "밀",
+   "ko": [
+    "밀가루",
+    "소맥분"
+   ],
+   "en": [
+    "Wheat flour"
+   ],
+   "allergens": [
+    "wheat"
+   ],
+   "certainty": "definite",
+   "basis": "밀을 제분한 원료로 전분과 글루텐 형성 단백질을 함유한다. (알레르겐 단백질: Tri a 19, Tri a 26, Tri a 36)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/wheat; https://www.allergen.org/search.php#:~:text=Tri%20a%2019; https://www.allergen.org/search.php#:~:text=Tri%20a%2026; https://www.allergen.org/search.php#:~:text=Tri%20a%2036",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "달걀",
+   "food": "계란",
+   "ko": [
+    "달걀",
+    "계란",
+    "닭알"
+   ],
+   "en": [
+    "Chicken egg",
+    "Hen's egg",
+    "Egg"
+   ],
+   "allergens": [
+    "egg"
+   ],
+   "certainty": "definite",
+   "basis": "흰자와 노른자를 포함하는 닭의 알이다. (알레르겐 단백질: Gal d 1, Gal d 2, Gal d 3, Gal d 4, Gal d 5, Gal d 6)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/egg; https://www.allergen.org/search.php#:~:text=Gal%20d%201; https://www.allergen.org/search.php#:~:text=Gal%20d%202; https://www.allergen.org/search.php#:~:text=Gal%20d%203; https://www.allergen.org/search.php#:~:text=Gal%20d%204; https://www.allergen.org/search.php#:~:text=Gal%20d%205; https://www.allergen.org/search.php#:~:text=Gal%20d%206",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "땅콩",
+   "food": "땅콩",
+   "ko": [
+    "땅콩"
+   ],
+   "en": [
+    "Peanut",
+    "Groundnut",
+    "Arachis hypogaea"
+   ],
+   "allergens": [
+    "peanut"
+   ],
+   "certainty": "definite",
+   "basis": "종자 저장 단백질과 지방을 함유한 콩과 식물의 씨앗이다. (알레르겐 단백질: Ara h 1, Ara h 2, Ara h 3, Ara h 6)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/peanut; https://www.allergen.org/search.php#:~:text=Ara%20h%201; https://www.allergen.org/search.php#:~:text=Ara%20h%202; https://www.allergen.org/search.php#:~:text=Ara%20h%203; https://www.allergen.org/search.php#:~:text=Ara%20h%206",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "캐슈너트",
+   "food": "캐슈너트",
+   "ko": [
+    "캐슈너트",
+    "캐슈넛"
+   ],
+   "en": [
+    "Cashew",
+    "Cashew nut",
+    "Anacardium occidentale"
+   ],
+   "allergens": [
+    "cashew"
+   ],
+   "certainty": "definite",
+   "basis": "Anacardium occidentale에서 보고된 식품 알레르겐: 비실린 유사 단백질 (Ana o 1). (알레르겐 단백질: Ana o 1, Ana o 2, Ana o 3, Ana o 4, Ana o 5)",
+   "source": "https://www.allergen.org/search.php#:~:text=Ana%20o%201; https://www.allergen.org/search.php#:~:text=Ana%20o%202; https://www.allergen.org/search.php#:~:text=Ana%20o%203; https://www.allergen.org/search.php#:~:text=Ana%20o%204; https://www.allergen.org/search.php#:~:text=Ana%20o%205",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "브라질너트",
+   "food": "브라질너트",
+   "ko": [
+    "브라질너트",
+    "브라질넛"
+   ],
+   "en": [
+    "Brazil nut",
+    "Bertholletia excelsa"
+   ],
+   "allergens": [
+    "other_tree_nut"
+   ],
+   "certainty": "definite",
+   "basis": "Bertholletia excelsa에서 보고된 식품 알레르겐: 2S 알부민 (Ber e 1). (알레르겐 단백질: Ber e 1, Ber e 2)",
+   "source": "https://www.allergen.org/search.php#:~:text=Ber%20e%201; https://www.allergen.org/search.php#:~:text=Ber%20e%202",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "피칸",
+   "food": "피칸",
+   "ko": [
+    "피칸"
+   ],
+   "en": [
+    "Pecan",
+    "Pecan nut",
+    "Carya illinoinensis"
+   ],
+   "allergens": [
+    "other_tree_nut"
+   ],
+   "certainty": "definite",
+   "basis": "Carya illinoinensis에서 보고된 식품 알레르겐: 2S 알부민 (Car i 1). (알레르겐 단백질: Car i 1, Car i 2, Car i 4)",
+   "source": "https://www.allergen.org/search.php#:~:text=Car%20i%201; https://www.allergen.org/search.php#:~:text=Car%20i%202; https://www.allergen.org/search.php#:~:text=Car%20i%204",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "유럽밤",
+   "food": "유럽밤",
+   "ko": [
+    "유럽밤"
+   ],
+   "en": [
+    "European chestnut",
+    "Sweet chestnut",
+    "Castanea sativa"
+   ],
+   "allergens": [
+    "other_tree_nut"
+   ],
+   "certainty": "definite",
+   "basis": "Castanea sativa에서 보고된 식품 알레르겐: 키티나아제 (Cas s 5). (알레르겐 단백질: Cas s 5, Cas s 8, Cas s 9)",
+   "source": "https://www.allergen.org/search.php#:~:text=Cas%20s%205; https://www.allergen.org/search.php#:~:text=Cas%20s%208; https://www.allergen.org/search.php#:~:text=Cas%20s%209",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "헤이즐넛",
+   "food": "헤이즐넛",
+   "ko": [
+    "헤이즐넛",
+    "헤이즐너트"
+   ],
+   "en": [
+    "Hazelnut",
+    "Filbert",
+    "Corylus avellana"
+   ],
+   "allergens": [
+    "other_tree_nut"
+   ],
+   "certainty": "definite",
+   "basis": "Corylus avellana에서 보고된 식품 알레르겐: 11S 저장 글로불린 (Cor a 9). (알레르겐 단백질: Cor a 2, Cor a 8, Cor a 9, Cor a 11, Cor a 12, Cor a 13, Cor a 14, Cor a 15, Cor a 16)",
+   "source": "https://www.allergen.org/search.php#:~:text=Cor%20a%209; https://www.allergen.org/search.php#:~:text=Cor%20a%202; https://www.allergen.org/search.php#:~:text=Cor%20a%208; https://www.allergen.org/search.php#:~:text=Cor%20a%2011; https://www.allergen.org/search.php#:~:text=Cor%20a%2012; https://www.allergen.org/search.php#:~:text=Cor%20a%2013; https://www.allergen.org/search.php#:~:text=Cor%20a%2014; https://www.allergen.org/search.php#:~:text=Cor%20a%2015; https://www.allergen.org/search.php#:~:text=Cor%20a%2016",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "흑호두",
+   "food": "호두",
+   "ko": [
+    "흑호두",
+    "검은호두"
+   ],
+   "en": [
+    "Black walnut",
+    "Juglans nigra"
+   ],
+   "allergens": [
+    "walnut"
+   ],
+   "certainty": "definite",
+   "basis": "Juglans nigra에서 보고된 식품 알레르겐: 2S 알부민 (Jug n 1). (알레르겐 단백질: Jug n 1, Jug n 2, Jug n 4)",
+   "source": "https://www.allergen.org/search.php#:~:text=Jug%20n%201; https://www.allergen.org/search.php#:~:text=Jug%20n%202; https://www.allergen.org/search.php#:~:text=Jug%20n%204",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "호두",
+   "food": "호두",
+   "ko": [
+    "호두"
+   ],
+   "en": [
+    "English walnut",
+    "Persian walnut",
+    "Walnut",
+    "Juglans regia"
+   ],
+   "allergens": [
+    "walnut"
+   ],
+   "certainty": "definite",
+   "basis": "Juglans regia에서 보고된 식품 알레르겐: 2S 알부민 (Jug r 1). (알레르겐 단백질: Jug r 1, Jug r 2, Jug r 3, Jug r 4, Jug r 5, Jug r 6, Jug r 7, Jug r 8, Jug r 9)",
+   "source": "https://www.allergen.org/search.php#:~:text=Jug%20r%201; https://www.allergen.org/search.php#:~:text=Jug%20r%202; https://www.allergen.org/search.php#:~:text=Jug%20r%203; https://www.allergen.org/search.php#:~:text=Jug%20r%204; https://www.allergen.org/search.php#:~:text=Jug%20r%205; https://www.allergen.org/search.php#:~:text=Jug%20r%206; https://www.allergen.org/search.php#:~:text=Jug%20r%207; https://www.allergen.org/search.php#:~:text=Jug%20r%208; https://www.allergen.org/search.php#:~:text=Jug%20r%209",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "마카다미아",
+   "food": "마카다미아",
+   "ko": [
+    "마카다미아",
+    "마카다미아넛"
+   ],
+   "en": [
+    "Macadamia nut",
+    "Macadamia integrifolia"
+   ],
+   "allergens": [
+    "other_tree_nut"
+   ],
+   "certainty": "definite",
+   "basis": "Macadamia integrifolia에서 보고된 식품 알레르겐: 2S 알부민 (Mac i 1). (알레르겐 단백질: Mac i 1, Mac i 2)",
+   "source": "https://www.allergen.org/search.php#:~:text=Mac%20i%201; https://www.allergen.org/search.php#:~:text=Mac%20i%202",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "잣",
+   "food": "잣",
+   "ko": [
+    "잣",
+    "잣나무씨"
+   ],
+   "en": [
+    "Korean pine nut",
+    "Pinus koraiensis"
+   ],
+   "allergens": [
+    "pine_nut"
+   ],
+   "certainty": "definite",
+   "basis": "Pinus koraiensis에서 보고된 식품 알레르겐: 비실린 (Pin k 2). (알레르겐 단백질: Pin k 2)",
+   "source": "https://www.allergen.org/search.php#:~:text=Pin%20k%202",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "이탈리아잣",
+   "food": "잣",
+   "ko": [
+    "이탈리아잣"
+   ],
+   "en": [
+    "Stone pine nut",
+    "Italian pine nut",
+    "Pinus pinea"
+   ],
+   "allergens": [
+    "pine_nut"
+   ],
+   "certainty": "definite",
+   "basis": "Pinus pinea에서 보고된 식품 알레르겐: 2S 알부민 (Pin p 1). (알레르겐 단백질: Pin p 1)",
+   "source": "https://www.allergen.org/search.php#:~:text=Pin%20p%201",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "피스타치오",
+   "food": "피스타치오",
+   "ko": [
+    "피스타치오"
+   ],
+   "en": [
+    "Pistachio",
+    "Pistachio nut",
+    "Pistacia vera"
+   ],
+   "allergens": [
+    "other_tree_nut"
+   ],
+   "certainty": "definite",
+   "basis": "Pistacia vera에서 보고된 식품 알레르겐: 2S 알부민 (Pis v 1). (알레르겐 단백질: Pis v 1, Pis v 2, Pis v 3, Pis v 4, Pis v 5)",
+   "source": "https://www.allergen.org/search.php#:~:text=Pis%20v%201; https://www.allergen.org/search.php#:~:text=Pis%20v%202; https://www.allergen.org/search.php#:~:text=Pis%20v%203; https://www.allergen.org/search.php#:~:text=Pis%20v%204; https://www.allergen.org/search.php#:~:text=Pis%20v%205",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "아몬드",
+   "food": "아몬드",
+   "ko": [
+    "아몬드"
+   ],
+   "en": [
+    "Almond",
+    "Prunus dulcis"
+   ],
+   "allergens": [
+    "almond"
+   ],
+   "certainty": "definite",
+   "basis": "Prunus dulcis에서 보고된 식품 알레르겐: 11S 저장 글로불린 (Pru du 6). (알레르겐 단백질: Pru du 1, Pru du 3, Pru du 4, Pru du 5, Pru du 6, Pru du 8, Pru du 10)",
+   "source": "https://www.allergen.org/search.php#:~:text=Pru%20du%206; https://www.allergen.org/search.php#:~:text=Pru%20du%201; https://www.allergen.org/search.php#:~:text=Pru%20du%203; https://www.allergen.org/search.php#:~:text=Pru%20du%204; https://www.allergen.org/search.php#:~:text=Pru%20du%205; https://www.allergen.org/search.php#:~:text=Pru%20du%208; https://www.allergen.org/search.php#:~:text=Pru%20du%2010",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "참깨",
+   "food": "참깨",
+   "ko": [
+    "참깨"
+   ],
+   "en": [
+    "Sesame",
+    "Sesame seed",
+    "Benne seed",
+    "Sesamum indicum"
+   ],
+   "allergens": [
+    "sesame"
+   ],
+   "certainty": "definite",
+   "basis": "Sesamum indicum에서 보고된 식품 알레르겐: 2S 알부민 (Ses i 1). (알레르겐 단백질: Ses i 1, Ses i 2, Ses i 3, Ses i 4, Ses i 5, Ses i 6, Ses i 7)",
+   "source": "https://www.allergen.org/search.php#:~:text=Ses%20i%201; https://www.allergen.org/search.php#:~:text=Ses%20i%202; https://www.allergen.org/search.php#:~:text=Ses%20i%203; https://www.allergen.org/search.php#:~:text=Ses%20i%204; https://www.allergen.org/search.php#:~:text=Ses%20i%205; https://www.allergen.org/search.php#:~:text=Ses%20i%206; https://www.allergen.org/search.php#:~:text=Ses%20i%207",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "갈색겨자씨",
+   "food": "겨자",
+   "ko": [
+    "갈색겨자씨"
+   ],
+   "en": [
+    "Brown mustard seed",
+    "Oriental mustard seed",
+    "Brassica juncea"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Brassica juncea에서 보고된 식품 알레르겐: 2S 알부민 (Bra j 1). (알레르겐 단백질: Bra j 1)",
+   "source": "https://www.allergen.org/search.php#:~:text=Bra%20j%201",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "백겨자씨",
+   "food": "겨자",
+   "ko": [
+    "백겨자씨"
+   ],
+   "en": [
+    "White mustard seed",
+    "Yellow mustard seed",
+    "Sinapis alba"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Sinapis alba에서 보고된 식품 알레르겐: 2S 알부민 (Sin a 1). (알레르겐 단백질: Sin a 1, Sin a 2, Sin a 3, Sin a 4)",
+   "source": "https://www.allergen.org/search.php#:~:text=Sin%20a%201; https://www.allergen.org/search.php#:~:text=Sin%20a%202; https://www.allergen.org/search.php#:~:text=Sin%20a%203; https://www.allergen.org/search.php#:~:text=Sin%20a%204",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "호박씨",
+   "food": "호박씨",
+   "ko": [
+    "호박씨",
+    "호박종자"
+   ],
+   "en": [
+    "Pumpkin seed",
+    "Cucurbita maxima"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Cucurbita maxima에서 보고된 식품 알레르겐: 11S 저장 글로불린 (Cuc ma 4). (알레르겐 단백질: Cuc ma 4, Cuc ma 5)",
+   "source": "https://www.allergen.org/search.php#:~:text=Cuc%20ma%204; https://www.allergen.org/search.php#:~:text=Cuc%20ma%205",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "해바라기씨",
+   "food": "해바라기씨",
+   "ko": [
+    "해바라기씨",
+    "해바라기종자"
+   ],
+   "en": [
+    "Sunflower seed",
+    "Helianthus annuus"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Helianthus annuus에서 보고된 식품 알레르겐: 2S 알부민 (Hel a 15). (알레르겐 단백질: Hel a 15, Hel a 16, Hel a 17)",
+   "source": "https://www.allergen.org/search.php#:~:text=Hel%20a%2015; https://www.allergen.org/search.php#:~:text=Hel%20a%2016; https://www.allergen.org/search.php#:~:text=Hel%20a%2017",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "아마씨",
+   "food": "아마씨",
+   "ko": [
+    "아마씨",
+    "아마인"
+   ],
+   "en": [
+    "Flaxseed",
+    "Linseed",
+    "Linum usitatissimum"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Linum usitatissimum에서 보고된 식품 알레르겐: 2S 알부민 (Lin u 1). (알레르겐 단백질: Lin u 1)",
+   "source": "https://www.allergen.org/search.php#:~:text=Lin%20u%201",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "병아리콩",
+   "food": "병아리콩",
+   "ko": [
+    "병아리콩",
+    "이집트콩"
+   ],
+   "en": [
+    "Chickpea",
+    "Garbanzo bean",
+    "Cicer arietinum"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Cicer arietinum에서 보고된 식품 알레르겐: 종자 성숙 관련 LEA 단백질 (Cic a 1). (알레르겐 단백질: Cic a 1)",
+   "source": "https://www.allergen.org/search.php#:~:text=Cic%20a%201",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "렌틸콩",
+   "food": "렌틸콩",
+   "ko": [
+    "렌틸콩",
+    "렌즈콩"
+   ],
+   "en": [
+    "Lentil",
+    "Lens culinaris"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Lens culinaris에서 보고된 식품 알레르겐: 감마 비실린 소단위체 (Len c 1). (알레르겐 단백질: Len c 1, Len c 2, Len c 3)",
+   "source": "https://www.allergen.org/search.php#:~:text=Len%20c%201; https://www.allergen.org/search.php#:~:text=Len%20c%202; https://www.allergen.org/search.php#:~:text=Len%20c%203",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "흰루핀콩",
+   "food": "루핀",
+   "ko": [
+    "흰루핀콩"
+   ],
+   "en": [
+    "White lupin",
+    "White lupine",
+    "Lupinus albus"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Lupinus albus에서 보고된 식품 알레르겐: 프로필린 (Lup a 5). (알레르겐 단백질: Lup a 5)",
+   "source": "https://www.allergen.org/search.php#:~:text=Lup%20a%205",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "좁은잎루핀콩",
+   "food": "루핀",
+   "ko": [
+    "좁은잎루핀콩"
+   ],
+   "en": [
+    "Narrow-leaved lupin",
+    "Blue lupin",
+    "Lupinus angustifolius"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Lupinus angustifolius에서 보고된 식품 알레르겐: 베타 콘글루틴 (Lup an 1). (알레르겐 단백질: Lup an 1, Lup an 3)",
+   "source": "https://www.allergen.org/search.php#:~:text=Lup%20an%201; https://www.allergen.org/search.php#:~:text=Lup%20an%203",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "꼬투리강낭콩",
+   "food": "강낭콩",
+   "ko": [
+    "꼬투리강낭콩",
+    "그린빈"
+   ],
+   "en": [
+    "Green bean",
+    "French bean",
+    "Phaseolus vulgaris"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Phaseolus vulgaris에서 보고된 식품 알레르겐: 비특이적 지질 전달 단백질 (Pha v 3). (알레르겐 단백질: Pha v 3)",
+   "source": "https://www.allergen.org/search.php#:~:text=Pha%20v%203",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "완두콩",
+   "food": "완두콩",
+   "ko": [
+    "완두콩",
+    "완두"
+   ],
+   "en": [
+    "Pea",
+    "Garden pea",
+    "Pisum sativum"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Pisum sativum에서 보고된 식품 알레르겐: 비실린 (Pis s 1). (알레르겐 단백질: Pis s 1, Pis s 2, Pis s 3)",
+   "source": "https://www.allergen.org/search.php#:~:text=Pis%20s%201; https://www.allergen.org/search.php#:~:text=Pis%20s%202; https://www.allergen.org/search.php#:~:text=Pis%20s%203",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "녹두",
+   "food": "녹두",
+   "ko": [
+    "녹두"
+   ],
+   "en": [
+    "Mung bean",
+    "Green gram",
+    "Vigna radiata"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Vigna radiata에서 보고된 식품 알레르겐: 병원성 관련 단백질 PR-10 (Vig r 1). (알레르겐 단백질: Vig r 1, Vig r 2, Vig r 3, Vig r 4, Vig r 5, Vig r 6)",
+   "source": "https://www.allergen.org/search.php#:~:text=Vig%20r%201; https://www.allergen.org/search.php#:~:text=Vig%20r%202; https://www.allergen.org/search.php#:~:text=Vig%20r%203; https://www.allergen.org/search.php#:~:text=Vig%20r%204; https://www.allergen.org/search.php#:~:text=Vig%20r%205; https://www.allergen.org/search.php#:~:text=Vig%20r%206",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "메밀",
+   "food": "메밀",
+   "ko": [
+    "메밀"
+   ],
+   "en": [
+    "Common buckwheat",
+    "Buckwheat",
+    "Fagopyrum esculentum"
+   ],
+   "allergens": [
+    "buckwheat"
+   ],
+   "certainty": "definite",
+   "basis": "Fagopyrum esculentum에서 보고된 식품 알레르겐: 2S 알부민 (Fag e 2). (알레르겐 단백질: Fag e 2, Fag e 3, Fag e 4, Fag e 5)",
+   "source": "https://www.allergen.org/search.php#:~:text=Fag%20e%202; https://www.allergen.org/search.php#:~:text=Fag%20e%203; https://www.allergen.org/search.php#:~:text=Fag%20e%204; https://www.allergen.org/search.php#:~:text=Fag%20e%205",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "타타리메밀",
+   "food": "메밀",
+   "ko": [
+    "타타리메밀",
+    "쓴메밀"
+   ],
+   "en": [
+    "Tartary buckwheat",
+    "Tartarian buckwheat",
+    "Fagopyrum tataricum"
+   ],
+   "allergens": [
+    "buckwheat"
+   ],
+   "certainty": "definite",
+   "basis": "Fagopyrum tataricum에서 보고된 식품 알레르겐: 2S 알부민 (Fag t 2). (알레르겐 단백질: Fag t 2, Fag t 6)",
+   "source": "https://www.allergen.org/search.php#:~:text=Fag%20t%202; https://www.allergen.org/search.php#:~:text=Fag%20t%206",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "보리",
+   "food": "보리",
+   "ko": [
+    "보리"
+   ],
+   "en": [
+    "Barley",
+    "Hordeum vulgare"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Hordeum vulgare에서 보고된 식품 알레르겐: 감마 호르데인 3 (Hor v 20). (알레르겐 단백질: Hor v 12, Hor v 15, Hor v 16, Hor v 17, Hor v 20)",
+   "source": "https://www.allergen.org/search.php#:~:text=Hor%20v%2020; https://www.allergen.org/search.php#:~:text=Hor%20v%2012; https://www.allergen.org/search.php#:~:text=Hor%20v%2015; https://www.allergen.org/search.php#:~:text=Hor%20v%2016; https://www.allergen.org/search.php#:~:text=Hor%20v%2017",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "밀",
+   "food": "밀",
+   "ko": [
+    "밀",
+    "소맥"
+   ],
+   "en": [
+    "Common wheat",
+    "Bread wheat",
+    "Wheat",
+    "Triticum aestivum"
+   ],
+   "allergens": [
+    "wheat"
+   ],
+   "certainty": "definite",
+   "basis": "Triticum aestivum에서 보고된 식품 알레르겐: 오메가-5 글리아딘 (Tri a 19). (알레르겐 단백질: Tri a 12, Tri a 17, Tri a 18, Tri a 19, Tri a 20, Tri a 25, Tri a 26, Tri a 36, Tri a 37, Tri a 46)",
+   "source": "https://www.allergen.org/search.php#:~:text=Tri%20a%2019; https://www.allergen.org/search.php#:~:text=Tri%20a%2012; https://www.allergen.org/search.php#:~:text=Tri%20a%2017; https://www.allergen.org/search.php#:~:text=Tri%20a%2018; https://www.allergen.org/search.php#:~:text=Tri%20a%2020; https://www.allergen.org/search.php#:~:text=Tri%20a%2025; https://www.allergen.org/search.php#:~:text=Tri%20a%2026; https://www.allergen.org/search.php#:~:text=Tri%20a%2036; https://www.allergen.org/search.php#:~:text=Tri%20a%2037; https://www.allergen.org/search.php#:~:text=Tri%20a%2046",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "듀럼밀",
+   "food": "밀",
+   "ko": [
+    "듀럼밀"
+   ],
+   "en": [
+    "Durum wheat",
+    "Durum",
+    "Triticum turgidum ssp durum"
+   ],
+   "allergens": [
+    "wheat"
+   ],
+   "certainty": "definite",
+   "basis": "Triticum turgidum ssp durum에서 보고된 식품 알레르겐: 비특이적 지질 전달 단백질 (Tri tu 14). (알레르겐 단백질: Tri tu 14)",
+   "source": "https://www.allergen.org/search.php#:~:text=Tri%20tu%2014",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "옥수수",
+   "food": "옥수수",
+   "ko": [
+    "옥수수"
+   ],
+   "en": [
+    "Maize",
+    "Corn",
+    "Zea mays"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Zea mays에서 보고된 식품 알레르겐: 키티나아제 (Zea m 8). (알레르겐 단백질: Zea m 8, Zea m 14)",
+   "source": "https://www.allergen.org/search.php#:~:text=Zea%20m%208; https://www.allergen.org/search.php#:~:text=Zea%20m%2014",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "골드키위",
+   "food": "키위",
+   "ko": [
+    "골드키위"
+   ],
+   "en": [
+    "Gold kiwifruit",
+    "Golden kiwi",
+    "Gold kiwi fruit",
+    "Actinidia chinensis"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Actinidia chinensis에서 보고된 식품 알레르겐: 키웰린 (Act c 5). (알레르겐 단백질: Act c 5, Act c 8, Act c 10)",
+   "source": "https://www.allergen.org/search.php#:~:text=Act%20c%205; https://www.allergen.org/search.php#:~:text=Act%20c%208; https://www.allergen.org/search.php#:~:text=Act%20c%2010",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "그린키위",
+   "food": "키위",
+   "ko": [
+    "그린키위"
+   ],
+   "en": [
+    "Green kiwi fruit",
+    "Green kiwifruit",
+    "Actinidia deliciosa"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Actinidia deliciosa에서 보고된 식품 알레르겐: 시스테인 단백질 분해효소 액티니딘 (Act d 1). (알레르겐 단백질: Act d 1, Act d 2, Act d 4, Act d 5, Act d 6, Act d 7, Act d 8, Act d 9, Act d 10, Act d 11, Act d 12, Act d 13)",
+   "source": "https://www.allergen.org/search.php#:~:text=Act%20d%201; https://www.allergen.org/search.php#:~:text=Act%20d%202; https://www.allergen.org/search.php#:~:text=Act%20d%204; https://www.allergen.org/search.php#:~:text=Act%20d%205; https://www.allergen.org/search.php#:~:text=Act%20d%206; https://www.allergen.org/search.php#:~:text=Act%20d%207; https://www.allergen.org/search.php#:~:text=Act%20d%208; https://www.allergen.org/search.php#:~:text=Act%20d%209; https://www.allergen.org/search.php#:~:text=Act%20d%2010; https://www.allergen.org/search.php#:~:text=Act%20d%2011; https://www.allergen.org/search.php#:~:text=Act%20d%2012; https://www.allergen.org/search.php#:~:text=Act%20d%2013",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "파인애플",
+   "food": "파인애플",
+   "ko": [
+    "파인애플"
+   ],
+   "en": [
+    "Pineapple",
+    "Ananas comosus"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Ananas comosus에서 보고된 식품 알레르겐: 프로필린 (Ana c 1). (알레르겐 단백질: Ana c 1, Ana c 2)",
+   "source": "https://www.allergen.org/search.php#:~:text=Ana%20c%201; https://www.allergen.org/search.php#:~:text=Ana%20c%202",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "파파야",
+   "food": "파파야",
+   "ko": [
+    "파파야"
+   ],
+   "en": [
+    "Papaya",
+    "Carica papaya"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Carica papaya에서 보고된 식품 알레르겐: 펙틴 분해효소 엔도폴리갈락투로나아제 (Cari p 1). (알레르겐 단백질: Cari p 1, Cari p 2)",
+   "source": "https://www.allergen.org/search.php#:~:text=Cari%20p%201; https://www.allergen.org/search.php#:~:text=Cari%20p%202",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "수박",
+   "food": "수박",
+   "ko": [
+    "수박"
+   ],
+   "en": [
+    "Watermelon",
+    "Citrullus lanatus"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Citrullus lanatus에서 보고된 식품 알레르겐: 프로필린 (Citr l 2). (알레르겐 단백질: Citr l 2)",
+   "source": "https://www.allergen.org/search.php#:~:text=Citr%20l%202",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "레몬",
+   "food": "레몬",
+   "ko": [
+    "레몬"
+   ],
+   "en": [
+    "Lemon",
+    "Citrus limon"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Citrus limon에서 보고된 식품 알레르겐: 비특이적 지질 전달 단백질 (Cit l 3). (알레르겐 단백질: Cit l 3)",
+   "source": "https://www.allergen.org/search.php#:~:text=Cit%20l%203",
+   "exclude": [
+    "레몬산"
+   ],
+   "token_only": false
+  },
+  {
+   "name": "만다린",
+   "food": "만다린",
+   "ko": [
+    "만다린"
+   ],
+   "en": [
+    "Mandarin orange",
+    "Tangerine",
+    "Citrus reticulata"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Citrus reticulata에서 보고된 식품 알레르겐: 비특이적 지질 전달 단백질 (Cit r 3). (알레르겐 단백질: Cit r 3)",
+   "source": "https://www.allergen.org/search.php#:~:text=Cit%20r%203",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "오렌지",
+   "food": "오렌지",
+   "ko": [
+    "오렌지"
+   ],
+   "en": [
+    "Sweet orange",
+    "Orange",
+    "Citrus sinensis"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Citrus sinensis에서 보고된 식품 알레르겐: 저민 유사 단백질 (Cit s 1). (알레르겐 단백질: Cit s 1, Cit s 2, Cit s 3, Cit s 7)",
+   "source": "https://www.allergen.org/search.php#:~:text=Cit%20s%201; https://www.allergen.org/search.php#:~:text=Cit%20s%202; https://www.allergen.org/search.php#:~:text=Cit%20s%203; https://www.allergen.org/search.php#:~:text=Cit%20s%207",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "멜론",
+   "food": "멜론",
+   "ko": [
+    "멜론"
+   ],
+   "en": [
+    "Muskmelon",
+    "Melon",
+    "Cucumis melo"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Cucumis melo에서 보고된 식품 알레르겐: 세린 단백질 분해효소 쿠쿠미신 (Cuc m 1). (알레르겐 단백질: Cuc m 1, Cuc m 2, Cuc m 3)",
+   "source": "https://www.allergen.org/search.php#:~:text=Cuc%20m%201; https://www.allergen.org/search.php#:~:text=Cuc%20m%202; https://www.allergen.org/search.php#:~:text=Cuc%20m%203",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "무화과",
+   "food": "무화과",
+   "ko": [
+    "무화과"
+   ],
+   "en": [
+    "Common fig",
+    "Fig",
+    "Ficus carica"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Ficus carica에서 보고된 식품 알레르겐: 지베렐린 조절 단백질 (Fic c 7). (알레르겐 단백질: Fic c 7)",
+   "source": "https://www.allergen.org/search.php#:~:text=Fic%20c%207",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "딸기",
+   "food": "딸기",
+   "ko": [
+    "딸기"
+   ],
+   "en": [
+    "Strawberry",
+    "Garden strawberry",
+    "Fragaria ananassa"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Fragaria ananassa에서 보고된 식품 알레르겐: 병원성 관련 단백질 PR-10 (Fra a 1). (알레르겐 단백질: Fra a 1, Fra a 3, Fra a 4)",
+   "source": "https://www.allergen.org/search.php#:~:text=Fra%20a%201; https://www.allergen.org/search.php#:~:text=Fra%20a%203; https://www.allergen.org/search.php#:~:text=Fra%20a%204",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "리치",
+   "food": "리치",
+   "ko": [
+    "리치"
+   ],
+   "en": [
+    "Lychee",
+    "Litchi",
+    "Litchi chinensis"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Litchi chinensis에서 보고된 식품 알레르겐: 프로필린 (Lit c 1). (알레르겐 단백질: Lit c 1)",
+   "source": "https://www.allergen.org/search.php#:~:text=Lit%20c%201",
+   "exclude": [],
+   "token_only": true
+  },
+  {
+   "name": "사과",
+   "food": "사과",
+   "ko": [
+    "사과"
+   ],
+   "en": [
+    "Apple",
+    "Malus domestica"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Malus domestica에서 보고된 식품 알레르겐: 병원성 관련 단백질 PR-10 (Mal d 1). (알레르겐 단백질: Mal d 1, Mal d 2, Mal d 3, Mal d 4)",
+   "source": "https://www.allergen.org/search.php#:~:text=Mal%20d%201; https://www.allergen.org/search.php#:~:text=Mal%20d%202; https://www.allergen.org/search.php#:~:text=Mal%20d%203; https://www.allergen.org/search.php#:~:text=Mal%20d%204",
+   "exclude": [
+    "사과산"
+   ],
+   "token_only": false
+  },
+  {
+   "name": "망고",
+   "food": "망고",
+   "ko": [
+    "망고"
+   ],
+   "en": [
+    "Mango",
+    "Mangifera indica"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Mangifera indica에서 보고된 식품 알레르겐: 키티나아제 (Man i 1). (알레르겐 단백질: Man i 1, Man i 2, Man i 4)",
+   "source": "https://www.allergen.org/search.php#:~:text=Man%20i%201; https://www.allergen.org/search.php#:~:text=Man%20i%202; https://www.allergen.org/search.php#:~:text=Man%20i%204",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "검은뽕나무열매",
+   "food": "검은뽕나무열매",
+   "ko": [
+    "검은뽕나무열매",
+    "검은오디"
+   ],
+   "en": [
+    "Black mulberry",
+    "Morus nigra"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Morus nigra에서 보고된 식품 알레르겐: 비특이적 지질 전달 단백질 (Mor n 3). (알레르겐 단백질: Mor n 3)",
+   "source": "https://www.allergen.org/search.php#:~:text=Mor%20n%203",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "바나나",
+   "food": "바나나",
+   "ko": [
+    "바나나"
+   ],
+   "en": [
+    "Banana",
+    "Musa acuminata"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Musa acuminata에서 보고된 식품 알레르겐: 프로필린 (Mus a 1). (알레르겐 단백질: Mus a 1, Mus a 2, Mus a 3, Mus a 4, Mus a 5, Mus a 6)",
+   "source": "https://www.allergen.org/search.php#:~:text=Mus%20a%201; https://www.allergen.org/search.php#:~:text=Mus%20a%202; https://www.allergen.org/search.php#:~:text=Mus%20a%203; https://www.allergen.org/search.php#:~:text=Mus%20a%204; https://www.allergen.org/search.php#:~:text=Mus%20a%205; https://www.allergen.org/search.php#:~:text=Mus%20a%206",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "아보카도",
+   "food": "아보카도",
+   "ko": [
+    "아보카도"
+   ],
+   "en": [
+    "Avocado",
+    "Persea americana"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Persea americana에서 보고된 식품 알레르겐: 키티나아제 (Pers a 1). (알레르겐 단백질: Pers a 1)",
+   "source": "https://www.allergen.org/search.php#:~:text=Pers%20a%201",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "대추야자",
+   "food": "대추야자",
+   "ko": [
+    "대추야자",
+    "데이트야자열매"
+   ],
+   "en": [
+    "Date fruit",
+    "Date palm fruit",
+    "Phoenix dactylifera"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Phoenix dactylifera에서 보고된 식품 알레르겐: 프로필린 (Pho d 2). (알레르겐 단백질: Pho d 2)",
+   "source": "https://www.allergen.org/search.php#:~:text=Pho%20d%202",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "살구",
+   "food": "살구",
+   "ko": [
+    "살구"
+   ],
+   "en": [
+    "Apricot",
+    "Prunus armeniaca"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Prunus armeniaca에서 보고된 식품 알레르겐: 병원성 관련 단백질 PR-10 (Pru ar 1). (알레르겐 단백질: Pru ar 1, Pru ar 3, Pru ar 5)",
+   "source": "https://www.allergen.org/search.php#:~:text=Pru%20ar%201; https://www.allergen.org/search.php#:~:text=Pru%20ar%203; https://www.allergen.org/search.php#:~:text=Pru%20ar%205",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "스위트체리",
+   "food": "스위트체리",
+   "ko": [
+    "스위트체리",
+    "양벚나무열매"
+   ],
+   "en": [
+    "Sweet cherry",
+    "Prunus avium"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Prunus avium에서 보고된 식품 알레르겐: 병원성 관련 단백질 PR-10 (Pru av 1). (알레르겐 단백질: Pru av 1, Pru av 2, Pru av 3, Pru av 4, Pru av 7)",
+   "source": "https://www.allergen.org/search.php#:~:text=Pru%20av%201; https://www.allergen.org/search.php#:~:text=Pru%20av%202; https://www.allergen.org/search.php#:~:text=Pru%20av%203; https://www.allergen.org/search.php#:~:text=Pru%20av%204; https://www.allergen.org/search.php#:~:text=Pru%20av%207",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "서양자두",
+   "food": "서양자두",
+   "ko": [
+    "서양자두"
+   ],
+   "en": [
+    "European plum",
+    "Prunus domestica"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Prunus domestica에서 보고된 식품 알레르겐: 비특이적 지질 전달 단백질 (Pru d 3). (알레르겐 단백질: Pru d 3)",
+   "source": "https://www.allergen.org/search.php#:~:text=Pru%20d%203",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "매실",
+   "food": "매실",
+   "ko": [
+    "매실"
+   ],
+   "en": [
+    "Japanese apricot",
+    "Ume",
+    "Prunus mume"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Prunus mume에서 보고된 식품 알레르겐: 지베렐린 조절 단백질 (Pru m 7). (알레르겐 단백질: Pru m 7)",
+   "source": "https://www.allergen.org/search.php#:~:text=Pru%20m%207",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "복숭아",
+   "food": "복숭아",
+   "ko": [
+    "복숭아"
+   ],
+   "en": [
+    "Peach",
+    "Prunus persica"
+   ],
+   "allergens": [
+    "peach"
+   ],
+   "certainty": "definite",
+   "basis": "Prunus persica에서 보고된 식품 알레르겐: 비특이적 지질 전달 단백질 (Pru p 3). (알레르겐 단백질: Pru p 1, Pru p 2, Pru p 3, Pru p 4, Pru p 7)",
+   "source": "https://www.allergen.org/search.php#:~:text=Pru%20p%203; https://www.allergen.org/search.php#:~:text=Pru%20p%201; https://www.allergen.org/search.php#:~:text=Pru%20p%202; https://www.allergen.org/search.php#:~:text=Pru%20p%204; https://www.allergen.org/search.php#:~:text=Pru%20p%207",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "석류",
+   "food": "석류",
+   "ko": [
+    "석류"
+   ],
+   "en": [
+    "Pomegranate",
+    "Punica granatum"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Punica granatum에서 보고된 식품 알레르겐: 비특이적 지질 전달 단백질 (Pun g 1). (알레르겐 단백질: Pun g 1, Pun g 7, Pun g 14)",
+   "source": "https://www.allergen.org/search.php#:~:text=Pun%20g%201; https://www.allergen.org/search.php#:~:text=Pun%20g%207; https://www.allergen.org/search.php#:~:text=Pun%20g%2014",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "서양배",
+   "food": "서양배",
+   "ko": [
+    "서양배"
+   ],
+   "en": [
+    "European pear",
+    "Pyrus communis"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Pyrus communis에서 보고된 식품 알레르겐: 병원성 관련 단백질 PR-10 (Pyr c 1). (알레르겐 단백질: Pyr c 1, Pyr c 3, Pyr c 4, Pyr c 5)",
+   "source": "https://www.allergen.org/search.php#:~:text=Pyr%20c%201; https://www.allergen.org/search.php#:~:text=Pyr%20c%203; https://www.allergen.org/search.php#:~:text=Pyr%20c%204; https://www.allergen.org/search.php#:~:text=Pyr%20c%205",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "라즈베리",
+   "food": "라즈베리",
+   "ko": [
+    "라즈베리"
+   ],
+   "en": [
+    "Red raspberry",
+    "Raspberry",
+    "Rubus idaeus"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Rubus idaeus에서 보고된 식품 알레르겐: 병원성 관련 단백질 PR-10 (Rub i 1). (알레르겐 단백질: Rub i 1, Rub i 3)",
+   "source": "https://www.allergen.org/search.php#:~:text=Rub%20i%201; https://www.allergen.org/search.php#:~:text=Rub%20i%203",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "포도",
+   "food": "포도",
+   "ko": [
+    "포도"
+   ],
+   "en": [
+    "Grape",
+    "Vitis vinifera"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Vitis vinifera에서 보고된 식품 알레르겐: 비특이적 지질 전달 단백질 (Vit v 1). (알레르겐 단백질: Vit v 1)",
+   "source": "https://www.allergen.org/search.php#:~:text=Vit%20v%201",
+   "exclude": [
+    "포도당",
+    "포도씨"
+   ],
+   "token_only": false
+  },
+  {
+   "name": "인도대추",
+   "food": "인도대추",
+   "ko": [
+    "인도대추"
+   ],
+   "en": [
+    "Indian jujube",
+    "Ber fruit",
+    "Ziziphus mauritiana"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Ziziphus mauritiana에서 보고된 식품 알레르겐: 키티나아제 (Ziz m 1). (알레르겐 단백질: Ziz m 1)",
+   "source": "https://www.allergen.org/search.php#:~:text=Ziz%20m%201",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "셀러리",
+   "food": "셀러리",
+   "ko": [
+    "셀러리",
+    "샐러리"
+   ],
+   "en": [
+    "Celery",
+    "Apium graveolens"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Apium graveolens에서 보고된 식품 알레르겐: 병원성 관련 단백질 PR-10 (Api g 1). (알레르겐 단백질: Api g 1, Api g 2, Api g 3, Api g 4, Api g 5, Api g 6, Api g 7)",
+   "source": "https://www.allergen.org/search.php#:~:text=Api%20g%201; https://www.allergen.org/search.php#:~:text=Api%20g%202; https://www.allergen.org/search.php#:~:text=Api%20g%203; https://www.allergen.org/search.php#:~:text=Api%20g%204; https://www.allergen.org/search.php#:~:text=Api%20g%205; https://www.allergen.org/search.php#:~:text=Api%20g%206; https://www.allergen.org/search.php#:~:text=Api%20g%207",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "아스파라거스",
+   "food": "아스파라거스",
+   "ko": [
+    "아스파라거스"
+   ],
+   "en": [
+    "Asparagus",
+    "Asparagus officinalis"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Asparagus officinalis에서 보고된 식품 알레르겐: 비특이적 지질 전달 단백질 (Aspa o 1). (알레르겐 단백질: Aspa o 1)",
+   "source": "https://www.allergen.org/search.php#:~:text=Aspa%20o%201",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "양배추",
+   "food": "양배추",
+   "ko": [
+    "양배추"
+   ],
+   "en": [
+    "Cabbage",
+    "Head cabbage"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Brassica oleracea에서 보고된 식품 알레르겐: 비특이적 지질 전달 단백질 (Bra o 3). (알레르겐 단백질: Bra o 3)",
+   "source": "https://www.allergen.org/search.php#:~:text=Bra%20o%203",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "고추",
+   "food": "고추",
+   "ko": [
+    "고추",
+    "피망"
+   ],
+   "en": [
+    "Chili pepper",
+    "Chilli pepper",
+    "Bell pepper",
+    "Capsicum annuum"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Capsicum annuum에서 보고된 식품 알레르겐: 오스모틴 유사 단백질 (Cap a 1). (알레르겐 단백질: Cap a 1, Cap a 2, Cap a 7)",
+   "source": "https://www.allergen.org/search.php#:~:text=Cap%20a%201; https://www.allergen.org/search.php#:~:text=Cap%20a%202; https://www.allergen.org/search.php#:~:text=Cap%20a%207",
+   "exclude": [
+    "후추"
+   ],
+   "token_only": false
+  },
+  {
+   "name": "당근",
+   "food": "당근",
+   "ko": [
+    "당근"
+   ],
+   "en": [
+    "Carrot",
+    "Daucus carota"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Daucus carota에서 보고된 식품 알레르겐: 병원성 관련 단백질 PR-10 (Dau c 1). (알레르겐 단백질: Dau c 1, Dau c 4, Dau c 5)",
+   "source": "https://www.allergen.org/search.php#:~:text=Dau%20c%201; https://www.allergen.org/search.php#:~:text=Dau%20c%204; https://www.allergen.org/search.php#:~:text=Dau%20c%205",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "상추",
+   "food": "상추",
+   "ko": [
+    "상추"
+   ],
+   "en": [
+    "Lettuce",
+    "Lactuca sativa"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Lactuca sativa에서 보고된 식품 알레르겐: 비특이적 지질 전달 단백질 (Lac s 1). (알레르겐 단백질: Lac s 1)",
+   "source": "https://www.allergen.org/search.php#:~:text=Lac%20s%201",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "카사바",
+   "food": "카사바",
+   "ko": [
+    "카사바"
+   ],
+   "en": [
+    "Cassava",
+    "Manioc",
+    "Manihot esculenta"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Manihot esculenta에서 보고된 식품 알레르겐: 글루탐산이 풍부한 단백질 (Man e 5). (알레르겐 단백질: Man e 5)",
+   "source": "https://www.allergen.org/search.php#:~:text=Man%20e%205",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "인삼",
+   "food": "인삼",
+   "ko": [
+    "인삼"
+   ],
+   "en": [
+    "Korean ginseng",
+    "Asian ginseng",
+    "Panax ginseng"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Panax ginseng에서 보고된 식품 알레르겐: 병원성 관련 단백질 PR-10 (Pana g 1). (알레르겐 단백질: Pana g 1)",
+   "source": "https://www.allergen.org/search.php#:~:text=Pana%20g%201",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "토마토",
+   "food": "토마토",
+   "ko": [
+    "토마토"
+   ],
+   "en": [
+    "Tomato",
+    "Lycopersicon esculentum",
+    "Solanum lycopersicum"
+   ],
+   "allergens": [
+    "tomato"
+   ],
+   "certainty": "definite",
+   "basis": "Solanum lycopersicum에서 보고된 식품 알레르겐: 비특이적 지질 전달 단백질 (Sola l 3). (알레르겐 단백질: Sola l 1, Sola l 2, Sola l 3, Sola l 4, Sola l 5, Sola l 6, Sola l 7)",
+   "source": "https://www.allergen.org/search.php#:~:text=Sola%20l%203; https://www.allergen.org/search.php#:~:text=Sola%20l%201; https://www.allergen.org/search.php#:~:text=Sola%20l%202; https://www.allergen.org/search.php#:~:text=Sola%20l%204; https://www.allergen.org/search.php#:~:text=Sola%20l%205; https://www.allergen.org/search.php#:~:text=Sola%20l%206; https://www.allergen.org/search.php#:~:text=Sola%20l%207",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "가지",
+   "food": "가지",
+   "ko": [
+    "가지"
+   ],
+   "en": [
+    "Eggplant",
+    "Aubergine",
+    "Solanum melongena"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Solanum melongena에서 보고된 식품 알레르겐: 프로필린 (Sola m 1). (알레르겐 단백질: Sola m 1)",
+   "source": "https://www.allergen.org/search.php#:~:text=Sola%20m%201",
+   "exclude": [
+    "두가지",
+    "세가지",
+    "네가지",
+    "여러가지",
+    "가지가지",
+    "한가지"
+   ],
+   "token_only": true
+  },
+  {
+   "name": "감자",
+   "food": "감자",
+   "ko": [
+    "감자"
+   ],
+   "en": [
+    "Potato",
+    "Solanum tuberosum"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Solanum tuberosum에서 보고된 식품 알레르겐: 파타틴 (Sola t 1). (알레르겐 단백질: Sola t 1, Sola t 2, Sola t 3, Sola t 4)",
+   "source": "https://www.allergen.org/search.php#:~:text=Sola%20t%201; https://www.allergen.org/search.php#:~:text=Sola%20t%202; https://www.allergen.org/search.php#:~:text=Sola%20t%203; https://www.allergen.org/search.php#:~:text=Sola%20t%204",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "쇠고기",
+   "food": "쇠고기",
+   "ko": [
+    "쇠고기",
+    "소고기",
+    "우육"
+   ],
+   "en": [
+    "Beef"
+   ],
+   "allergens": [
+    "beef"
+   ],
+   "certainty": "definite",
+   "basis": "Bos domesticus에서 보고된 식품 알레르겐: 혈청 알부민 (Bos d 6). (알레르겐 단백질: Bos d 6, Bos d 13)",
+   "source": "https://www.allergen.org/search.php#:~:text=Bos%20d%206; https://www.allergen.org/search.php#:~:text=Bos%20d%2013; https://pmc.ncbi.nlm.nih.gov/articles/PMC6716155/",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "돼지고기",
+   "food": "돼지고기",
+   "ko": [
+    "돼지고기",
+    "돈육"
+   ],
+   "en": [
+    "Pork"
+   ],
+   "allergens": [
+    "pork"
+   ],
+   "certainty": "definite",
+   "basis": "Sus scrofa에서 보고된 식품 알레르겐: 혈청 알부민 (Sus s 1). (알레르겐 단백질: Sus s 1)",
+   "source": "https://www.allergen.org/search.php#:~:text=Sus%20s%201; https://pmc.ncbi.nlm.nih.gov/articles/PMC6716155/",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "닭고기",
+   "food": "닭고기",
+   "ko": [
+    "닭고기",
+    "계육"
+   ],
+   "en": [
+    "Chicken meat"
+   ],
+   "allergens": [
+    "chicken"
+   ],
+   "certainty": "definite",
+   "basis": "Gallus domesticus에서 보고된 식품 알레르겐: 미오신 경쇄 1f (Gal d 7). (알레르겐 단백질: Gal d 7, Gal d 8, Gal d 9, Gal d 10)",
+   "source": "https://www.allergen.org/search.php#:~:text=Gal%20d%207; https://www.allergen.org/search.php#:~:text=Gal%20d%208; https://www.allergen.org/search.php#:~:text=Gal%20d%209; https://www.allergen.org/search.php#:~:text=Gal%20d%2010; https://pmc.ncbi.nlm.nih.gov/articles/PMC6716155/",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "대서양청어",
+   "food": "대서양청어",
+   "ko": [
+    "대서양청어"
+   ],
+   "en": [
+    "Atlantic herring",
+    "Clupea harengus"
+   ],
+   "allergens": [
+    "other_fish"
+   ],
+   "certainty": "definite",
+   "basis": "Clupea harengus에서 보고된 식품 알레르겐: 베타 파르발부민 (Clu h 1). (알레르겐 단백질: Clu h 1)",
+   "source": "https://www.allergen.org/search.php#:~:text=Clu%20h%201",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "초어",
+   "food": "초어",
+   "ko": [
+    "초어"
+   ],
+   "en": [
+    "Grass carp",
+    "Ctenopharyngodon idella"
+   ],
+   "allergens": [
+    "other_fish"
+   ],
+   "certainty": "definite",
+   "basis": "Ctenopharyngodon idella에서 보고된 식품 알레르겐: 베타 파르발부민 (Cten i 1). (알레르겐 단백질: Cten i 1)",
+   "source": "https://www.allergen.org/search.php#:~:text=Cten%20i%201",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "잉어",
+   "food": "잉어",
+   "ko": [
+    "잉어"
+   ],
+   "en": [
+    "Common carp",
+    "Cyprinus carpio"
+   ],
+   "allergens": [
+    "other_fish"
+   ],
+   "certainty": "definite",
+   "basis": "Cyprinus carpio에서 보고된 식품 알레르겐: 베타 파르발부민 (Cyp c 1). (알레르겐 단백질: Cyp c 1, Cyp c 2)",
+   "source": "https://www.allergen.org/search.php#:~:text=Cyp%20c%201; https://www.allergen.org/search.php#:~:text=Cyp%20c%202",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "대서양대구",
+   "food": "대서양대구",
+   "ko": [
+    "대서양대구"
+   ],
+   "en": [
+    "Atlantic cod",
+    "Gadus morhua"
+   ],
+   "allergens": [
+    "other_fish"
+   ],
+   "certainty": "definite",
+   "basis": "Gadus morhua에서 보고된 식품 알레르겐: 베타 파르발부민 (Gad m 1). (알레르겐 단백질: Gad m 1, Gad m 2, Gad m 3)",
+   "source": "https://www.allergen.org/search.php#:~:text=Gad%20m%201; https://www.allergen.org/search.php#:~:text=Gad%20m%202; https://www.allergen.org/search.php#:~:text=Gad%20m%203",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "점농어",
+   "food": "점농어",
+   "ko": [
+    "점농어"
+   ],
+   "en": [
+    "Spotted sea bass",
+    "Asian spotted seabass",
+    "Lateolabrax maculatus"
+   ],
+   "allergens": [
+    "other_fish"
+   ],
+   "certainty": "definite",
+   "basis": "Lateolabrax maculatus에서 보고된 식품 알레르겐: 파르발부민 (Late m 1). (알레르겐 단백질: Late m 1)",
+   "source": "https://www.allergen.org/search.php#:~:text=Late%20m%201",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "바라문디",
+   "food": "바라문디",
+   "ko": [
+    "바라문디"
+   ],
+   "en": [
+    "Barramundi",
+    "Asian sea bass",
+    "Lates calcarifer"
+   ],
+   "allergens": [
+    "other_fish"
+   ],
+   "certainty": "definite",
+   "basis": "Lates calcarifer에서 보고된 식품 알레르겐: 베타 파르발부민 (Lat c 1). (알레르겐 단백질: Lat c 1, Lat c 6)",
+   "source": "https://www.allergen.org/search.php#:~:text=Lat%20c%201; https://www.allergen.org/search.php#:~:text=Lat%20c%206",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "연어알",
+   "food": "연어알",
+   "ko": [
+    "연어알",
+    "연어어란"
+   ],
+   "en": [
+    "Chum salmon roe",
+    "Salmon roe",
+    "Oncorhynchus keta roe"
+   ],
+   "allergens": [
+    "other_fish"
+   ],
+   "certainty": "definite",
+   "basis": "Oncorhynchus keta에서 보고된 식품 알레르겐: 비텔로제닌 유래 베타 프라임 성분 (Onc k 5). (알레르겐 단백질: Onc k 5)",
+   "source": "https://www.allergen.org/search.php#:~:text=Onc%20k%205",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "무지개송어",
+   "food": "무지개송어",
+   "ko": [
+    "무지개송어"
+   ],
+   "en": [
+    "Rainbow trout",
+    "Oncorhynchus mykiss"
+   ],
+   "allergens": [
+    "other_fish"
+   ],
+   "certainty": "definite",
+   "basis": "Oncorhynchus mykiss에서 보고된 식품 알레르겐: 베타 파르발부민 (Onc m 1). (알레르겐 단백질: Onc m 1)",
+   "source": "https://www.allergen.org/search.php#:~:text=Onc%20m%201",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "모잠비크틸라피아",
+   "food": "모잠비크틸라피아",
+   "ko": [
+    "모잠비크틸라피아"
+   ],
+   "en": [
+    "Mozambique tilapia",
+    "Oreochromis mossambicus"
+   ],
+   "allergens": [
+    "other_fish"
+   ],
+   "certainty": "definite",
+   "basis": "Oreochromis mossambicus에서 보고된 식품 알레르겐: 트로포미오신 (Ore m 4). (알레르겐 단백질: Ore m 4)",
+   "source": "https://www.allergen.org/search.php#:~:text=Ore%20m%204",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "팡가시우스메기",
+   "food": "팡가시우스메기",
+   "ko": [
+    "팡가시우스메기"
+   ],
+   "en": [
+    "Striped catfish",
+    "Tra catfish",
+    "Pangasianodon hypophthalmus"
+   ],
+   "allergens": [
+    "other_fish"
+   ],
+   "certainty": "definite",
+   "basis": "Pangasianodon hypophthalmus에서 보고된 식품 알레르겐: 베타 파르발부민 (Pan h 1). (알레르겐 단백질: Pan h 1, Pan h 2, Pan h 3, Pan h 4, Pan h 7, Pan h 8, Pan h 9, Pan h 10, Pan h 11, Pan h 13)",
+   "source": "https://www.allergen.org/search.php#:~:text=Pan%20h%201; https://www.allergen.org/search.php#:~:text=Pan%20h%202; https://www.allergen.org/search.php#:~:text=Pan%20h%203; https://www.allergen.org/search.php#:~:text=Pan%20h%204; https://www.allergen.org/search.php#:~:text=Pan%20h%207; https://www.allergen.org/search.php#:~:text=Pan%20h%208; https://www.allergen.org/search.php#:~:text=Pan%20h%209; https://www.allergen.org/search.php#:~:text=Pan%20h%2010; https://www.allergen.org/search.php#:~:text=Pan%20h%2011; https://www.allergen.org/search.php#:~:text=Pan%20h%2013",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "대서양연어",
+   "food": "대서양연어",
+   "ko": [
+    "대서양연어"
+   ],
+   "en": [
+    "Atlantic salmon",
+    "Salmo salar"
+   ],
+   "allergens": [
+    "other_fish"
+   ],
+   "certainty": "definite",
+   "basis": "Salmo salar에서 보고된 식품 알레르겐: 베타 파르발부민 (Sal s 1). (알레르겐 단백질: Sal s 1, Sal s 2, Sal s 3, Sal s 4, Sal s 6, Sal s 7, Sal s 8)",
+   "source": "https://www.allergen.org/search.php#:~:text=Sal%20s%201; https://www.allergen.org/search.php#:~:text=Sal%20s%202; https://www.allergen.org/search.php#:~:text=Sal%20s%203; https://www.allergen.org/search.php#:~:text=Sal%20s%204; https://www.allergen.org/search.php#:~:text=Sal%20s%206; https://www.allergen.org/search.php#:~:text=Sal%20s%207; https://www.allergen.org/search.php#:~:text=Sal%20s%208",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "대서양고등어",
+   "food": "고등어",
+   "ko": [
+    "대서양고등어"
+   ],
+   "en": [
+    "Atlantic mackerel",
+    "Scomber scombrus"
+   ],
+   "allergens": [
+    "mackerel"
+   ],
+   "certainty": "definite",
+   "basis": "Scomber scombrus에서 보고된 식품 알레르겐: 파르발부민 (Sco s 1). (알레르겐 단백질: Sco s 1)",
+   "source": "https://www.allergen.org/search.php#:~:text=Sco%20s%201",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "황다랑어",
+   "food": "황다랑어",
+   "ko": [
+    "황다랑어",
+    "황지느러미참치"
+   ],
+   "en": [
+    "Yellowfin tuna",
+    "Thunnus albacares"
+   ],
+   "allergens": [
+    "other_fish"
+   ],
+   "certainty": "definite",
+   "basis": "Thunnus albacares에서 보고된 식품 알레르겐: 베타 파르발부민 (Thu a 1). (알레르겐 단백질: Thu a 1, Thu a 2, Thu a 3)",
+   "source": "https://www.allergen.org/search.php#:~:text=Thu%20a%201; https://www.allergen.org/search.php#:~:text=Thu%20a%202; https://www.allergen.org/search.php#:~:text=Thu%20a%203",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "갈치",
+   "food": "갈치",
+   "ko": [
+    "갈치"
+   ],
+   "en": [
+    "Largehead hairtail",
+    "Atlantic cutlassfish",
+    "Trichiurus lepturus"
+   ],
+   "allergens": [
+    "other_fish"
+   ],
+   "certainty": "definite",
+   "basis": "Trichiurus lepturus에서 보고된 식품 알레르겐: 파르발부민 (Tric l 1). (알레르겐 단백질: Tric l 1)",
+   "source": "https://www.allergen.org/search.php#:~:text=Tric%20l%201",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "황새치",
+   "food": "황새치",
+   "ko": [
+    "황새치"
+   ],
+   "en": [
+    "Swordfish",
+    "Xiphias gladius"
+   ],
+   "allergens": [
+    "other_fish"
+   ],
+   "certainty": "definite",
+   "basis": "Xiphias gladius에서 보고된 식품 알레르겐: 베타 파르발부민 (Xip g 1). (알레르겐 단백질: Xip g 1)",
+   "source": "https://www.allergen.org/search.php#:~:text=Xip%20g%201",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "참굴",
+   "food": "조개류(굴)",
+   "ko": [
+    "참굴"
+   ],
+   "en": [
+    "Pacific oyster",
+    "Magallana gigas",
+    "Crassostrea gigas"
+   ],
+   "allergens": [
+    "shellfish"
+   ],
+   "certainty": "definite",
+   "basis": "Crassostrea gigas에서 보고된 식품 알레르겐: 트로포미오신 (Cra g 1). (알레르겐 단백질: Cra g 1)",
+   "source": "https://www.allergen.org/search.php#:~:text=Cra%20g%201",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "아메리칸랍스터",
+   "food": "아메리칸랍스터",
+   "ko": [
+    "아메리칸랍스터",
+    "미국바닷가재"
+   ],
+   "en": [
+    "American lobster",
+    "Homarus americanus"
+   ],
+   "allergens": [
+    "other_crustacean"
+   ],
+   "certainty": "definite",
+   "basis": "Homarus americanus에서 보고된 식품 알레르겐: 트로포미오신 (Hom a 1). (알레르겐 단백질: Hom a 1, Hom a 3, Hom a 6)",
+   "source": "https://www.allergen.org/search.php#:~:text=Hom%20a%201; https://www.allergen.org/search.php#:~:text=Hom%20a%203; https://www.allergen.org/search.php#:~:text=Hom%20a%206",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "흰다리새우",
+   "food": "새우",
+   "ko": [
+    "흰다리새우"
+   ],
+   "en": [
+    "Whiteleg shrimp",
+    "Pacific white shrimp",
+    "Penaeus vannamei",
+    "Litopenaeus vannamei"
+   ],
+   "allergens": [
+    "shrimp"
+   ],
+   "certainty": "definite",
+   "basis": "Litopenaeus vannamei에서 보고된 식품 알레르겐: 트로포미오신 (Lit v 1). (알레르겐 단백질: Lit v 1, Lit v 2, Lit v 3, Lit v 4, Lit v 13)",
+   "source": "https://www.allergen.org/search.php#:~:text=Lit%20v%201; https://www.allergen.org/search.php#:~:text=Lit%20v%202; https://www.allergen.org/search.php#:~:text=Lit%20v%203; https://www.allergen.org/search.php#:~:text=Lit%20v%204; https://www.allergen.org/search.php#:~:text=Lit%20v%2013",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "큰징거미새우",
+   "food": "새우",
+   "ko": [
+    "큰징거미새우"
+   ],
+   "en": [
+    "Giant freshwater prawn",
+    "Giant river prawn",
+    "Macrobrachium rosenbergii"
+   ],
+   "allergens": [
+    "shrimp"
+   ],
+   "certainty": "definite",
+   "basis": "Macrobrachium rosenbergii에서 보고된 식품 알레르겐: 트로포미오신 (Mac r 1). (알레르겐 단백질: Mac r 1, Mac r 2)",
+   "source": "https://www.allergen.org/search.php#:~:text=Mac%20r%201; https://www.allergen.org/search.php#:~:text=Mac%20r%202",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "유럽문어",
+   "food": "유럽문어",
+   "ko": [
+    "유럽문어"
+   ],
+   "en": [
+    "Common octopus",
+    "European common octopus",
+    "Octopus vulgaris"
+   ],
+   "allergens": [],
+   "certainty": "definite",
+   "basis": "Octopus vulgaris에서 보고된 식품 알레르겐: 트로포미오신 (Oct v 1). (알레르겐 단백질: Oct v 1)",
+   "source": "https://www.allergen.org/search.php#:~:text=Oct%20v%201",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "북쪽분홍새우",
+   "food": "새우",
+   "ko": [
+    "북쪽분홍새우"
+   ],
+   "en": [
+    "Northern shrimp",
+    "Northern prawn",
+    "Pandalus borealis"
+   ],
+   "allergens": [
+    "shrimp"
+   ],
+   "certainty": "definite",
+   "basis": "Pandalus borealis에서 보고된 식품 알레르겐: 트로포미오신 (Pan b 1). (알레르겐 단백질: Pan b 1)",
+   "source": "https://www.allergen.org/search.php#:~:text=Pan%20b%201",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "왕게",
+   "food": "게",
+   "ko": [
+    "왕게",
+    "레드킹크랩"
+   ],
+   "en": [
+    "Red king crab",
+    "Paralithodes camtschaticus"
+   ],
+   "allergens": [
+    "crab"
+   ],
+   "certainty": "definite",
+   "basis": "Paralithodes camtschaticus에서 보고된 식품 알레르겐: 미토콘드리아 말산 탈수소효소 (Para c 11). (알레르겐 단백질: Para c 11)",
+   "source": "https://www.allergen.org/search.php#:~:text=Para%20c%2011",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "홍다리얼룩새우",
+   "food": "새우",
+   "ko": [
+    "홍다리얼룩새우",
+    "블랙타이거새우"
+   ],
+   "en": [
+    "Black tiger shrimp",
+    "Giant tiger prawn",
+    "Penaeus monodon"
+   ],
+   "allergens": [
+    "shrimp"
+   ],
+   "certainty": "definite",
+   "basis": "Penaeus monodon에서 보고된 식품 알레르겐: 트로포미오신 (Pen m 1). (알레르겐 단백질: Pen m 1, Pen m 2, Pen m 3, Pen m 4, Pen m 6, Pen m 7, Pen m 8, Pen m 13, Pen m 14)",
+   "source": "https://www.allergen.org/search.php#:~:text=Pen%20m%201; https://www.allergen.org/search.php#:~:text=Pen%20m%202; https://www.allergen.org/search.php#:~:text=Pen%20m%203; https://www.allergen.org/search.php#:~:text=Pen%20m%204; https://www.allergen.org/search.php#:~:text=Pen%20m%206; https://www.allergen.org/search.php#:~:text=Pen%20m%207; https://www.allergen.org/search.php#:~:text=Pen%20m%208; https://www.allergen.org/search.php#:~:text=Pen%20m%2013; https://www.allergen.org/search.php#:~:text=Pen%20m%2014",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "꽃게",
+   "food": "게",
+   "ko": [
+    "꽃게"
+   ],
+   "en": [
+    "Gazami crab",
+    "Japanese blue crab",
+    "Portunus trituberculatus"
+   ],
+   "allergens": [
+    "crab"
+   ],
+   "certainty": "definite",
+   "basis": "Portunus trituberculatus에서 보고된 식품 알레르겐: 근형질 칼슘 결합 단백질 (Por t 4). (알레르겐 단백질: Por t 4)",
+   "source": "https://www.allergen.org/search.php#:~:text=Por%20t%204",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "미국가재",
+   "food": "미국가재",
+   "ko": [
+    "미국가재",
+    "붉은가재"
+   ],
+   "en": [
+    "Red swamp crayfish",
+    "Procambarus clarkii"
+   ],
+   "allergens": [
+    "other_crustacean"
+   ],
+   "certainty": "definite",
+   "basis": "Procambarus clarkii에서 보고된 식품 알레르겐: 트로포미오신 (Pro c 1). (알레르겐 단백질: Pro c 1, Pro c 2, Pro c 5, Pro c 8)",
+   "source": "https://www.allergen.org/search.php#:~:text=Pro%20c%201; https://www.allergen.org/search.php#:~:text=Pro%20c%202; https://www.allergen.org/search.php#:~:text=Pro%20c%205; https://www.allergen.org/search.php#:~:text=Pro%20c%208",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "피뿔고둥",
+   "food": "피뿔고둥",
+   "ko": [
+    "피뿔고둥"
+   ],
+   "en": [
+    "Veined rapa whelk",
+    "Rapana whelk",
+    "Rapana venosa"
+   ],
+   "allergens": [
+    "shellfish"
+   ],
+   "certainty": "definite",
+   "basis": "Rapana venosa에서 보고된 식품 알레르겐: 파라미오신 (Rap v 2). (알레르겐 단백질: Rap v 2)",
+   "source": "https://www.allergen.org/search.php#:~:text=Rap%20v%202",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "살오징어",
+   "food": "오징어",
+   "ko": [
+    "살오징어"
+   ],
+   "en": [
+    "Japanese flying squid",
+    "Japanese common squid",
+    "Todarodes pacificus"
+   ],
+   "allergens": [
+    "squid"
+   ],
+   "certainty": "definite",
+   "basis": "Todarodes pacificus에서 보고된 식품 알레르겐: 트로포미오신 (Tod p 1). (알레르겐 단백질: Tod p 1)",
+   "source": "https://www.allergen.org/search.php#:~:text=Tod%20p%201",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "들깨",
+   "food": "들깨",
+   "ko": [
+    "들깨",
+    "들깨씨"
+   ],
+   "en": [
+    "Perilla seed",
+    "Perilla frutescens seed"
+   ],
+   "allergens": [
+    "perilla"
+   ],
+   "certainty": "definite",
+   "basis": "들깨 종자의 기름방울 표면에 존재하는 올레오신이 IgE 결합 단백질로 보고되었다. (알레르겐 단백질: Perilla seed oleosin)",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/41618458/",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "버터",
+   "food": "우유",
+   "ko": [
+    "버터"
+   ],
+   "en": [
+    "Butter",
+    "Dairy butter"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "certainty": "definite",
+   "basis": "크림의 지방구를 응집시켜 만든 유지방 중심의 식품으로 유단백질이 남을 수 있다. (알레르겐 단백질: Bos d 4, Bos d 5, Bos d 8)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/milk; https://www.allergen.org/search.php#:~:text=Bos%20d%204; https://www.allergen.org/search.php#:~:text=Bos%20d%205; https://www.allergen.org/search.php#:~:text=Bos%20d%208",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "크림치즈",
+   "food": "우유",
+   "ko": [
+    "크림치즈"
+   ],
+   "en": [
+    "Cream cheese"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "certainty": "definite",
+   "basis": "우유와 크림의 단백질을 응고시킨 신선 치즈다. (알레르겐 단백질: Bos d 4, Bos d 5, Bos d 8)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/milk; https://www.allergen.org/search.php#:~:text=Bos%20d%204; https://www.allergen.org/search.php#:~:text=Bos%20d%205; https://www.allergen.org/search.php#:~:text=Bos%20d%208",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "버터밀크",
+   "food": "우유",
+   "ko": [
+    "버터밀크",
+    "버터유"
+   ],
+   "en": [
+    "Buttermilk"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "certainty": "definite",
+   "basis": "버터 제조 후 남은 액체 또는 발효유로 유단백질을 포함한다. (알레르겐 단백질: Bos d 4, Bos d 5, Bos d 8)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/milk; https://www.allergen.org/search.php#:~:text=Bos%20d%204; https://www.allergen.org/search.php#:~:text=Bos%20d%205; https://www.allergen.org/search.php#:~:text=Bos%20d%208",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "유청",
+   "food": "우유",
+   "ko": [
+    "유청"
+   ],
+   "en": [
+    "Whey",
+    "Milk whey"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "certainty": "definite",
+   "basis": "카제인 응고 후 분리되는 액체로 유당과 유청 단백질을 함유한다. (알레르겐 단백질: Bos d 4, Bos d 5)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/milk; https://www.allergen.org/search.php#:~:text=Bos%20d%204; https://www.allergen.org/search.php#:~:text=Bos%20d%205",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "카제인",
+   "food": "우유",
+   "ko": [
+    "카제인"
+   ],
+   "en": [
+    "Casein",
+    "Milk casein"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "certainty": "definite",
+   "basis": "우유에서 미셀을 형성하는 인단백질군이다. (알레르겐 단백질: Bos d 8)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/milk; https://www.allergen.org/search.php#:~:text=Bos%20d%208",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "카제인가수분해물",
+   "food": "우유",
+   "ko": [
+    "카제인가수분해물",
+    "가수분해카제인"
+   ],
+   "en": [
+    "Casein hydrolysate",
+    "Hydrolyzed casein",
+    "Hydrolysed casein"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "certainty": "definite",
+   "basis": "카제인의 펩타이드 결합 일부를 분해한 혼합물이다.",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/milk; https://pubmed.ncbi.nlm.nih.gov/1393761/",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "요구르트",
+   "food": "우유",
+   "ko": [
+    "요구르트",
+    "요거트"
+   ],
+   "en": [
+    "Yogurt",
+    "Yoghurt"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "certainty": "definite",
+   "basis": "유산균이 유당을 발효해 산도가 높아지고 유단백질이 응고된 유제품이다. (알레르겐 단백질: Bos d 4, Bos d 5, Bos d 8)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/milk; https://www.allergen.org/search.php#:~:text=Bos%20d%204; https://www.allergen.org/search.php#:~:text=Bos%20d%205; https://www.allergen.org/search.php#:~:text=Bos%20d%208",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "난백리소자임",
+   "food": "계란",
+   "ko": [
+    "난백리소자임",
+    "난백라이소자임"
+   ],
+   "en": [
+    "Egg white lysozyme",
+    "Hen egg white lysozyme"
+   ],
+   "allergens": [
+    "egg"
+   ],
+   "certainty": "definite",
+   "basis": "세균의 세포벽에 있는 펩티도글리칸을 분해하는 난백 효소다. (알레르겐 단백질: Gal d 4)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/egg; https://www.allergen.org/search.php#:~:text=Gal%20d%204",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "템페",
+   "food": "대두",
+   "ko": [
+    "템페"
+   ],
+   "en": [
+    "Soy tempeh",
+    "Soybean tempeh",
+    "Tempeh"
+   ],
+   "allergens": [
+    "soy"
+   ],
+   "certainty": "definite",
+   "basis": "대두를 곰팡이로 발효한 식품으로 대두 단백질과 펩타이드를 포함한다. (알레르겐 단백질: Gly m 5, Gly m 6)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/soy; https://www.allergen.org/search.php#:~:text=Gly%20m%205; https://www.allergen.org/search.php#:~:text=Gly%20m%206",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "에다마메",
+   "food": "대두",
+   "ko": [
+    "에다마메",
+    "풋대두"
+   ],
+   "en": [
+    "Edamame",
+    "Green soybeans"
+   ],
+   "allergens": [
+    "soy"
+   ],
+   "certainty": "definite",
+   "basis": "성숙 전에 수확한 대두로 단백질과 탄수화물을 함유한다. (알레르겐 단백질: Gly m 4, Gly m 5, Gly m 6)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/soy; https://www.allergen.org/search.php#:~:text=Gly%20m%204; https://www.allergen.org/search.php#:~:text=Gly%20m%205; https://www.allergen.org/search.php#:~:text=Gly%20m%206",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "대두분",
+   "food": "대두",
+   "ko": [
+    "대두분",
+    "대두가루"
+   ],
+   "en": [
+    "Soy flour",
+    "Soybean flour"
+   ],
+   "allergens": [
+    "soy"
+   ],
+   "certainty": "definite",
+   "basis": "대두를 분쇄한 가루로 단백질과 식이섬유를 포함한다. (알레르겐 단백질: Gly m 5, Gly m 6)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/soy; https://www.allergen.org/search.php#:~:text=Gly%20m%205; https://www.allergen.org/search.php#:~:text=Gly%20m%206",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "콩나물",
+   "food": "대두",
+   "ko": [
+    "콩나물",
+    "대두나물"
+   ],
+   "en": [
+    "Soybean sprouts",
+    "Soy sprouts"
+   ],
+   "allergens": [
+    "soy"
+   ],
+   "certainty": "definite",
+   "basis": "대두를 발아시킨 식품으로 발아 중 저장 단백질의 일부가 분해된다. (알레르겐 단백질: Gly m 5, Gly m 6)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/soy; https://www.allergen.org/search.php#:~:text=Gly%20m%205; https://www.allergen.org/search.php#:~:text=Gly%20m%206",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "통밀가루",
+   "food": "밀",
+   "ko": [
+    "통밀가루",
+    "통밀분"
+   ],
+   "en": [
+    "Whole wheat flour",
+    "Wholemeal wheat flour"
+   ],
+   "allergens": [
+    "wheat"
+   ],
+   "certainty": "definite",
+   "basis": "배유와 겨, 배아를 함께 제분해 전분과 단백질 및 식이섬유를 함유한다. (알레르겐 단백질: Tri a 19, Tri a 26, Tri a 36)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/wheat; https://www.allergen.org/search.php#:~:text=Tri%20a%2019; https://www.allergen.org/search.php#:~:text=Tri%20a%2026; https://www.allergen.org/search.php#:~:text=Tri%20a%2036",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "밀배아",
+   "food": "밀",
+   "ko": [
+    "밀배아",
+    "소맥배아"
+   ],
+   "en": [
+    "Wheat germ",
+    "Wheat embryo"
+   ],
+   "allergens": [
+    "wheat"
+   ],
+   "certainty": "definite",
+   "basis": "밀알의 배 부분으로 지질과 단백질을 포함한다. (알레르겐 단백질: Tri a 18)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/wheat; https://www.allergen.org/search.php#:~:text=Tri%20a%2018",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "불구르",
+   "food": "밀",
+   "ko": [
+    "불구르"
+   ],
+   "en": [
+    "Bulgur",
+    "Bulgur wheat",
+    "Bulghur"
+   ],
+   "allergens": [
+    "wheat"
+   ],
+   "certainty": "definite",
+   "basis": "밀을 익히고 건조한 뒤 잘게 부순 곡물로 전분과 밀 단백질을 함유한다. (알레르겐 단백질: Gliadins, Glutenins)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/wheat; https://pmc.ncbi.nlm.nih.gov/articles/PMC12052925/",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "스펠트밀",
+   "food": "밀",
+   "ko": [
+    "스펠트밀"
+   ],
+   "en": [
+    "Spelt",
+    "Spelt wheat",
+    "Triticum spelta"
+   ],
+   "allergens": [
+    "wheat"
+   ],
+   "certainty": "definite",
+   "basis": "글루텐 형성 단백질을 함유하는 밀의 한 종류다. (알레르겐 단백질: Gliadins, Glutenins)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/wheat; https://pmc.ncbi.nlm.nih.gov/articles/PMC12052925/",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "쿠스쿠스(밀)",
+   "food": "밀",
+   "ko": [
+    "쿠스쿠스(밀)",
+    "밀쿠스쿠스"
+   ],
+   "en": [
+    "Wheat couscous",
+    "Durum wheat couscous"
+   ],
+   "allergens": [
+    "wheat"
+   ],
+   "certainty": "definite",
+   "basis": "밀 세몰리나에 물을 더해 작은 알갱이로 만든 식품이다. (알레르겐 단백질: Gliadins, Glutenins)",
+   "source": "https://www.foodallergy.org/living-food-allergies/food-allergy-essentials/common-allergens/wheat; https://pmc.ncbi.nlm.nih.gov/articles/PMC12052925/",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "땅콩유",
+   "food": "땅콩",
+   "ko": [
+    "땅콩유",
+    "땅콩유"
+   ],
+   "en": [
+    "Peanut oil",
+    "Groundnut oil",
+    "Arachis oil"
+   ],
+   "allergens": [
+    "peanut"
+   ],
+   "certainty": "possible",
+   "basis": " 정제 과정에서 단백질이 남는지는 제품마다 다르다.",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/28578104/",
+   "exclude": [],
+   "token_only": false
+  },
+  {
+   "name": "타히니",
+   "food": "참깨",
+   "ko": [
+    "타히니",
+    "타히나",
+    "참깨페이스트"
+   ],
+   "en": [
+    "Tahini",
+    "Tahina",
+    "Tehina"
+   ],
+   "allergens": [
+    "sesame"
+   ],
+   "certainty": "definite",
+   "basis": "참깨를 갈아 지방에 단백질과 고형 입자가 분산된 페이스트로 만든 식품이다. (알레르겐 단백질: Ses i 1, Ses i 2, Ses i 3, Ses i 4, Ses i 5, Ses i 6, Ses i 7)",
+   "source": "https://www.foodallergy.org/sites/default/files/2025-10/Food%20Allergy%20Patient%20Toolkit%20and%20cover%20-%20English.pdf#page=18; https://www.allergen.org/search.php#:~:text=Ses%20i%201; https://www.allergen.org/search.php#:~:text=Ses%20i%202; https://www.allergen.org/search.php#:~:text=Ses%20i%203; https://www.allergen.org/search.php#:~:text=Ses%20i%204; https://www.allergen.org/search.php#:~:text=Ses%20i%205; https://www.allergen.org/search.php#:~:text=Ses%20i%206; https://www.allergen.org/search.php#:~:text=Ses%20i%207",
+   "exclude": [],
+   "token_only": false
+  }
+ ]
+}

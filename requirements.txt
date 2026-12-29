@@ -1,0 +1,14 @@
+# 앱 실행·배포용 (Streamlit Community Cloud / Hugging Face Spaces, Python 3.12)
+streamlit>=1.40
+paddlepaddle>=3.0
+paddleocr>=3.0
+pillow>=10
+pillow-heif>=0.18
+numpy
+pandas
+scikit-learn>=1.5
+joblib
+requests
+pyzbar
+pytesseract
+openpyxl

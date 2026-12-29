@@ -1,0 +1,717 @@
+{
+ "_comment": "한·영 숨은 알레르기 성분 사전. 이름만 봐서는 원인 식품을 알기 어려운 성분을 원인 식품과 연결한다. certainty: definite(그 식품에서 만든 성분) / possible(원료가 여러 가지일 수 있어 안전 쪽으로 해당 처리). basis는 화학적 근거, source는 확인한 자료.",
+ "entries": [
+  {
+   "ko": [
+    "카제인나트륨",
+    "카제인산나트륨",
+    "카제인칼슘",
+    "카제인"
+   ],
+   "en": [
+    "sodium caseinate",
+    "calcium caseinate",
+    "casein",
+    "caseinate"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "certainty": "definite",
+   "basis": "카제인은 우유 단백질의 약 80%를 차지하는 인단백질이다. 카제인나트륨은 카제인을 수산화나트륨으로 중화한 염으로, 단백질 구조가 남아 있어 알레르기를 일으킨다.",
+   "source": "FDA Food Allergies 안내; FARE 'How to Read a Label'"
+  },
+  {
+   "ko": [
+    "유청",
+    "유청단백",
+    "유청분말",
+    "농축유청단백",
+    "분리유청단백"
+   ],
+   "en": [
+    "whey",
+    "whey protein",
+    "whey powder",
+    "whey protein concentrate",
+    "whey protein isolate"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "certainty": "definite",
+   "basis": "유청은 치즈를 만들고 남은 우유의 수용성 부분이다. 주성분인 β-락토글로불린과 α-락트알부민이 주요 우유 알레르겐이다.",
+   "source": "FDA Food Allergies 안내; FARE"
+  },
+  {
+   "ko": [
+    "락트알부민",
+    "락토알부민"
+   ],
+   "en": [
+    "lactalbumin",
+    "alpha-lactalbumin"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "certainty": "definite",
+   "basis": "α-락트알부민은 유청 단백질의 한 종류로, 우유 알레르겐(Bos d 4)으로 등록되어 있다.",
+   "source": "WHO/IUIS Allergen Nomenclature"
+  },
+  {
+   "ko": [
+    "락토글로불린",
+    "베타락토글로불린"
+   ],
+   "en": [
+    "lactoglobulin",
+    "beta-lactoglobulin"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "certainty": "definite",
+   "basis": "β-락토글로불린은 사람 모유에는 없는 우유 단백질로, 대표적인 우유 알레르겐(Bos d 5)이다.",
+   "source": "WHO/IUIS Allergen Nomenclature"
+  },
+  {
+   "ko": [
+    "유당",
+    "락토스",
+    "젖당"
+   ],
+   "en": [
+    "lactose"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "certainty": "possible",
+   "basis": "유당은 포도당과 갈락토스로 된 이당류로 그 자체는 단백질이 아니지만, 우유에서 정제하므로 우유 단백질이 미량 남아 있을 수 있다.",
+   "source": "FARE; 식품등의 표시기준"
+  },
+  {
+   "ko": [
+    "버터밀크",
+    "버터오일",
+    "무수유지방"
+   ],
+   "en": [
+    "buttermilk",
+    "ghee",
+    "butter oil",
+    "anhydrous milk fat",
+    "butterfat"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "certainty": "definite",
+   "basis": "버터를 만들거나 버터를 가열해 수분을 날린 유지방 제품으로, 우유 단백질이 일부 남는다.",
+   "source": "FARE"
+  },
+  {
+   "ko": [
+    "가수분해우유단백",
+    "가수분해카제인"
+   ],
+   "en": [
+    "hydrolyzed milk protein",
+    "hydrolyzed casein",
+    "hydrolysed casein"
+   ],
+   "allergens": [
+    "milk"
+   ],
+   "certainty": "definite",
+   "basis": "가수분해는 단백질을 물로 잘게 끊는 반응이다. 펩타이드 조각이 남아 알레르기를 일으킬 수 있다.",
+   "source": "FDA Food Allergies 안내"
+  },
+  {
+   "ko": [
+    "대두레시틴",
+    "레시틴(대두)",
+    "콩레시틴"
+   ],
+   "en": [
+    "soy lecithin",
+    "soya lecithin",
+    "lecithin (soy)"
+   ],
+   "allergens": [
+    "soy"
+   ],
+   "certainty": "definite",
+   "basis": "레시틴은 포스파티딜콜린 등 인지질 혼합물로 유화제로 쓴다. 대두유를 정제할 때 얻으며 대두 단백질이 미량 남는다.",
+   "source": "FDA Food Allergies 안내; FARE"
+  },
+  {
+   "ko": [
+    "레시틴"
+   ],
+   "en": [
+    "lecithin"
+   ],
+   "allergens": [
+    "soy",
+    "egg"
+   ],
+   "certainty": "possible",
+   "basis": "출처가 적히지 않은 레시틴은 주로 대두에서, 일부는 난황·해바라기에서 얻는다. 원료를 알 수 없으므로 대두·달걀 가능성으로 본다.",
+   "source": "FARE"
+  },
+  {
+   "ko": [
+    "분리대두단백",
+    "대두단백",
+    "농축대두단백",
+    "조직대두단백",
+    "식물성단백"
+   ],
+   "en": [
+    "soy protein isolate",
+    "isolated soy protein",
+    "soy protein",
+    "textured vegetable protein",
+    "tvp",
+    "vegetable protein"
+   ],
+   "allergens": [
+    "soy"
+   ],
+   "certainty": "possible",
+   "basis": "대두에서 지방과 탄수화물을 빼고 단백질(글리시닌, β-콘글리시닌 등)을 모은 것이다. '식물성 단백'은 원료가 표시되지 않으면 대두일 가능성이 높다.",
+   "source": "FARE"
+  },
+  {
+   "ko": [
+    "가수분해식물성단백",
+    "식물성단백가수분해물"
+   ],
+   "en": [
+    "hydrolyzed vegetable protein",
+    "hydrolysed vegetable protein",
+    "hvp",
+    "hydrolyzed plant protein"
+   ],
+   "allergens": [
+    "soy",
+    "wheat"
+   ],
+   "certainty": "possible",
+   "basis": "식물 단백질을 산이나 효소로 분해한 감칠맛 원료로, 대두·밀·옥수수가 주원료다. 원료가 없으면 대두·밀 가능성으로 본다.",
+   "source": "FDA Food Allergies 안내"
+  },
+  {
+   "ko": [
+    "간장",
+    "양조간장",
+    "혼합간장",
+    "진간장"
+   ],
+   "en": [
+    "soy sauce",
+    "shoyu",
+    "tamari"
+   ],
+   "allergens": [
+    "soy",
+    "wheat"
+   ],
+   "certainty": "possible",
+   "basis": "양조간장은 대두와 밀을 누룩곰팡이로 발효해 만든다. 단백질이 아미노산으로 분해되지만 분해되지 않은 단백질이 남을 수 있다. 타마리는 밀이 없을 수 있다.",
+   "source": "식품의 기준 및 규격(장류); FARE"
+  },
+  {
+   "ko": [
+    "글루텐",
+    "활성글루텐",
+    "밀글루텐"
+   ],
+   "en": [
+    "gluten",
+    "vital wheat gluten",
+    "wheat gluten"
+   ],
+   "allergens": [
+    "wheat"
+   ],
+   "certainty": "definite",
+   "basis": "글루텐은 밀의 글리아딘과 글루테닌이 물과 만나 만드는 단백질 그물이다. 글리아딘(ω-5 글리아딘)이 주요 밀 알레르겐이다.",
+   "source": "WHO/IUIS Allergen Nomenclature (Tri a 19)"
+  },
+  {
+   "ko": [
+    "소맥분",
+    "소맥",
+    "밀가루",
+    "소맥전분"
+   ],
+   "en": [
+    "wheat flour",
+    "enriched flour",
+    "bleached flour",
+    "all-purpose flour",
+    "wheat starch"
+   ],
+   "allergens": [
+    "wheat"
+   ],
+   "certainty": "definite",
+   "basis": "'소맥'은 밀의 한자어다. 밀전분도 정제 과정에서 밀 단백질이 남을 수 있다.",
+   "source": "식품등의 표시기준; FDA Food Allergies 안내"
+  },
+  {
+   "ko": [
+    "가수분해밀단백",
+    "가수분해소맥단백"
+   ],
+   "en": [
+    "hydrolyzed wheat protein",
+    "hydrolysed wheat protein"
+   ],
+   "allergens": [
+    "wheat"
+   ],
+   "certainty": "definite",
+   "basis": "밀 단백질을 부분 분해한 것으로, 분해된 펩타이드가 오히려 새로운 알레르기 반응을 일으킨 사례가 보고되어 있다.",
+   "source": "FDA Food Allergies 안내"
+  },
+  {
+   "ko": [
+    "말토덱스트린"
+   ],
+   "en": [
+    "maltodextrin"
+   ],
+   "allergens": [
+    "wheat"
+   ],
+   "certainty": "possible",
+   "basis": "전분을 부분 가수분해한 다당류로 주로 옥수수에서 얻지만 밀 전분에서 만들기도 한다. 원료가 적혀 있지 않으면 밀 가능성으로 본다.",
+   "source": "FARE"
+  },
+  {
+   "ko": [
+    "알부민",
+    "난알부민",
+    "오브알부민",
+    "오보알부민"
+   ],
+   "en": [
+    "albumin",
+    "ovalbumin",
+    "egg albumin"
+   ],
+   "allergens": [
+    "egg"
+   ],
+   "certainty": "possible",
+   "basis": "오브알부민은 달걀흰자 단백질의 약 54%를 차지하는 주요 달걀 알레르겐(Gal d 2)이다. '알부민'만 적혀 있으면 달걀일 가능성이 높다.",
+   "source": "WHO/IUIS Allergen Nomenclature"
+  },
+  {
+   "ko": [
+    "오보뮤코이드"
+   ],
+   "en": [
+    "ovomucoid"
+   ],
+   "allergens": [
+    "egg"
+   ],
+   "certainty": "definite",
+   "basis": "달걀흰자의 당단백질로 열과 소화효소에 강해 익혀도 알레르기를 일으키는 대표 알레르겐(Gal d 1)이다.",
+   "source": "WHO/IUIS Allergen Nomenclature"
+  },
+  {
+   "ko": [
+    "라이소자임",
+    "리소자임",
+    "난백리소자임"
+   ],
+   "en": [
+    "lysozyme",
+    "egg lysozyme"
+   ],
+   "allergens": [
+    "egg"
+   ],
+   "certainty": "definite",
+   "basis": "세균의 세포벽을 분해하는 효소로, 식품용은 달걀흰자에서 추출한다(Gal d 4). 치즈·와인의 보존료로 쓰인다.",
+   "source": "WHO/IUIS Allergen Nomenclature; 식품첨가물공전"
+  },
+  {
+   "ko": [
+    "마요네즈",
+    "머랭"
+   ],
+   "en": [
+    "mayonnaise",
+    "meringue"
+   ],
+   "allergens": [
+    "egg"
+   ],
+   "certainty": "definite",
+   "basis": "마요네즈는 난황의 레시틴으로 기름과 식초를 유화한 소스이고, 머랭은 달걀흰자 거품이다.",
+   "source": "FARE"
+  },
+  {
+   "ko": [
+    "젤라틴",
+    "가수분해콜라겐",
+    "콜라겐"
+   ],
+   "en": [
+    "gelatin",
+    "gelatine",
+    "collagen",
+    "hydrolyzed collagen"
+   ],
+   "allergens": [
+    "pork",
+    "beef",
+    "fish"
+   ],
+   "certainty": "possible",
+   "basis": "젤라틴은 동물의 뼈·껍질 콜라겐을 가열·가수분해한 단백질이다. 돼지·소·생선에서 얻으며 원료가 적혀 있지 않으면 셋 다 가능성이 있다.",
+   "source": "식품첨가물공전"
+  },
+  {
+   "ko": [
+    "라드",
+    "돈지"
+   ],
+   "en": [
+    "lard"
+   ],
+   "allergens": [
+    "pork"
+   ],
+   "certainty": "definite",
+   "basis": "라드는 돼지 지방을 녹여 정제한 것이다.",
+   "source": "식품의 기준 및 규격"
+  },
+  {
+   "ko": [
+    "우지"
+   ],
+   "en": [
+    "tallow",
+    "beef tallow",
+    "beef fat"
+   ],
+   "allergens": [
+    "beef"
+   ],
+   "certainty": "definite",
+   "basis": "우지는 소의 지방을 녹여 정제한 것이다.",
+   "source": "식품의 기준 및 규격"
+  },
+  {
+   "ko": [
+    "치킨스톡",
+    "치킨파우더",
+    "닭육수",
+    "닭뼈추출물"
+   ],
+   "en": [
+    "chicken stock",
+    "chicken broth",
+    "chicken powder",
+    "chicken fat"
+   ],
+   "allergens": [
+    "chicken"
+   ],
+   "certainty": "definite",
+   "basis": "닭고기·뼈를 끓여 얻은 추출물로 닭 단백질이 녹아 있다.",
+   "source": "식품등의 표시기준"
+  },
+  {
+   "ko": [
+    "비프스톡",
+    "쇠고기추출물",
+    "사골추출물",
+    "소고기다시"
+   ],
+   "en": [
+    "beef stock",
+    "beef broth",
+    "beef extract"
+   ],
+   "allergens": [
+    "beef"
+   ],
+   "certainty": "definite",
+   "basis": "소고기·뼈를 끓여 얻은 추출물로 소 단백질이 녹아 있다.",
+   "source": "식품등의 표시기준"
+  },
+  {
+   "ko": [
+    "앤초비",
+    "멸치액젓",
+    "어간장",
+    "피쉬소스",
+    "가쓰오부시",
+    "가다랑어포",
+    "어육",
+    "수리미",
+    "연육"
+   ],
+   "en": [
+    "anchovy",
+    "fish sauce",
+    "bonito",
+    "bonito flakes",
+    "surimi",
+    "worcestershire sauce",
+    "caesar dressing"
+   ],
+   "allergens": [
+    "fish"
+   ],
+   "certainty": "definite",
+   "basis": "생선을 발효하거나 말리거나 갈아 만든 원료다. 우스터소스와 시저 드레싱에는 앤초비가 들어간다. 주요 생선 알레르겐인 파브알부민(parvalbumin)은 열에 강하다.",
+   "source": "FARE; WHO/IUIS (Gad c 1)"
+  },
+  {
+   "ko": [
+    "생선",
+    "어류",
+    "어분",
+    "어유",
+    "게맛살"
+   ],
+   "en": [
+    "fish",
+    "fish oil",
+    "fish gelatin"
+   ],
+   "allergens": [
+    "mackerel"
+   ],
+   "certainty": "possible",
+   "basis": "어종이 적혀 있지 않은 생선 원료는 고등어일 수 있다. 생선 사이에는 파브알부민 교차반응이 흔하다.",
+   "source": "식품등의 표시기준; WHO/IUIS"
+  },
+  {
+   "ko": [
+    "갑각류",
+    "해물",
+    "해산물",
+    "시푸드",
+    "해물맛"
+   ],
+   "en": [
+    "shellfish",
+    "seafood"
+   ],
+   "allergens": [
+    "crab",
+    "shrimp",
+    "crustacean",
+    "shellfish",
+    "squid"
+   ],
+   "certainty": "possible",
+   "basis": "'해물·해산물'은 어떤 생물인지 알 수 없다. 갑각류의 주요 알레르겐 트로포미오신은 게·새우·오징어·조개 사이에 교차반응을 일으킨다.",
+   "source": "WHO/IUIS (Pen a 1, tropomyosin)"
+  },
+  {
+   "ko": [
+    "새우젓",
+    "새우액젓",
+    "크릴",
+    "건새우",
+    "새우분말"
+   ],
+   "en": [
+    "krill",
+    "shrimp paste",
+    "shrimp powder"
+   ],
+   "allergens": [
+    "shrimp",
+    "crustacean"
+   ],
+   "certainty": "definite",
+   "basis": "새우·크릴(갑각류)로 만든 원료로 트로포미오신이 그대로 남는다.",
+   "source": "WHO/IUIS (Pen a 1)"
+  },
+  {
+   "ko": [
+    "굴소스",
+    "굴추출물",
+    "조개추출물",
+    "조개엑기스",
+    "홍합추출물"
+   ],
+   "en": [
+    "oyster sauce",
+    "oyster extract",
+    "clam juice",
+    "clam extract"
+   ],
+   "allergens": [
+    "shellfish"
+   ],
+   "certainty": "definite",
+   "basis": "굴·조개를 졸이거나 추출한 원료로 연체동물 단백질이 녹아 있다.",
+   "source": "식품등의 표시기준"
+  },
+  {
+   "ko": [
+    "견과",
+    "견과류",
+    "너트"
+   ],
+   "en": [
+    "nuts",
+    "nut",
+    "mixed nuts",
+    "nut paste",
+    "nut oil"
+   ],
+   "allergens": [
+    "walnut",
+    "pine_nut",
+    "almond",
+    "cashew",
+    "tree_nut",
+    "peanut"
+   ],
+   "certainty": "possible",
+   "basis": "'견과류'만 적혀 있으면 어떤 견과인지 알 수 없다. 땅콩은 콩과이지만 견과류로 묶여 표시되는 경우가 많다.",
+   "source": "FDA Food Allergies 안내"
+  },
+  {
+   "ko": [
+    "마지팬",
+    "프랄린",
+    "누가",
+    "잔두야"
+   ],
+   "en": [
+    "marzipan",
+    "praline",
+    "nougat",
+    "gianduja"
+   ],
+   "allergens": [
+    "almond",
+    "other_tree_nut"
+   ],
+   "certainty": "possible",
+   "basis": "마지팬은 아몬드 가루와 설탕 반죽이고, 프랄린·잔두야는 헤이즐넛·아몬드를, 누가는 견과를 넣는다.",
+   "source": "FARE"
+  },
+  {
+   "ko": [
+    "낙화생",
+    "낙화생유",
+    "땅콩유"
+   ],
+   "en": [
+    "arachis oil",
+    "groundnut oil",
+    "peanut oil",
+    "peanut flour"
+   ],
+   "allergens": [
+    "peanut"
+   ],
+   "certainty": "definite",
+   "basis": "낙화생(落花生)은 땅콩의 한자어이고, arachis는 땅콩의 학명(Arachis hypogaea)이다. 냉압착 땅콩기름에는 단백질(Ara h 1~3)이 남는다.",
+   "source": "WHO/IUIS (Ara h 1, Ara h 2)"
+  },
+  {
+   "ko": [
+    "타히니",
+    "참기름",
+    "흑임자",
+    "참깨페이스트"
+   ],
+   "en": [
+    "tahini",
+    "sesame oil",
+    "sesame paste",
+    "benne seed"
+   ],
+   "allergens": [
+    "sesame"
+   ],
+   "certainty": "definite",
+   "basis": "타히니는 참깨를 간 페이스트다. 참기름(특히 압착유)에는 참깨 단백질(Ses i 1 등)이 남는다.",
+   "source": "FDA FASTER Act 안내; WHO/IUIS"
+  },
+  {
+   "ko": [
+    "메타중아황산칼륨",
+    "메타중아황산나트륨",
+    "아황산나트륨",
+    "산성아황산나트륨",
+    "차아황산나트륨",
+    "무수아황산",
+    "이산화황"
+   ],
+   "en": [
+    "potassium metabisulfite",
+    "sodium metabisulfite",
+    "sodium sulfite",
+    "sodium bisulfite",
+    "sulfur dioxide",
+    "e220",
+    "e221",
+    "e222",
+    "e223",
+    "e224",
+    "e228"
+   ],
+   "allergens": [
+    "sulfite"
+   ],
+   "certainty": "definite",
+   "basis": "모두 물에 녹으면 아황산(SO₂/HSO₃⁻)을 내는 화합물이다. 산화 방지와 표백에 쓰이며 천식 환자에게 기관지 수축을 일으킬 수 있다.",
+   "source": "식품첨가물공전; FDA 21 CFR 101.100"
+  },
+  {
+   "ko": [
+    "케첩",
+    "토마토페이스트",
+    "토마토퓨레",
+    "토마토분말"
+   ],
+   "en": [
+    "ketchup",
+    "tomato paste",
+    "tomato puree",
+    "tomato powder"
+   ],
+   "allergens": [
+    "tomato"
+   ],
+   "certainty": "definite",
+   "basis": "토마토를 졸이거나 말려 만든 원료다.",
+   "source": "식품등의 표시기준"
+  },
+  {
+   "ko": [
+    "메밀가루",
+    "소바"
+   ],
+   "en": [
+    "buckwheat flour",
+    "soba"
+   ],
+   "allergens": [
+    "buckwheat"
+   ],
+   "certainty": "definite",
+   "basis": "소바는 메밀국수를 뜻한다. 메밀 알레르겐(Fag e 2)은 열에 강하다.",
+   "source": "WHO/IUIS (Fag e 2)"
+  }
+ ]
+}

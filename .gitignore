@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+# API 키 — 절대 올리지 않는다
+.streamlit/secrets.toml
+# 사진 OCR 캐시와 라벨링용 중간 파일 (다시 만들 수 있음)
+eval/cache/
+data/ocr_lines_to_label.csv
+# 테스트 사용자의 건강 정보는 저장소에 올리지 않는다
+user_tests/private/

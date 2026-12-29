@@ -1,0 +1,832 @@
+{
+  "_comment": "알레르기 성분 정의. keywords_ko는 공백을 뺀 원문에서 부분 일치, tokens_ko는 쉼표·괄호로 나눈 한 단어와 정확히 일치, keywords_en은 단어 경계 일치. exclude_*는 일치 전에 지우는 단어(예: '밀크'의 '밀'). includes는 상위 분류가 포함하는 하위 성분.",
+  "allergens": {
+    "egg": {
+      "ko": "알류(가금류)",
+      "en": "Egg",
+      "keywords_ko": [
+        "계란",
+        "달걀",
+        "난백",
+        "난황",
+        "전란",
+        "알류",
+        "메추리알",
+        "오리알",
+        "난분",
+        "에그"
+      ],
+      "tokens_ko": [
+        "알"
+      ],
+      "keywords_en": [
+        "egg",
+        "eggs",
+        "egg white",
+        "egg yolk",
+        "albumen",
+        "egg powder"
+      ],
+      "exclude_ko": [
+        "에그플랜트"
+      ],
+      "exclude_en": [
+        "eggplant",
+        "eggplants"
+      ]
+    },
+    "milk": {
+      "ko": "우유",
+      "en": "Milk",
+      "keywords_ko": [
+        "우유",
+        "유청",
+        "분유",
+        "치즈",
+        "버터",
+        "크림",
+        "연유",
+        "요구르트",
+        "요거트",
+        "카제인",
+        "유당",
+        "락토스",
+        "유크림",
+        "탈지유",
+        "전지유",
+        "유단백",
+        "밀크",
+        "가공유",
+        "발효유",
+        "유지방"
+      ],
+      "keywords_en": [
+        "milk",
+        "whey",
+        "casein",
+        "caseinate",
+        "caseinates",
+        "butter",
+        "cream",
+        "cheese",
+        "lactose",
+        "yogurt",
+        "yoghurt",
+        "ghee",
+        "buttermilk",
+        "lactalbumin",
+        "lactoglobulin",
+        "milkfat",
+        "milk fat",
+        "curds",
+        "dairy"
+      ],
+      "exclude_ko": [
+        "코코넛크림",
+        "코코넛밀크",
+        "땅콩버터",
+        "피넛버터",
+        "카카오버터",
+        "코코아버터",
+        "아몬드버터",
+        "아몬드밀크",
+        "오트밀크",
+        "쉐어버터",
+        "시어버터",
+        "유채",
+        "대두유",
+        "식용유",
+        "옥수수유",
+        "올리브유",
+        "해바라기유",
+        "포도씨유",
+        "미강유",
+        "팜유",
+        "야자유",
+        "채종유",
+        "참기름",
+        "들기름",
+        "유화제",
+        "유기농",
+        "유산균",
+        "유자",
+        "유기산",
+        "향유",
+        "어유",
+        "간장유",
+        "유부",
+        "두유"
+      ],
+      "exclude_en": [
+        "coconut milk",
+        "coconut cream",
+        "almond milk",
+        "oat milk",
+        "soy milk",
+        "soymilk",
+        "rice milk",
+        "cashew milk",
+        "peanut butter",
+        "cocoa butter",
+        "cacao butter",
+        "shea butter",
+        "almond butter",
+        "nut butter",
+        "apple butter",
+        "cream of tartar",
+        "non-dairy",
+        "nondairy",
+        "dairy-free",
+        "dairy free",
+        "milk-free",
+        "milk free"
+      ]
+    },
+    "buckwheat": {
+      "ko": "메밀",
+      "en": "Buckwheat",
+      "keywords_ko": [
+        "메밀",
+        "소바"
+      ],
+      "keywords_en": [
+        "buckwheat",
+        "soba"
+      ]
+    },
+    "peanut": {
+      "ko": "땅콩",
+      "en": "Peanut",
+      "keywords_ko": [
+        "땅콩",
+        "피넛",
+        "낙화생"
+      ],
+      "keywords_en": [
+        "peanut",
+        "peanuts",
+        "groundnut",
+        "groundnuts",
+        "arachis"
+      ]
+    },
+    "soy": {
+      "ko": "대두",
+      "en": "Soy",
+      "keywords_ko": [
+        "대두",
+        "두유",
+        "두부",
+        "간장",
+        "된장",
+        "청국장",
+        "메주",
+        "유부",
+        "콩단백",
+        "분리콩",
+        "쇼유",
+        "낫토",
+        "미소",
+        "에다마메",
+        "콩가루",
+        "콩기름"
+      ],
+      "tokens_ko": [
+        "콩"
+      ],
+      "keywords_en": [
+        "soy",
+        "soya",
+        "soybean",
+        "soybeans",
+        "soy lecithin",
+        "edamame",
+        "tofu",
+        "miso",
+        "tempeh",
+        "tamari",
+        "shoyu",
+        "natto",
+        "soy sauce"
+      ],
+      "exclude_ko": [
+        "미소녀"
+      ],
+      "exclude_en": [
+        "soy-free",
+        "soy free"
+      ]
+    },
+    "wheat": {
+      "ko": "밀",
+      "en": "Wheat",
+      "keywords_ko": [
+        "밀",
+        "소맥",
+        "글루텐",
+        "빵가루",
+        "세몰리나",
+        "듀럼",
+        "스펠트",
+        "쿠스쿠스",
+        "부침가루",
+        "튀김가루",
+        "중력분",
+        "강력분",
+        "박력분"
+      ],
+      "keywords_en": [
+        "wheat",
+        "flour",
+        "semolina",
+        "durum",
+        "spelt",
+        "farina",
+        "gluten",
+        "couscous",
+        "seitan",
+        "bulgur",
+        "einkorn",
+        "emmer",
+        "kamut",
+        "triticale",
+        "graham"
+      ],
+      "exclude_ko": [
+        "밀크",
+        "아밀",
+        "밀리",
+        "메밀",
+        "호밀",
+        "밀폐",
+        "밀봉",
+        "밀감",
+        "밀도",
+        "밀착",
+        "비밀",
+        "카밀"
+      ],
+      "exclude_en": [
+        "rice flour",
+        "corn flour",
+        "cornflour",
+        "almond flour",
+        "coconut flour",
+        "oat flour",
+        "potato flour",
+        "soy flour",
+        "tapioca flour",
+        "buckwheat flour",
+        "chickpea flour",
+        "cassava flour",
+        "sorghum flour",
+        "gluten-free",
+        "gluten free",
+        "wheat-free",
+        "wheat free"
+      ]
+    },
+    "mackerel": {
+      "ko": "고등어",
+      "en": "Mackerel",
+      "keywords_ko": [
+        "고등어"
+      ],
+      "keywords_en": [
+        "mackerel"
+      ]
+    },
+    "crab": {
+      "ko": "게",
+      "en": "Crab",
+      "keywords_ko": [
+        "게살",
+        "꽃게",
+        "대게",
+        "홍게",
+        "킹크랩",
+        "크랩",
+        "게추출물",
+        "게엑기스",
+        "게농축",
+        "게분말",
+        "게장"
+      ],
+      "tokens_ko": [
+        "게"
+      ],
+      "keywords_en": [
+        "crab",
+        "crabs"
+      ],
+      "exclude_ko": [
+        "게맛살"
+      ]
+    },
+    "shrimp": {
+      "ko": "새우",
+      "en": "Shrimp",
+      "keywords_ko": [
+        "새우",
+        "쉬림프"
+      ],
+      "keywords_en": [
+        "shrimp",
+        "shrimps",
+        "prawn",
+        "prawns"
+      ]
+    },
+    "pork": {
+      "ko": "돼지고기",
+      "en": "Pork",
+      "keywords_ko": [
+        "돼지",
+        "돈육",
+        "라드",
+        "돈지",
+        "베이컨",
+        "돈골",
+        "포크"
+      ],
+      "tokens_ko": [
+        "햄",
+        "돈"
+      ],
+      "keywords_en": [
+        "pork",
+        "lard",
+        "bacon",
+        "ham",
+        "prosciutto",
+        "pancetta"
+      ]
+    },
+    "peach": {
+      "ko": "복숭아",
+      "en": "Peach",
+      "keywords_ko": [
+        "복숭아",
+        "황도",
+        "피치"
+      ],
+      "tokens_ko": [
+        "백도"
+      ],
+      "keywords_en": [
+        "peach",
+        "peaches"
+      ]
+    },
+    "tomato": {
+      "ko": "토마토",
+      "en": "Tomato",
+      "keywords_ko": [
+        "토마토",
+        "케첩",
+        "케찹"
+      ],
+      "keywords_en": [
+        "tomato",
+        "tomatoes",
+        "ketchup",
+        "catsup"
+      ]
+    },
+    "sulfite": {
+      "ko": "아황산류",
+      "en": "Sulfites",
+      "keywords_ko": [
+        "아황산",
+        "이산화황",
+        "메타중아황산",
+        "차아황산",
+        "산성아황산"
+      ],
+      "keywords_en": [
+        "sulfite",
+        "sulfites",
+        "sulphite",
+        "sulphites",
+        "sulfur dioxide",
+        "sulphur dioxide",
+        "metabisulfite",
+        "metabisulphite",
+        "bisulfite",
+        "bisulphite"
+      ]
+    },
+    "walnut": {
+      "ko": "호두",
+      "en": "Walnut",
+      "keywords_ko": [
+        "호두",
+        "호도",
+        "월넛"
+      ],
+      "keywords_en": [
+        "walnut",
+        "walnuts"
+      ]
+    },
+    "chicken": {
+      "ko": "닭고기",
+      "en": "Chicken",
+      "keywords_ko": [
+        "닭",
+        "계육",
+        "치킨"
+      ],
+      "keywords_en": [
+        "chicken"
+      ]
+    },
+    "beef": {
+      "ko": "쇠고기",
+      "en": "Beef",
+      "keywords_ko": [
+        "쇠고기",
+        "소고기",
+        "우육",
+        "우지",
+        "비프",
+        "사골",
+        "우골",
+        "한우"
+      ],
+      "keywords_en": [
+        "beef",
+        "tallow",
+        "veal"
+      ]
+    },
+    "squid": {
+      "ko": "오징어",
+      "en": "Squid",
+      "keywords_ko": [
+        "오징어",
+        "한치",
+        "갑오징어"
+      ],
+      "keywords_en": [
+        "squid",
+        "calamari",
+        "cuttlefish"
+      ]
+    },
+    "shellfish": {
+      "ko": "조개류(굴·전복·홍합 포함)",
+      "en": "Shellfish (molluscs)",
+      "keywords_ko": [
+        "조개",
+        "굴소스",
+        "전복",
+        "홍합",
+        "바지락",
+        "가리비",
+        "키조개",
+        "모시조개",
+        "재첩",
+        "꼬막",
+        "대합",
+        "관자",
+        "패류"
+      ],
+      "tokens_ko": [
+        "굴",
+        "생굴"
+      ],
+      "keywords_en": [
+        "clam",
+        "clams",
+        "oyster",
+        "oysters",
+        "abalone",
+        "mussel",
+        "mussels",
+        "scallop",
+        "scallops",
+        "cockle",
+        "cockles",
+        "mollusc",
+        "molluscs",
+        "mollusk",
+        "mollusks"
+      ]
+    },
+    "pine_nut": {
+      "ko": "잣",
+      "en": "Pine nut",
+      "keywords_ko": [
+        "잣가루",
+        "잣분말"
+      ],
+      "tokens_ko": [
+        "잣"
+      ],
+      "keywords_en": [
+        "pine nut",
+        "pine nuts",
+        "pinenut",
+        "pinenuts",
+        "pignoli"
+      ]
+    },
+    "sesame": {
+      "ko": "참깨",
+      "en": "Sesame",
+      "keywords_ko": [
+        "참깨",
+        "참기름",
+        "흑임자",
+        "타히니",
+        "깨소금",
+        "볶음깨"
+      ],
+      "tokens_ko": [
+        "깨",
+        "통깨",
+        "흰깨",
+        "검은깨"
+      ],
+      "keywords_en": [
+        "sesame",
+        "tahini",
+        "benne",
+        "gingelly"
+      ]
+    },
+    "perilla": {
+      "ko": "들깨",
+      "en": "Perilla seed",
+      "keywords_ko": [
+        "들깨",
+        "들기름"
+      ],
+      "keywords_en": [
+        "perilla seed",
+        "perilla seeds",
+        "perilla oil"
+      ]
+    },
+    "almond": {
+      "ko": "아몬드",
+      "en": "Almond",
+      "keywords_ko": [
+        "아몬드"
+      ],
+      "keywords_en": [
+        "almond",
+        "almonds",
+        "marzipan"
+      ]
+    },
+    "cashew": {
+      "ko": "캐슈너트",
+      "en": "Cashew",
+      "keywords_ko": [
+        "캐슈"
+      ],
+      "keywords_en": [
+        "cashew",
+        "cashews"
+      ]
+    },
+    "fish": {
+      "ko": "생선(어류)",
+      "en": "Fish",
+      "includes": [
+        "mackerel",
+        "other_fish"
+      ],
+      "keywords_ko": [
+        "생선",
+        "어육",
+        "어간장",
+        "액젓",
+        "피쉬소스",
+        "수리미",
+        "어분",
+        "어묵",
+        "어유"
+      ],
+      "keywords_en": [
+        "fish",
+        "surimi",
+        "fish sauce",
+        "fish oil"
+      ],
+      "exclude_ko": [
+        "새우액젓",
+        "까나리",
+        "대구광역시",
+        "대구시",
+        "대구광역"
+      ],
+      "exclude_en": [
+        "shellfish",
+        "crayfish",
+        "cuttlefish",
+        "jellyfish",
+        "starfish"
+      ]
+    },
+    "crustacean": {
+      "ko": "갑각류",
+      "en": "Crustacean shellfish",
+      "includes": [
+        "crab",
+        "shrimp",
+        "other_crustacean"
+      ],
+      "keywords_ko": [
+        "갑각류"
+      ],
+      "keywords_en": [
+        "crustacean",
+        "crustaceans"
+      ]
+    },
+    "tree_nut": {
+      "ko": "견과류(트리넛)",
+      "en": "Tree nuts",
+      "includes": [
+        "walnut",
+        "pine_nut",
+        "almond",
+        "cashew",
+        "other_tree_nut"
+      ],
+      "keywords_ko": [
+        "트리넛"
+      ],
+      "keywords_en": [
+        "tree nut",
+        "tree nuts"
+      ]
+    },
+    "other_fish": {
+      "ko": "기타 생선",
+      "en": "Other fish",
+      "keywords_ko": [
+        "멸치",
+        "참치",
+        "연어",
+        "대구",
+        "명태",
+        "가다랑어",
+        "가쓰오",
+        "황태",
+        "북어",
+        "꽁치",
+        "정어리",
+        "가자미",
+        "광어",
+        "앤초비",
+        "참다랑어",
+        "날치알",
+        "명란"
+      ],
+      "keywords_en": [
+        "anchovy",
+        "anchovies",
+        "tuna",
+        "salmon",
+        "cod",
+        "pollock",
+        "tilapia",
+        "sardine",
+        "sardines",
+        "bonito",
+        "haddock",
+        "halibut",
+        "trout",
+        "catfish",
+        "flounder",
+        "herring",
+        "bass",
+        "snapper",
+        "swordfish"
+      ],
+      "exclude_ko": [
+        "새우액젓",
+        "까나리",
+        "대구광역시",
+        "대구시",
+        "대구광역"
+      ],
+      "exclude_en": [
+        "shellfish",
+        "crayfish",
+        "cuttlefish",
+        "jellyfish",
+        "starfish"
+      ]
+    },
+    "other_tree_nut": {
+      "ko": "기타 견과류",
+      "en": "Other tree nuts",
+      "keywords_ko": [
+        "피칸",
+        "피스타치오",
+        "헤이즐넛",
+        "개암",
+        "마카다미아",
+        "브라질너트"
+      ],
+      "keywords_en": [
+        "pecan",
+        "pecans",
+        "pistachio",
+        "pistachios",
+        "hazelnut",
+        "hazelnuts",
+        "filbert",
+        "filberts",
+        "macadamia",
+        "brazil nut",
+        "brazil nuts",
+        "praline",
+        "nougat",
+        "gianduja"
+      ],
+      "exclude_ko": [],
+      "exclude_en": []
+    },
+    "other_crustacean": {
+      "ko": "기타 갑각류",
+      "en": "Other crustaceans",
+      "keywords_ko": [
+        "랍스터",
+        "바닷가재",
+        "가재",
+        "크릴",
+        "새우젓",
+        "새우액젓"
+      ],
+      "keywords_en": [
+        "lobster",
+        "crayfish",
+        "crawfish",
+        "krill",
+        "langoustine",
+        "langostino"
+      ],
+      "exclude_ko": [],
+      "exclude_en": []
+    }
+  },
+  "countries": {
+    "KR": {
+      "label": "한국",
+      "allergens": [
+        "egg",
+        "milk",
+        "buckwheat",
+        "peanut",
+        "soy",
+        "wheat",
+        "mackerel",
+        "crab",
+        "shrimp",
+        "pork",
+        "peach",
+        "tomato",
+        "sulfite",
+        "walnut",
+        "chicken",
+        "beef",
+        "squid",
+        "shellfish",
+        "pine_nut",
+        "sesame",
+        "perilla",
+        "almond",
+        "cashew"
+      ],
+      "new_2028": [
+        "sesame",
+        "perilla",
+        "almond",
+        "cashew"
+      ],
+      "list_note": "식품 등의 표시·광고에 관한 법률 시행규칙 별표 2 기준 22종(굴·전복·홍합은 조개류에 포함해 한 항목으로 표시). 2026-11-26 개정으로 참깨·들깨·아몬드·캐슈너트가 추가되어 26종(2028-01-01 시행, 조기 적용 가능). 시행 전 제품은 새 4종을 표시하지 않았을 수 있으니 원재료명을 꼭 확인하세요."
+    },
+    "US": {
+      "label": "미국",
+      "allergens": [
+        "milk",
+        "egg",
+        "fish",
+        "crustacean",
+        "tree_nut",
+        "peanut",
+        "wheat",
+        "soy",
+        "sesame"
+      ],
+      "new_2028": [],
+      "list_note": "FALCPA와 FASTER Act에 따른 주요 식품 알레르기 9종 (참깨는 2023-01-01부터)."
+    }
+  }
+}
