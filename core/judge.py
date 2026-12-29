@@ -100,7 +100,7 @@ def compare(ocr: LabelInfo, officials: list[LabelInfo], country: str) -> dict:
     """사진 인식과 공식 DB가 서로 다른지 본다 (F15)."""
     result = {"compared": False, "allergen_only_ocr": [], "allergen_only_official": [],
               "ingredient_overlap": None, "same_script": None, "nutrient_diffs": [], "differs": False}
-    offs = [o for o in officials if o.found and (o.has_ingredients() or o.allergen_tags)]
+    offs = [o for o in officials if o.found and (o.has_full_ingredients() or o.allergen_tags)]
     if not offs or not ocr or not ocr.has_ingredients():
         return result
     result["compared"] = True
@@ -190,7 +190,8 @@ def judge(profile: Profile, ocr: LabelInfo | None, officials: list[LabelInfo]) -
         reasons.append(Reason(Level.BLOCK, msg, ", ".join(srcs), words, detail))
 
     # 2) 판단 불가: 원재료를 읽지 못했고 API에도 원재료가 없음
-    official_ing = any(o.found and o.has_ingredients() for o in officials)
+    # 식약처 원재료는 세부 원료가 빠져 있어 위험을 찾는 데만 쓰고, 안전하다는 근거로는 쓰지 않는다
+    official_ing = any(o.found and o.has_full_ingredients() for o in officials)
     # 원재료를 '읽었다'고 보려면 원재료 이름이 3개 이상 있어야 한다 (가격·숫자 조각을 원재료로 착각하지 않게)
     ocr_ing = bool(ocr and ocr.has_ingredients()
                    and (ocr.user_verified or len(ingredient_tokens(ocr.ingredients_text)) >= 3))
@@ -206,6 +207,8 @@ def judge(profile: Profile, ocr: LabelInfo | None, officials: list[LabelInfo]) -
             why.append(f"글자 인식 신뢰도가 낮습니다 ({ocr.confidence:.0%})")
         if not any(o.found for o in officials):
             why.append("식품 DB에서도 이 제품을 찾지 못했습니다")
+        elif any(o.found and o.has_ingredients() for o in officials):
+            why.append("식약처 원재료 정보에는 씨즈닝 같은 복합원재료의 세부 성분과 알레르기 표시가 없어 안전하다고 판단할 수 없습니다")
         else:
             why.append("식품 DB에 원재료 정보가 없습니다")
         reasons.append(Reason(Level.UNKNOWN, " / ".join(why) + ". 포장의 원재료명을 직접 확인하세요."))
@@ -259,7 +262,7 @@ def judge(profile: Profile, ocr: LabelInfo | None, officials: list[LabelInfo]) -
                               ", ".join(dict.fromkeys(_src_label(m.source) for m in ms)), words))
 
     # 사진만으로 판정할 때 알레르기 표시 문구를 못 찾았다면 '먹어도 됨'을 내지 않는다
-    only_ocr = not any(o.found and (o.has_ingredients() or o.allergen_tags) for o in officials)
+    only_ocr = not any(o.found and (o.has_full_ingredients() or o.allergen_tags) for o in officials)
     statement_read = bool(ocr and (find_allergens(ocr.allergen_text) or re.search(r"없음|none|free", ocr.allergen_text, re.I)))
     if (only_ocr and ingredients_known and ocr and not statement_read
             and not ocr.user_verified and targets):

@@ -70,6 +70,8 @@ class LabelInfo:
     source: str
     found: bool = False
     product_name: str = ""
+    maker: str = ""
+    category: str = ""  # 식품유형
     ingredients_text: str = ""
     allergen_text: str = ""  # 알레르기 표시 문장 / "Contains:" 문장
     allergen_tags: list[str] = field(default_factory=list)  # API가 준 알레르기 태그 (원문)
@@ -91,6 +93,11 @@ class LabelInfo:
 
     def has_ingredients(self) -> bool:
         return bool(self.ingredients_text.strip())
+
+    def has_full_ingredients(self) -> bool:
+        """'성분이 없다'의 근거로 쓸 수 있는 원재료 목록인지.
+        식약처 품목제조보고는 '양파맛씨즈닝', '복합조미식품'처럼 세부 원료 없이 적혀 있어 해당하지 않는다."""
+        return self.has_ingredients() and self.source != SOURCE_MFDS
 
 
 @dataclass

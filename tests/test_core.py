@@ -192,3 +192,78 @@ def test_country_rules():
     assert len(us.allergens) == 9 and "sesame" in us.allergens
     assert {"sesame", "perilla", "almond", "cashew"} <= set(kr.allergens)
     assert kr.sodium_daily_mg == 2000 and us.sodium_daily_mg == 2300
+
+
+# ---------------- 식약처
+
+def _mfds_db(tmp_path, monkeypatch):
+    from core import api
+    from tools.import_mfds_barcodes import convert
+
+    head = "PRDLST_REPORT_NO,PRMS_DT,END_DT,PRDLST_NM,POG_DAYCNT,PRDLST_DCNM,BSSH_NM,INDUTY_NM,SITE_ADDR,CLSBIZ_DT,BAR_CD\n"
+    (tmp_path / "a.csv").write_text(head + "1,20200101,,판매중 과자,,과자,가나,,,,8801045383767\n"
+                                    "2,20240101,20250101,단종 과자,,과자,가나,,,,8801045383767\n", encoding="utf-8")
+    assert convert(tmp_path / "a.csv", tmp_path / "a.sqlite") == 1
+    monkeypatch.setattr(api, "MFDS_DB", tmp_path / "a.sqlite")
+    monkeypatch.setattr(api, "_mfds_not_applied", set())
+    monkeypatch.setattr(api.time, "sleep", lambda s: None)
+    return api
+
+
+class _Resp:
+    def __init__(self, body):
+        self.body = body
+
+    def json(self):
+        return self.body
+
+
+def test_mfds_local_only_never_safe(tmp_path, monkeypatch):
+    api = _mfds_db(tmp_path, monkeypatch)
+    info = api.fetch_mfds("8801045383767")
+    assert info.found and info.product_name == "판매중 과자" and not info.has_ingredients()
+    assert judge(Profile("KR", ["milk"]), None, [info]).level == Level.UNKNOWN  # 제품명만으로 ✅를 내지 않는다
+
+
+def test_mfds_c002_and_not_applied(tmp_path, monkeypatch):
+    api = _mfds_db(tmp_path, monkeypatch)
+    calls = []
+
+    def get(url, **kw):
+        calls.append(url)
+        return _Resp({"C002": {"RESULT": {"CODE": "INFO-110"}}})
+    monkeypatch.setattr(api, "_get", get)
+    for _ in range(2):
+        info = api.fetch_mfds("8801045383767", "KEY")
+        assert info.found and not info.error
+    assert len(calls) == 1 and calls[0].startswith("https://")
+    api._mfds_not_applied.clear()
+    monkeypatch.setattr(api, "_get", lambda url, **kw: _Resp(
+        {"C002": {"RESULT": {"CODE": "INFO-000"}, "row": [{"RAWMTRL_NM": "밀가루, 설탕, 탈지분유"}]}}))
+    assert judge(Profile("KR", ["milk"]), None, [api.fetch_mfds("8801045383767", "KEY")]).level == Level.BLOCK
+
+
+def test_mfds_error_hides_key(tmp_path, monkeypatch):
+    import requests
+
+    api = _mfds_db(tmp_path, monkeypatch)
+
+    def get(url, **kw):
+        raise requests.ConnectionError(url)
+    monkeypatch.setattr(api, "_get", get)
+    info = api.fetch_mfds("4901330651688", "SECRETKEY")
+    assert info.error and "SECRETKEY" not in info.error
+
+
+def test_mfds_ingredients_never_prove_safe():
+    from core.models import SOURCE_MFDS
+
+    # 실제 사례: 포카칩 어니언맛은 밀·우유·대두를 함유하지만 식약처 원재료에는 드러나지 않는다
+    mfds = LabelInfo(source=SOURCE_MFDS, found=True, ingredients_text="감자, 양파맛씨즈닝, 식물성유지")
+    assert judge(Profile("KR", ["milk"]), None, [mfds]).level == Level.UNKNOWN
+    # 사진에서 알레르기 표시를 못 읽었다는 주의도 식약처 정보 때문에 사라지면 안 된다
+    photo = LabelInfo(source="ocr", found=True, ingredients_text="감자, 설탕, 소금, 식용유", confidence=0.95)
+    assert judge(Profile("KR", ["milk"]), photo, [mfds]).level == Level.CAUTION
+    # 들어 있는 것이 보이면 그대로 ⛔
+    mfds.ingredients_text = "밀가루, 유청단백분말"
+    assert judge(Profile("KR", ["milk"]), None, [mfds]).level == Level.BLOCK

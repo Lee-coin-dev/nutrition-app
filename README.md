@@ -25,7 +25,7 @@ core/
   extract.py            원재료·알레르기 표시·교차오염·나트륨/당류 수치 추출 (OCR 오류 보정 포함)
   matcher.py            알레르기 성분 찾기 (직접 표기 + 숨은 성분 사전, 오탐 제외 단어)
   barcode.py            바코드 인식 (pyzbar → OpenCV), 검증 숫자 확인
-  api.py                Open Food Facts · 식약처(I2570→C002) · USDA FoodData Central
+  api.py                Open Food Facts · 식약처(바코드 DB·C005→C002) · USDA FoodData Central
   judge.py              판정 엔진 (결합 원칙, 우선순위, 사진↔DB 비교)
   rules.py              국가별 규칙 (알레르기 표시 대상, 나트륨 기준치, 교차오염 문구, OCR 언어)
 data/

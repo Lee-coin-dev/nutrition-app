@@ -1,5 +1,5 @@
 # 앱 실행·배포용 (Streamlit Community Cloud / Hugging Face Spaces, Python 3.12)
-streamlit>=1.40
+streamlit>=1.69,<2
 paddlepaddle>=3.0
 paddleocr>=3.0
 pillow>=10

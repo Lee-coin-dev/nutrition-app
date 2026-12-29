@@ -1,17 +1,20 @@
 """식품 DB 조회. 바코드 번호만 보내고 건강 정보는 절대 보내지 않는다.
 
 1단계: Open Food Facts (한국·미국, 키 불필요)
-2단계: 식약처 유통바코드(I2570) → 품목제조보고 원재료(C002), USDA FoodData Central (키 필요)
+2단계: 식약처 바코드연계제품정보(내려받은 DB, 없으면 C005) → 품목제조보고 원재료(C002), USDA FoodData Central
 """
 from __future__ import annotations
 
+import sqlite3
 import threading
 import time
 from collections import deque
+from contextlib import closing
+from pathlib import Path
 
 import requests
 
-from .barcode import variants
+from .barcode import clean_code, variants
 from .models import SOURCE_MFDS, SOURCE_OFF, SOURCE_USDA, LabelInfo, Nutrients
 
 APP_NAME = "Nutrition health info"
@@ -125,7 +128,7 @@ def fetch_usda(barcode: str, api_key: str) -> LabelInfo:
                  params={"api_key": api_key, "query": barcode, "dataType": "Branded", "pageSize": 10})
         foods = r.json().get("foods", [])
     except Exception as e:
-        info.error = f"USDA 연결 실패: {e}"
+        info.error = f"USDA 연결 실패 ({type(e).__name__})"  # e에는 API 키가 든 주소가 있다
         return info
     food = next((f for f in foods if str(f.get("gtinUpc", "")).lstrip("0") in wanted), None)
     if not food:
@@ -160,44 +163,76 @@ def fetch_usda(barcode: str, api_key: str) -> LabelInfo:
     return info
 
 
-# ---------------- 식약처 (식품안전나라 OpenAPI) ----------------
+# ---------------- 식약처 (내려받은 바코드 DB + 식품안전나라 OpenAPI) ----------------
 
-MFDS_BASE = "http://openapi.foodsafetykorea.go.kr/api"
+MFDS_BASE = "https://openapi.foodsafetykorea.go.kr/api"
+MFDS_DB = Path(__file__).resolve().parent.parent / "data" / "mfds_barcodes.sqlite"
+_mfds_lock = threading.Lock()  # 인증키 하나로 동시에 접속하면 INFO-500이 난다
+_mfds_not_applied: set[str] = set()  # 활용신청이 안 된 서비스 (INFO-110) — 다시 부르지 않는다
+
+
+class MFDSError(RuntimeError):
+    """사용자에게 보여도 되는 식약처 오류 (인증키가 든 주소를 담지 않는다)."""
 
 
 def _mfds_rows(api_key: str, service: str, query: str) -> list[dict]:
-    r = _get(f"{MFDS_BASE}/{api_key}/{service}/json/1/5/{query}")
-    body = r.json().get(service, {})
-    code = (body.get("RESULT") or {}).get("CODE", "")
+    if service in _mfds_not_applied:
+        return []
+    with _mfds_lock:
+        for attempt in range(3):
+            try:
+                body = _get(f"{MFDS_BASE}/{api_key}/{service}/json/1/20/{query}").json().get(service, {})
+            except (requests.RequestException, ValueError) as e:
+                raise MFDSError(f"연결 실패 ({type(e).__name__})") from None
+            result = body.get("RESULT") or {}
+            code = result.get("CODE", "")
+            if code != "INFO-500" or attempt == 2:
+                break
+            time.sleep(1)
+    if code == "INFO-110":
+        _mfds_not_applied.add(service)
+        return []
     if code and code not in ("INFO-000", "INFO-200"):
-        raise RuntimeError(f"{code} {(body.get('RESULT') or {}).get('MSG', '')}")
+        raise MFDSError(f"{code} {result.get('MSG', '')}")
     return body.get("row") or []
 
 
-def fetch_mfds(barcode: str, api_key: str) -> LabelInfo:
-    """유통바코드(I2570)로 품목보고번호를 찾고, 품목제조보고(C002)에서 원재료를 가져온다."""
+def mfds_local(barcode: str) -> dict | None:
+    """내려받은 식약처 바코드 DB에서 찾는다. 파일이 없으면 None."""
+    code = clean_code(barcode)
+    if not code or len(code) > 14 or not MFDS_DB.exists():
+        return None
+    with closing(sqlite3.connect(f"{MFDS_DB.as_uri()}?mode=ro", uri=True)) as con:
+        r = con.execute("SELECT name, maker, category, report_no FROM product WHERE barcode = ?", (int(code),)).fetchone()
+    return dict(zip(("name", "maker", "category", "report_no"), r)) if r else None
+
+
+def _mfds_remote(barcode: str, api_key: str) -> dict | None:
+    """바코드연계제품정보(C005). 생산·영업 중인 것, 그다음 최근에 보고된 것을 고른다."""
+    for code in variants(barcode):
+        rows = _mfds_rows(api_key, "C005", f"BAR_CD={code}")
+        if rows:
+            r = max(rows, key=lambda x: (not x.get("END_DT") and not x.get("CLSBIZ_DT"), x.get("PRMS_DT") or ""))
+            return {"name": r.get("PRDLST_NM", ""), "maker": r.get("BSSH_NM", ""),
+                    "category": r.get("PRDLST_DCNM", ""), "report_no": r.get("PRDLST_REPORT_NO", "")}
+    return None
+
+
+def fetch_mfds(barcode: str, api_key: str = "") -> LabelInfo:
+    """제품명·제조사는 내려받은 DB(없으면 C005), 원재료는 품목제조보고(C002)에서 가져온다.
+    C005에는 원재료·알레르기 정보가 없으므로, C002를 못 쓰면 제품 확인용으로만 쓰인다."""
     info = LabelInfo(source=SOURCE_MFDS)
-    if not api_key:
-        info.error = "식약처 API 키 없음"
-        return info
     try:
-        rows = []
-        for code in variants(barcode):
-            rows = _mfds_rows(api_key, "I2570", f"BRCD_NO={code}")
-            if rows:
-                break
-        if not rows:
+        p = mfds_local(barcode) or (_mfds_remote(barcode, api_key) if api_key else None)
+        if not p:
             return info
-        row = rows[0]
-        info.product_name = row.get("PRDT_NM", "")
-        report_no = row.get("PRDLST_REPORT_NO", "")
         info.found = True
-        if report_no:
-            c = _mfds_rows(api_key, "C002", f"PRDLST_REPORT_NO={report_no}")
+        info.product_name, info.maker, info.category = p["name"], p["maker"], p["category"]
+        if api_key and p["report_no"]:
+            c = _mfds_rows(api_key, "C002", f"PRDLST_REPORT_NO={p['report_no']}")
             if c:
                 info.ingredients_text = c[0].get("RAWMTRL_NM", "") or ""
-                info.product_name = info.product_name or c[0].get("PRDLST_NM", "")
-    except Exception as e:
+    except MFDSError as e:
         info.error = f"식약처 조회 실패: {e}"
     return info
 
@@ -205,7 +240,7 @@ def fetch_mfds(barcode: str, api_key: str) -> LabelInfo:
 def lookup_all(barcode: str, country: str, mfds_key: str = "", usda_key: str = "") -> list[LabelInfo]:
     """국가에 맞는 API를 차례로 조회한다. 여러 곳에서 찾으면 모두 돌려준다."""
     results = [fetch_off(barcode, country)]
-    if country == "KR" and mfds_key:
+    if country == "KR":  # 내려받은 DB는 키 없이도 쓴다
         results.append(fetch_mfds(barcode, mfds_key))
     if country == "US" and usda_key:
         results.append(fetch_usda(barcode, usda_key))

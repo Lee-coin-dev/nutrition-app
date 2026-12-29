@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import tomllib
 import sys
 import time
 from collections import Counter
@@ -24,7 +25,7 @@ sys.path.insert(0, str(ROOT))
 
 import pandas as pd  # noqa: E402
 
-from core.api import fetch_off  # noqa: E402
+from core.api import fetch_mfds, fetch_off  # noqa: E402
 from core.barcode import gtin_valid  # noqa: E402
 from core.classifier import load_classifier  # noqa: E402
 from core.extract import build_ocr_label, ingredient_tokens  # noqa: E402
@@ -66,6 +67,26 @@ def off_cached(code: str, country: str) -> LabelInfo:
         d = dict(info.__dict__)
         d["nutrients"] = dict(info.nutrients.__dict__)
         f.write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+    return info
+
+
+def mfds_key() -> str:
+    try:
+        return tomllib.loads((ROOT / ".streamlit" / "secrets.toml").read_text(encoding="utf-8")).get("MFDS_API_KEY", "")
+    except OSError:
+        return ""
+
+
+def mfds_cached(code: str) -> LabelInfo:
+    """식약처 원재료(C002)까지. 키가 없으면 내려받은 DB의 제품명만 쓴다."""
+    f = CACHE / f"mfds_{code}.json"
+    if f.exists():
+        return LabelInfo(**json.loads(f.read_text(encoding="utf-8")))
+    key = mfds_key()
+    info = fetch_mfds(code, key)
+    if key and not info.error:
+        CACHE.mkdir(parents=True, exist_ok=True)
+        f.write_text(json.dumps({k: v for k, v in info.__dict__.items() if k != "nutrients"}, ensure_ascii=False), encoding="utf-8")
     return info
 
 
@@ -113,6 +134,8 @@ def main() -> None:
 
         code = ex["barcodes"][0] if ex["barcodes"] else (r.barcode if gtin_valid(r.barcode) else "")
         officials = [] if args.no_api or not code else [off_cached(code, r.country)]
+        if officials and r.country == "KR":
+            officials.append(mfds_cached(code))
         off = officials[0] if officials else None
 
         na_src = ocr.nutrients if ocr else Nutrients()
@@ -164,7 +187,7 @@ def pct(s: pd.Series) -> str:
 
 def write_summary(pp: pd.DataFrame, cs: pd.DataFrame, tag: str, clf_name: str, args) -> None:
     L = [f"# 평가 결과 ({tag})", "",
-         f"- OCR 엔진: {args.engine} · 줄 분류: {clf_name} · 식품 DB: {'사용 안 함' if args.no_api else 'Open Food Facts'}",
+         f"- OCR 엔진: {args.engine} · 줄 분류: {clf_name} · 식품 DB: {'사용 안 함' if args.no_api else 'Open Food Facts + 식약처 (C005·C002)'}",
          f"- 사진 {len(pp)}장 · 판정 사례 {len(cs)}건 (사진 × 그 나라 알레르기 표시 대상, 정답이 있는 행만)", ""]
     if len(cs):
         danger = cs[cs["위험한오판"]]
